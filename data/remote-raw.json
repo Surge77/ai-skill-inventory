@@ -1,8 +1,8 @@
 {
   "generated": "2026-09-07",
   "totals": {
-    "repos": 8,
-    "skills": 329
+    "repos": 9,
+    "skills": 331
   },
   "repos": [
     {
@@ -124,6 +124,21 @@
       "skills": 55,
       "bytes": 507398,
       "descTokens": 7786
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "starred": "2026-12-13",
+      "note": "installed 2026-12-13 — multi-agent security audit, manual-only (/security-audit)",
+      "branch": "main",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "forks": 6272,
+      "license": "MIT",
+      "pushedAt": "2026-12-09T20:51:48Z",
+      "stars": 86417,
+      "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "skills": 2,
+      "bytes": 850915,
+      "descTokens": 232
     }
   ],
   "skills": [
@@ -5652,6 +5667,79 @@
       "hash": "e98bcbdb94d3",
       "descTokens": 140,
       "skillTokens": 2014
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "name": "security-audit",
+      "dirName": "lean",
+      "group": "bench/audit-variants",
+      "repoPath": "bench/audit-variants/lean",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "modelInvocable": true,
+      "files": [
+        "HUNTING.md",
+        "RECONNAISSANCE.md",
+        "VALIDATION-AND-REPORTING.md"
+      ],
+      "entryBytes": 25606,
+      "bytes": 86583,
+      "hash": "dcf1ca971b1f",
+      "descTokens": 117,
+      "skillTokens": 6402
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "name": "security-audit",
+      "dirName": "security-audit",
+      "group": "skills",
+      "repoPath": "skills/security-audit",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "modelInvocable": true,
+      "files": [
+        "AI-AND-LLM.md",
+        "ATTACK-CLASSES.md",
+        "CLIENT-SIDE.md",
+        "CLOUD-AND-DEPLOYMENT.md",
+        "DATA-ISOLATION-AND-LIFECYCLE.md",
+        "DELEGATION.md",
+        "DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+        "DIFF-REVIEW.md",
+        "FRAMEWORK-DEFAULTS.md",
+        "HUNTING.md",
+        "MEMORY-SAFETY-AND-BINARY.md",
+        "ORG-CONTEXT-TEMPLATE.md",
+        "PROTOCOLS-RPC-AND-MESSAGING.md",
+        "RECONNAISSANCE.md",
+        "RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
+        "SUPPLY-CHAIN-AND-RELEASE.md",
+        "THREAT-MODEL.md",
+        "UNIT-REVIEW.md",
+        "VALIDATION-AND-REPORTING.md",
+        "WEB-PROTOCOL-AND-AUTH.md",
+        "advise.cjs",
+        "advise.test.cjs",
+        "attack-classes.cjs",
+        "attack-classes.test.cjs",
+        "delegate/",
+        "deps/",
+        "diff-review/",
+        "framework-defaults.cjs",
+        "framework-defaults.test.cjs",
+        "org-context.cjs",
+        "org-context.test.cjs",
+        "prompt-parts.md",
+        "report-schema.json",
+        "unit-review/",
+        "validate-coverage-ledger.cjs",
+        "validate-coverage-ledger.test.cjs",
+        "validate-findings.cjs",
+        "validate-findings.test.cjs"
+      ],
+      "entryBytes": 37237,
+      "bytes": 764332,
+      "hash": "bd2d2e85af24",
+      "descTokens": 115,
+      "skillTokens": 9310
     }
   ]
 }
