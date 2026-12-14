@@ -1,6 +1,6 @@
 # Docs & Writing
 
-40 skills — 37 installed, 3 available in a marketplace but not installed.
+45 skills — 40 installed, 5 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -19,33 +19,38 @@
 | `c4-architecture` | Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, create C4 di… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 4 files, 56 KB |
 | `content-strategy` | When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions "content strategy," "what should I write a… | marketing-skills | claude-code | 1 files, 12 KB |
 | `crafting-effective-readmes` | Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to your audience and project type. | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 13 files, 54 KB |
+| `devrelay-knowledge` | Fetch authoritative reference guides from the DevRelay knowledge base with get_knowledge_document — MLH (participant guide, organizer guide, Code of Conduct and hackathon rules), Global Hac… | standalone | codex, cursor | 1 files, 6 KB |
 | `doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured conten… | standalone | claude-code | 1 files, 15 KB |
-| `docs` | docs (living docs people share, comment on and edit; use only when the user asks for one: names a doc, document, page, memo, spec, PRD, runbook or write-up, asks for somewhere to share or k… | standalone | claude-code | 1 files, 1 KB |
+| `docs` | docs (editable docs people share and comment on; the default for any document, named as a doc or not: a document, report, proposal, resume, cover letter, letter, contract, policy, form, tem… | standalone | claude-code | 1 files, 1 KB |
 | `document` | Run /document `pr` \| `changelog` \| `release-note` \| `postmortem` (or let it ask) to write the human facing prose about a change. Drafts from the real commits and diff, writing to the rig… | standalone | codex | 7 files, 21 KB |
 | `documentation-and-adrs` | Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, or w… | agent-skills | claude-code | 1 files, 10 KB |
 | `documentation-lookup` | Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. R… | agents-std-store | agents-std | 2 files, 5 KB |
-| `documents` | Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted document artifacts inside the container, with a strict render-and-verify workflow. Use `render_docx.py` to gene… | documents | codex | 78 files, 419 KB |
+| `documents` | Read, create, edit, redline, and comment on Word (.docx) documents. Render and inspect each page before delivering a created or edited document. | documents | codex | 84 files, 433 KB |
+| `docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of Microsoft Word Documents, such… | standalone | claude-code | 62 files, 1.1 MB |
 | `docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word… *(marketplace only)* | skills | claude-code | 61 files, 1.1 MB |
 | `excalidraw` | Use when working with *.excalidraw or *.excalidraw.json files, user mentions diagrams/flowcharts, or requests architecture visualization - delegates all Excalidraw operations to subagents t… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 8 KB |
 | `explain-interface` | Helps you figure out how something was built on the web. | standalone | claude-code | 6 files, 30 KB |
 | `frontend-slides` | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slid… | ecc | claude-code | 7 files, 52 KB |
 | `frontend-slides` | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slid… | agents-std-store | agents-std | 3 files, 16 KB |
+| `google-workspace` | Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to create or change… | standalone | claude-code | 9 files, 220 KB |
 | `google-workspace-ops` | Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, summarize, edit, migrate, or… | ecc | claude-code | 1 files, 3 KB |
 | `grill-with-docs` | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. | agents-std-store | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 1 KB |
 | `humanizer` | Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Based on Wikipedia's comprehensive "Signs of AI writing"… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 18 KB |
 | `marp-slide` | Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request slide creation, presentations, or M… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 22 files, 83 KB |
 | `mermaid-diagrams` | Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or document software through diagrams including class diagrams (domain mod… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 8 files, 78 KB |
+| `ncr-writeup` | Writes the nonconformance report: what was found and measured, the specific requirement it violates cited to its document and locator, how many parts are actually suspect and why that scope… *(marketplace only)* | plugins | claude-code | 4 files, 33 KB |
 | `nutrient-document-processing` | Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images. | ecc | claude-code | 1 files, 6 KB |
-| `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations as PowerPoint (.pptx) fi… | standalone | claude-code | 56 files, 1.1 MB |
-| `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or ex… *(marketplace only)* | skills | claude-code | 56 files, 1.1 MB |
-| `Presentations` | Read, create or edit PowerPoint or Google Slides decks. Use for presentation, slide deck, PowerPoint, PPT, PPTX, or Google Slides requests. | presentations | codex | 113 files, 4.5 MB |
+| `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations as PowerPoint (.pptx) fi… | standalone | claude-code | 59 files, 1.2 MB |
+| `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or ex… *(marketplace only)* | skills | claude-code | 58 files, 1.2 MB |
+| `Presentations` | Read, create or edit presentations. Default to Spaces; follow the routing rules for PowerPoint/PPT/PPTX, Google Slides, templates and existing decks. | presentations | codex | 40 files, 627 KB |
 | `sales-enablement` | When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user mentions 'sales deck,' 'pitch deck,' 'one-pager,' '… | marketing-skills | claude-code | 6 files, 60 KB |
 | `ship-learn-next` | Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using the Ship-Learn-Next framework. Use when user wants to turn advice, less… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 10 KB |
 | `source-driven-development` | Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, so… | agent-skills | claude-code | 1 files, 10 KB |
-| `template-creator` | Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a reusable template from a reference do… | template-creator | codex | 3 files, 32 KB |
+| `template-creator` | Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a reusable template from a reference do… | template-creator | codex | 6 files, 72 KB |
 | `visual-explainer-test` | Generate a beautiful self-contained HTML page that visually explains a concept, system, architecture, workflow, or strategy. Use when the user says "explain this visually", "visual explaine… | standalone | claude-code | 1 files, 4 KB |
 | `wowerpoint` | Turn one document into a kawaii NotebookLM slide-deck PDF. Use for "wowerpoint this", "make a deck about <file>", "turn this report into slides", or any request to render a single document… | claude-mem | claude-code | 1 files, 9 KB |
 | `writing-clearly-and-concisely` | Use when writing prose humans will read—documentation, commit messages, error messages, explanations, reports, or UI text. Applies Strunk's timeless rules for clearer, stronger, more profes… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 7 files, 170 KB |
+| `xlsx` | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .t… *(marketplace only)* | skills | claude-code | 53 files, 1.1 MB |
 
 ## Detail
 
@@ -66,7 +71,7 @@ Stop and check this skill before finishing any reply to a question about how to 
 | Description cost | ~250 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-11 |
+| Last modified | 2026-12-04 |
 | Category source | keywords |
 | Content hash | `8be26e1f64b2` |
 
@@ -144,13 +149,13 @@ Extract clean article content from URLs (blog posts, articles, tutorials) and sa
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/article-extractor` |
+| Canonical path | `~/.claude/skills/.trash/1796871911328-17032-8a7cd04b96d9ef2cb141225d02bb47ee-pzftW7/article-extractor` |
 | Size | 1 files, 9 KB |
 | SKILL.md | 370 lines, ~2,411 tokens |
 | Description cost | ~55 tokens always in context |
 | Allowed tools | Bash,Write |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
 | Content hash | `953a8969c644` |
 
@@ -328,6 +333,27 @@ Use when writing or improving README files. Not all READMEs are the same — pro
 | Content hash | `4aa11606ecad` |
 | Bundled | `references`, `templates` |
 
+### `devrelay-knowledge`
+
+Fetch authoritative reference guides from the DevRelay knowledge base with get_knowledge_document — MLH (participant guide, organizer guide, Code of Conduct and hackathon rules), Global Hack Week, DEV (dev.to) community guidelines and AI-disclosure rules, DEV Challenges, and Hacktoberfest 2026. Use for any question about how these programs work — eligibility, rules, registering, submitting, judging, prizes, points, swag, Guilds, organizing a hackathon or Hack Day, posting on DEV — and reach for it before answering from memory or searching the web.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex, cursor |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.codex/skills/devrelay-knowledge` |
+| Size | 1 files, 6 KB |
+| SKILL.md | 93 lines, ~1,467 tokens |
+| Description cost | ~140 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-19 |
+| Category source | keywords |
+| Content hash | `39c54a159137` |
+
 ### `doc-coauthoring`
 
 Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.
@@ -345,13 +371,13 @@ Guide users through a structured workflow for co-authoring documentation. Use wh
 | Description cost | ~107 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
 | Content hash | `647d7873c1d6` |
 
 ### `docs`
 
-docs (living docs people share, comment on and edit; use only when the user asks for one: names a doc, document, page, memo, spec, PRD, runbook or write-up, asks for somewhere to share or keep editing something, or says yes to your doc offer; a plan, comparison, summary or notes asked in chat stays in chat (at most a one-line doc offer); a report, status update, recap or "something I can send them" with no form named → ask first: reply, doc or file?; tabs hold tables and live charts too; a pasted claude.ai/code/artifact/… link may be a doc: check with docs tools first; not HTML pages, apps or plain chat answers; a .docx/.pptx/.xlsx/PDF asked for by name → that format''s skill): asked for one → no docs-connector instructions in context? call the docs connector''s `guide` with topic.instructions first, then create the doc (headings only, no body) before any search, file read or plan, even with files attached. Documenting code means docstrings or repo docs, not a doc.
+docs (editable docs people share and comment on; the default for any document, named as a doc or not: a document, report, proposal, resume, cover letter, letter, contract, policy, form, template, worksheet, essay, handbook, guide, how-to, cheat sheet, SOP or other writing to keep, share, collaborate on, send, submit, print or sign; a doc exports to Word, PDF, Markdown or Google Docs, so needing a file to send, attach, upload, submit or print is no reason to pick Word, and a file nobody asked for is a doc, not Word; a plan, comparison, summary or notes asked in chat stays in chat; a pasted claude.ai artifact link may be a doc: check with docs tools first; Word or another file format named, tracked changes wanted, or a .docx to change or use as a template → that format''s skill): making one → if no docs-connector instructions are in context, call its `guide` (topic.instructions) first; then create the doc (headings only, no body) before any search, file read or plan, even with files attached.
 
 | Field | Value |
 |---|---|
@@ -359,16 +385,16 @@ docs (living docs people share, comment on and edit; use only when the user asks
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/docs` |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.claude/skills/.trash/1791287193319-2736-lk3rND/docs` |
 | Size | 1 files, 1 KB |
-| SKILL.md | 7 lines, ~307 tokens |
-| Description cost | ~247 tokens always in context |
+| SKILL.md | 7 lines, ~313 tokens |
+| Description cost | ~253 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-09-30 |
 | Category source | keywords |
-| Content hash | `11f386e027d3` |
+| Content hash | `4ca444740219` |
 
 ### `document`
 
@@ -437,7 +463,7 @@ Use up-to-date library and framework docs via Context7 MCP instead of training d
 
 ### `documents`
 
-Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted document artifacts inside the container, with a strict render-and-verify workflow. Use `render_docx.py` to generate page PNGs (and optional PDF) for visual QA, then iterate until layout is flawless before delivering the final document.
+Read, create, edit, redline, and comment on Word (.docx) documents. Render and inspect each page before delivering a created or edited document.
 
 | Field | Value |
 |---|---|
@@ -446,16 +472,38 @@ Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted do
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/documents/26.805.11740/skills/documents` |
-| Size | 78 files, 419 KB |
-| SKILL.md | 456 lines, ~9,954 tokens |
-| Description cost | ~79 tokens always in context |
+| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/documents/26.1213.11034/skills/documents` |
+| Size | 84 files, 433 KB |
+| SKILL.md | 158 lines, ~3,687 tokens |
+| Description cost | ~36 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-08-06 |
+| Last modified | 2026-12-02 |
 | Category source | keywords |
-| Content hash | `2a9ea2258cb0` |
+| Content hash | `396c8a46e409` |
 | Bundled | `agents`, `assets`, `examples`, `ooxml`, `references`, `scripts`, `tasks`, `troubleshooting` |
+
+### `docx`
+
+Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of Microsoft Word Documents, such as 'Word doc', 'word document', '.docx', '.dotx', 'microsoft doc'. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a deliverable as a Word or .docx file (to download, email or print), use this skill. However, if they ask for a document, page, report, memo, or notes WITHOUT naming a file format and the session offers Claude's own dedicated document or page skill or connector, use that instead, even if they will email or print it. Do NOT use for PDFs, spreadsheets, Google Docs, or coding unrelated to document generation.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/docx` |
+| Size | 62 files, 1.1 MB |
+| SKILL.md | 99 lines, ~2,337 tokens |
+| Description cost | ~234 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-05 |
+| Category source | keywords |
+| Content hash | `e514af556107` |
+| Bundled | `scripts`, `office`, `templates`, `helpers`, `schemas`, `validators`, `ecma`, `iso-iec29500-4_2016` |
 
 ### `docx`
 
@@ -470,13 +518,13 @@ Use this skill whenever the user wants to create, read, edit, or manipulate Word
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/plugins/marketplaces/anthropic-agent-skills/skills/docx` |
 | Size | 61 files, 1.1 MB |
-| SKILL.md | 92 lines, ~1,751 tokens |
+| SKILL.md | 93 lines, ~1,895 tokens |
 | Description cost | ~209 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-11 |
+| Last modified | 2026-12-04 |
 | Category source | keywords |
-| Content hash | `04e8e2d94e78` |
+| Content hash | `f693ef7a7b56` |
 | Bundled | `scripts`, `office`, `templates`, `helpers`, `schemas`, `validators`, `ecma`, `iso-iec29500-4_2016` |
 
 ### `excalidraw`
@@ -565,6 +613,28 @@ Create stunning, animation-rich HTML presentations from scratch or by converting
 | Category source | keywords |
 | Content hash | `53df3350469c` |
 | Bundled | `agents` |
+
+### `google-workspace`
+
+Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to create or change a Google Doc, Sheet or Slides file in their Google Drive. Triggers include: a request that names Google Docs, Sheets, Slides or Drive and asks to make, edit, format, copy, rename, move or trash a file; a docs.google.com link with a request to change that file, even a one-line fix or suggested edits; and any follow-up change to a Google file from earlier in the chat, even \"change it\" or \"add a tab\". Includes helper scripts for document positions, cell ranges and slide layout. However, if the user asks for a doc, deck or spreadsheet without naming Google, or gives a Google file only as source material for something new, use Claude's own output type instead. Do NOT use for read-only questions about a Google file, or for Word, Excel, PowerPoint or PDF files.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/google-workspace` |
+| Size | 9 files, 220 KB |
+| SKILL.md | 102 lines, ~4,292 tokens |
+| Description cost | ~240 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-01 |
+| Category source | keywords |
+| Content hash | `a22ea1a19d59` |
+| Bundled | `references`, `scripts` |
 
 ### `google-workspace-ops`
 
@@ -674,6 +744,28 @@ Comprehensive guide for creating software diagrams using Mermaid syntax. Use whe
 | Content hash | `0ce3de5723f5` |
 | Bundled | `references` |
 
+### `ncr-writeup`
+
+Writes the nonconformance report: what was found and measured, the specific requirement it violates cited to its document and locator, how many parts are actually suspect and why that scope rather than a narrower one, and where every one of them physically is across all five locations. Searches prior NCRs and CAPAs at the moment of writing and reports whether the earlier fix held. Where containment places parts at a customer, drafts the escape notification automatically against its contractual clock. Never asserts a requirement it cannot locate. Keeps the site's Quality Register of open NCRs up to date, and closes an NCR there when told to. Use when someone says \"write up this nonconformance,\" \"we found bad parts,\" \"raise an NCR,\" \"the inspector rejected this lot,\" \"a customer is complaining about a part,\" or \"close NCR-2026-0141.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/ncr-writeup` |
+| Size | 4 files, 33 KB |
+| SKILL.md | 384 lines, ~5,281 tokens |
+| Description cost | ~214 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `a9a5f144de10` |
+| Bundled | `reference` |
+
 ### `nutrient-document-processing`
 
 Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images.
@@ -707,14 +799,14 @@ Use this skill any time a .pptx or .potx file is involved in any way — as inpu
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/pptx` |
-| Size | 56 files, 1.1 MB |
-| SKILL.md | 242 lines, ~5,394 tokens |
+| Size | 59 files, 1.2 MB |
+| SKILL.md | 273 lines, ~7,299 tokens |
 | Description cost | ~241 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-12-05 |
 | Category source | keywords |
-| Content hash | `d214082385bf` |
+| Content hash | `5a2d229aaed1` |
 | Bundled | `scripts`, `office`, `helpers`, `schemas`, `validators`, `ecma`, `iso-iec29500-4_2016`, `mce` |
 
 ### `pptx`
@@ -729,19 +821,19 @@ Use this skill any time a .pptx or .potx file is involved in any way — as inpu
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/plugins/marketplaces/anthropic-agent-skills/skills/pptx` |
-| Size | 56 files, 1.1 MB |
-| SKILL.md | 239 lines, ~5,259 tokens |
+| Size | 58 files, 1.2 MB |
+| SKILL.md | 272 lines, ~7,159 tokens |
 | Description cost | ~185 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-11 |
+| Last modified | 2026-12-04 |
 | Category source | keywords |
-| Content hash | `7d70b450dac0` |
+| Content hash | `ec0de53b26fe` |
 | Bundled | `scripts`, `office`, `helpers`, `schemas`, `validators`, `ecma`, `iso-iec29500-4_2016`, `mce` |
 
 ### `Presentations`
 
-Read, create or edit PowerPoint or Google Slides decks. Use for presentation, slide deck, PowerPoint, PPT, PPTX, or Google Slides requests.
+Read, create or edit presentations. Default to Spaces; follow the routing rules for PowerPoint/PPT/PPTX, Google Slides, templates and existing decks.
 
 | Field | Value |
 |---|---|
@@ -750,16 +842,16 @@ Read, create or edit PowerPoint or Google Slides decks. Use for presentation, sl
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/presentations/26.805.11740/skills/presentations` |
-| Size | 113 files, 4.5 MB |
-| SKILL.md | 133 lines, ~3,282 tokens |
-| Description cost | ~35 tokens always in context |
+| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/presentations/26.1213.11034/skills/presentations` |
+| Size | 40 files, 627 KB |
+| SKILL.md | 266 lines, ~10,215 tokens |
+| Description cost | ~38 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-08-06 |
+| Last modified | 2026-12-04 |
 | Category source | keywords |
-| Content hash | `fce3ab6e031c` |
-| Bundled | `agents`, `artifact_tool_docs`, `assets`, `builtin_templates_support`, `container_tools`, `references`, `routing`, `template_following_scripts` |
+| Content hash | `a0a3e0784962` |
+| Bundled | `agents`, `assets`, `container_tools`, `domain_guidance`, `references`, `routing`, `tests` |
 
 ### `sales-enablement`
 
@@ -827,7 +919,7 @@ Grounds every implementation decision in official documentation. Use when you wa
 
 ### `template-creator`
 
-Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a reusable template from a reference document, presentation, spreadsheet, ImageGen or Product Design image, email, or Slack message, or explicitly asks to edit or update a passed artifact-template skill. Do not use for one-off creation from an existing template.
+Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a reusable template from a reference document, presentation, spreadsheet, Google Docs, Slides, or Sheets link, ImageGen or Product Design image, email, Slack message, or Site project, or explicitly asks to edit or update a passed artifact-template skill. Do not use for one-off creation from an existing template.
 
 | Field | Value |
 |---|---|
@@ -836,16 +928,16 @@ Create or update a reusable personal Codex artifact-template skill. Use when the
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/template-creator/26.805.11740/skills/template-creator` |
-| Size | 3 files, 32 KB |
-| SKILL.md | 140 lines, ~2,571 tokens |
-| Description cost | ~103 tokens always in context |
+| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/template-creator/26.1213.11034/skills/template-creator` |
+| Size | 6 files, 72 KB |
+| SKILL.md | 207 lines, ~4,811 tokens |
+| Description cost | ~116 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-08-06 |
+| Last modified | 2026-11-05 |
 | Category source | keywords |
-| Content hash | `7437d633b370` |
-| Bundled | `agents`, `scripts` |
+| Content hash | `12ae1952d1c4` |
+| Bundled | `agents`, `assets`, `host`, `scripts` |
 
 ### `visual-explainer-test`
 
@@ -910,3 +1002,25 @@ Use when writing prose humans will read—documentation, commit messages, error 
 | Category source | keywords |
 | Content hash | `6add980474fc` |
 | Bundled | `elements-of-style` |
+
+### `xlsx`
+
+Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.
+
+| Field | Value |
+|---|---|
+| Pack | skills |
+| Origin | marketplace `anthropic-agent-skills` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/anthropic-agent-skills/skills/xlsx` |
+| Size | 53 files, 1.1 MB |
+| SKILL.md | 105 lines, ~2,469 tokens |
+| Description cost | ~239 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-04 |
+| Category source | family-inference |
+| Content hash | `aace2ae255ee` |
+| Bundled | `scripts`, `office`, `helpers`, `schemas`, `validators`, `ecma`, `iso-iec29500-4_2016`, `mce` |

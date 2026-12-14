@@ -3,35 +3,37 @@
 [← back to the atlas](../README.md)
 
 The atlas scans this machine, so a skill that was looked at and passed over leaves no row
-anywhere. This is that shelf: **311 skills across 9 tracked repos**,
-**273 of them not on this disk**. Nothing here is loaded or loadable until it
+anywhere. This is that shelf: **548 skills across 11 tracked repos**,
+**547 of them not on this disk**. Nothing here is loaded or loadable until it
 is copied in.
 
-Generated **2026-09-19** from a shallow clone of each repo at the commit recorded on its page.
+Generated **2026-12-14** from a shallow clone of each repo at the commit recorded on its page.
 
 | Repo | Skills | Installed | Stars | License | Last push | Note |
 |---|---:|---:|---:|---|---|---|
-| [MengTo/Skills](mengto-skills.md) | 141 | 0 | 6,085 | MIT | 2026-09-17 | evaluated, not installed — mostly game dev and video, out of scope |
-| [Owl-Listener/designer-skills](owl-listener-designer-skills.md) | 111 | 0 | 2,688 | MIT | 2026-09-05 | evaluated, not installed — encyclopedic, restates known theory |
-| [addyosmani/agent-skills](addyosmani-agent-skills.md) | 25 | 25 | 96,637 | MIT | 2026-09-18 | installed 2026-09-19 — full-SDLC pack, 25 skills, all auto-invocable |
-| [emilkowalski/skills](emilkowalski-skills.md) | 13 | 0 | 38,771 | MIT | 2026-09-15 | installed 2026-09-07 — animation craft |
-| [jakubkrehel/skills](jakubkrehel-skills.md) | 11 | 11 | 6,903 | MIT | 2026-08-29 | installed 2026-09-07 — interface review |
-| [ConardLi/garden-skills](conardli-garden-skills.md) | 5 | 0 | 12,514 | MIT | 2026-07-12 | evaluated, not installed — overlaps the existing design pile |
-| [codeswithroh/tastemaker](codeswithroh-tastemaker.md) | 2 | 0 | 392 | MIT | 2026-09-10 | evaluated, not installed — duplicates design-dna |
-| [ayghri/i-have-adhd](ayghri-i-have-adhd.md) | 2 | 2 | 48,388 | MIT | 2026-09-16 | installed 2026-09-19 — ADHD output shaping, opt-in only |
-| [elayadesign/ai-design-skills](elayadesign-ai-design-skills.md) | 1 | 0 | 2,252 | MIT | 2026-07-29 | evaluated, not installed — overlaps landing-page-copywriter |
+| [MengTo/Skills](mengto-skills.md) | 301 | 1 | 10,434 | MIT | 2026-12-13 | evaluated, not installed — mostly game dev and video, out of scope |
+| [Owl-Listener/designer-skills](owl-listener-designer-skills.md) | 111 | 0 | 3,699 | MIT | 2026-11-30 | evaluated, not installed — encyclopedic, restates known theory |
+| [duncan-buildroom/freeskills](duncan-buildroom-freeskills.md) | 55 | 0 | 110 | — | 2026-10-14 | tracked for fable-goal, not installed — goal-prompt writer, overlaps prompt-optimizer |
+| [addyosmani/agent-skills](addyosmani-agent-skills.md) | 26 | 0 | 124,690 | MIT | 2026-12-03 | installed 2026-09-19 — full-SDLC pack, 25 skills, all auto-invocable |
+| [emilkowalski/skills](emilkowalski-skills.md) | 22 | 0 | 65,286 | MIT | 2026-12-13 | installed 2026-09-07 — animation craft |
+| [jakubkrehel/skills](jakubkrehel-skills.md) | 17 | 0 | 14,117 | MIT | 2026-12-12 | installed 2026-09-07 — interface review |
+| [ConardLi/garden-skills](conardli-garden-skills.md) | 8 | 0 | 16,725 | MIT | 2026-12-13 | evaluated, not installed — overlaps the existing design pile |
+| [codeswithroh/tastemaker](codeswithroh-tastemaker.md) | 2 | 0 | 656 | MIT | 2026-12-07 | evaluated, not installed — duplicates design-dna |
+| [elayadesign/ai-design-skills](elayadesign-ai-design-skills.md) | 2 | 0 | 17,629 | MIT | 2026-11-01 | evaluated, not installed — overlaps landing-page-copywriter |
+| [ayghri/i-have-adhd](ayghri-i-have-adhd.md) | 2 | 0 | 66,429 | MIT | 2026-12-10 | installed 2026-09-19 — ADHD output shaping, opt-in only |
+| [cloudflare/security-audit-skill](cloudflare-security-audit-skill.md) | 2 | 0 | 87,465 | MIT | 2026-12-14 | installed 2026-12-13 — multi-agent security audit, manual-only (/security-audit) |
 
 ## How a row is matched to this disk
 
 By SKILL.md content hash, the same digest the filesystem scan uses — never by name alone.
-14 upstream skills carry a name that something unrelated already occupies here;
+53 upstream skills carry a name that something unrelated already occupies here;
 they show as ⚠️ rather than as installed, because a name match is not the same skill.
 
 ## Why the rest are not installed
 
 The decision, with the evidence behind each grade, is in [../SOURCES.md](../SOURCES.md).
 The short version: a skill earns a slot by encoding a decision the model would not reach on
-its own. Installing all 273 would add roughly **19,481 tokens
+its own. Installing all 547 would add roughly **51,723 tokens
 to every request**, permanently, before one of them fired.
 
 ## Searching the shelf

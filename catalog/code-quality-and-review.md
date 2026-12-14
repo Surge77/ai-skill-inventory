@@ -1,6 +1,6 @@
 # Code Quality & Review
 
-32 skills — 24 installed, 8 available in a marketplace but not installed.
+32 skills — 23 installed, 9 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -15,16 +15,14 @@
 | `agent-pagerank-analyzer` | Agent skill for pagerank-analyzer - invoke with $agent-pagerank-analyzer *(marketplace only)* | agent-pack | claude-code | 1 files, 11 KB |
 | `agent-performance-analyzer` | Agent skill for performance-analyzer - invoke with $agent-performance-analyzer *(marketplace only)* | agent-pack | claude-code | 1 files, 5 KB |
 | `agent-reviewer` | Agent skill for reviewer - invoke with $agent-reviewer *(marketplace only)* | agent-pack | claude-code | 1 files, 8 KB |
-| `artifact-template-business-review` | Create a presentation using the Business Review template and its retained reference file. Use when the user selects or names Business Review. Review business performance, KPIs, segment resu… | openai-templates | codex | 5 files, 2.0 MB |
-| `artifact-template-operating-review` | Create a presentation using the Operating Review template and its retained reference file. Use when the user selects or names Operating Review. Run weekly operating reviews with scorecards,… | openai-templates | codex | 5 files, 338 KB |
 | `babysit` | Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are resolved. | claude-mem | claude-code | 1 files, 4 KB |
 | `caveman-review` | Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, "review this PR", or "review the diff". | caveman | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 4 KB |
 | `caveman-review` | Ultra-compressed code review comments. Cuts noise from PR feedback while preserving the actionable signal. Each comment is one line: location, problem, fix. Use when user says "review this… | caveman | claude-code | 2 files, 4 KB |
+| `ci-review` | The scan that the plugin's GitHub Action runs. *(marketplace only)* | plugins | claude-code | 1 files, 8 KB |
 | `code-review-and-quality` | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multi… | agent-skills | claude-code | 1 files, 20 KB |
 | `code-simplification` | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when revi… | agent-skills | claude-code | 1 files, 13 KB |
 | `coding-standards` | Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns. | ecc | claude-code | 1 files, 13 KB |
 | `coding-standards` | Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns. | agents-std-store | agents-std | 2 files, 13 KB |
-| `docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of 'Word doc', 'word document', '… | standalone | claude-code | 61 files, 1.1 MB |
 | `dotnet-patterns` | Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications. | ecc | claude-code | 1 files, 9 KB |
 | `github-code-review` | Comprehensive GitHub code review with AI-powered swarm coordination *(marketplace only)* | .agents | claude-code | 1 files, 27 KB |
 | `github-code-review` | Comprehensive GitHub code review with AI-powered swarm coordination *(marketplace only)* | .claude | claude-code | 1 files, 26 KB |
@@ -37,7 +35,9 @@
 | `receiving-code-review` | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not p… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 6 KB |
 | `receiving-code-review` | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not p… | superpowers | claude-code | 1 files, 6 KB |
 | `requesting-code-review` | Use when completing tasks, implementing major features, or before merging to verify work meets requirements | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 8 KB |
+| `requesting-code-review` | Use when completing tasks, implementing major features, or before merging to verify work meets requirements | superpowers | claude-code | 2 files, 9 KB |
 | `requesting-code-review` | Use when completing tasks, implementing major features, or before merging to verify work meets requirements | superpowers | claude-code | 2 files, 6 KB |
+| `review` | Review the current branch with Greptile | greptile | claude-code | 1 files, 3 KB |
 
 ## Detail
 
@@ -230,50 +230,6 @@ Agent skill for reviewer - invoke with $agent-reviewer
 | Category source | keywords |
 | Content hash | `296ab6824cc7` |
 
-### `artifact-template-business-review`
-
-Create a presentation using the Business Review template and its retained reference file. Use when the user selects or names Business Review. Review business performance, KPIs, segment results, strategic priorities, decisions, and outlook.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-business-review` |
-| Size | 5 files, 2.0 MB |
-| SKILL.md | 23 lines, ~369 tokens |
-| Description cost | ~60 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | keywords |
-| Content hash | `ea84e9503bf3` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-operating-review`
-
-Create a presentation using the Operating Review template and its retained reference file. Use when the user selects or names Operating Review. Run weekly operating reviews with scorecards, functional updates, risks, decisions, and action items.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-review` |
-| Size | 5 files, 338 KB |
-| SKILL.md | 23 lines, ~371 tokens |
-| Description cost | ~62 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | keywords |
-| Content hash | `60af5bc0fe7c` |
-| Bundled | `agents`, `assets` |
-
 ### `babysit`
 
 Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are resolved.
@@ -336,6 +292,27 @@ Ultra-compressed code review comments. Cuts noise from PR feedback while preserv
 | Last modified | 2026-05-16 |
 | Category source | keywords |
 | Content hash | `5b3bc4d4b84b` |
+
+### `ci-review`
+
+The scan that the plugin's GitHub Action runs.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/ci-review` |
+| Size | 1 files, 8 KB |
+| SKILL.md | 36 lines, ~1,961 tokens |
+| Description cost | ~12 tokens always in context |
+| Allowed tools | - Read - Glob - Grep |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `990ae08f084b` |
 
 ### `code-review-and-quality`
 
@@ -421,28 +398,6 @@ Baseline cross-project coding conventions for naming, readability, immutability,
 | Category source | keywords |
 | Content hash | `f0bb3176668a` |
 | Bundled | `agents` |
-
-### `docx`
-
-Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file (to download, email or print), use this skill. However, if they ask for a document, page, report, memo, or notes WITHOUT naming a file format and the session offers Claude's own dedicated document or page skill or connector, use that instead. Do NOT use for PDFs, spreadsheets, Google Docs, or coding unrelated to document generation.
-
-| Field | Value |
-|---|---|
-| Pack | standalone |
-| Origin | standalone |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/docx` |
-| Size | 61 files, 1.1 MB |
-| SKILL.md | 92 lines, ~1,773 tokens |
-| Description cost | ~254 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-17 |
-| Category source | keywords |
-| Content hash | `a8b3e3289604` |
-| Bundled | `scripts`, `office`, `templates`, `helpers`, `schemas`, `validators`, `ecma`, `iso-iec29500-4_2016` |
 
 ### `dotnet-patterns`
 
@@ -686,7 +641,7 @@ Use when completing tasks, implementing major features, or before merging to ver
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/requesting-code-review` |
 | Size | 2 files, 8 KB |
 | SKILL.md | 96 lines, ~739 tokens |
@@ -696,6 +651,27 @@ Use when completing tasks, implementing major features, or before merging to ver
 | Last modified | 2026-09-16 |
 | Category source | keywords |
 | Content hash | `3319538d8ec5` |
+
+### `requesting-code-review`
+
+Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/requesting-code-review` |
+| Size | 2 files, 9 KB |
+| SKILL.md | 96 lines, ~744 tokens |
+| Description cost | ~27 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | keywords |
+| Content hash | `d0d8ac55a5be` |
 
 ### `requesting-code-review`
 
@@ -717,3 +693,24 @@ Use when completing tasks, implementing major features, or before merging to ver
 | Last modified | 2026-02-11 |
 | Category source | keywords |
 | Content hash | `98f7b66963f0` |
+
+### `review`
+
+Review the current branch with Greptile
+
+| Field | Value |
+|---|---|
+| Pack | greptile |
+| Origin | plugin `greptile` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/greptile/1.3.1/skills/review` |
+| Size | 1 files, 3 KB |
+| SKILL.md | 64 lines, ~850 tokens |
+| Description cost | ~10 tokens always in context |
+| Allowed tools | Bash(node ${CLAUDE_PLUGIN_ROOT}/scripts/greptile.mjs:*) mcp__plugin_greptile_greptile__get_code_review mcp__plugin_greptile_greptile__list_code_reviews |
+| Model | — |
+| Last modified | 2026-11-07 |
+| Category source | keywords |
+| Content hash | `dd441f02c614` |

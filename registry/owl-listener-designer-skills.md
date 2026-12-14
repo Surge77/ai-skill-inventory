@@ -9,10 +9,10 @@ Designer Skills Collection: agentic skills, commands, and plugins for design —
 | Repo | https://github.com/Owl-Listener/designer-skills |
 | Skills published | 111 |
 | Installed here | 0 |
-| Stars / forks | 2,688 / 384 |
+| Stars / forks | 3,699 / 473 |
 | License | MIT |
-| Last push | 2026-09-05 |
-| Scanned at commit | `9a6930cf84a8` |
+| Last push | 2026-11-30 |
+| Scanned at commit | `42241ae6e1f7` |
 | Status | **Not installed** |
 | Starred | 2026-09-07 |
 

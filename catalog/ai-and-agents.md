@@ -1,6 +1,6 @@
 # AI & Agents
 
-212 skills — 80 installed, 132 available in a marketplace but not installed.
+217 skills — 87 installed, 130 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -19,7 +19,6 @@
 | `agency-sales-data-extraction-agent` | Agency agent wrapper for Sales Data Extraction Agent. AI agent specialized in monitoring Excel files and extracting key sales metrics (MTD, YTD, Year End) for internal live reporting | agency-roles | codex | 1 files, 3 KB |
 | `agency-specialized-mcp-builder` | Agency agent wrapper for MCP Builder. Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and… | agency-roles | codex | 1 files, 3 KB |
 | `agency-testing-tool-evaluator` | Agency agent wrapper for Tool Evaluator. Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and product… | agency-roles | codex | 1 files, 17 KB |
-| `Agent Development` | This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontmatter", "when to use description", "agent examples", "agent tools", "agen… *(marketplace only)* | plugins | claude-code | 7 files, 69 KB |
 | `agent-adaptive-coordinator` | Agent skill for adaptive-coordinator - invoke with $agent-adaptive-coordinator *(marketplace only)* | agent-pack | claude-code | 1 files, 16 KB |
 | `agent-agent` | Agent skill for agent - invoke with $agent-agent *(marketplace only)* | agent-pack | claude-code | 1 files, 25 KB |
 | `agent-agentic-payments` | Agent skill for agentic-payments - invoke with $agent-agentic-payments *(marketplace only)* | agent-pack | claude-code | 1 files, 5 KB |
@@ -94,25 +93,27 @@
 | `agentic-jujutsu` | Quantum-resistant, self-learning version control for AI agents with ReasoningBank intelligence and multi-agent coordination *(marketplace only)* | .claude | claude-code | 1 files, 19 KB |
 | `agentic-os` | Build persistent multi-agent operating systems on Claude Code. Covers kernel architecture, specialist agents, slash commands, file-based memory, scheduled automation, and state management w… | ecc | claude-code | 1 files, 12 KB |
 | `agents-sdk` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. | agents-std-store | claude-code, shared-store | 20 files, 47 KB |
-| `ai-sdk` | Vercel AI SDK expert guidance. Use when building AI-powered features — chat interfaces, text generation, structured output, tool calling, agents, MCP integration, streaming, embeddings, rer… | vercel | claude-code | 11 files, 80 KB |
-| `ai-sdk` | Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2)… | vercel | claude-code | 5 files, 25 KB |
+| `ai-gateway` | Vercel AI Gateway guidance for setup, model discovery, authentication, routing, fallbacks, virtual models, evaluation models, BYOK, budgets, spend reporting, observability, compatible APIs,… | vercel | claude-code | 8 files, 69 KB |
+| `ai-sdk` | Vercel AI SDK expert guidance. Use when building AI-powered features — chat interfaces, text generation, structured output, tool calling, agents, MCP integration, streaming, embeddings, rer… | vercel | claude-code | 4 files, 43 KB |
+| `ai-sdk` | Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2)… | vercel | claude-code | 1 files, 6 KB |
 | `ai-sdk` | Vercel AI SDK expert guidance. Use when building AI-powered features — chat interfaces, text generation, structured output, tool calling, agents, MCP integration, streaming, embeddings, rer… | vercel | codex | 7 files, 26 KB |
 | `autonomous-loops` | Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems. | ecc | claude-code | 1 files, 25 KB |
 | `benchmark-agents` | Advanced AI agent benchmark scenarios that push Vercel's cutting-edge platform features — Workflow SDK, AI Gateway, MCP, Chat SDK, Queues, Flags, Sandbox, and multi-agent orchestration. Des… | vercel | claude-code | 2 files, 26 KB |
-| `benchmark-sandbox` | Run vercel-plugin eval scenarios in Vercel Sandboxes instead of local WezTerm panels. Provisions ephemeral microVMs with Claude Code + plugin pre-installed, runs benchmark prompts, extracts… | vercel | claude-code | 9 files, 193 KB |
 | `blueprint` | Turn a one-line objective into a step-by-step construction plan for multi-session, multi-agent engineering projects. Each step has a self-contained context brief so a fresh agent can execut… | ecc | claude-code | 1 files, 5 KB |
-| `build-agents` | Default guidance for building AI agents. Use for generic requests to build, create, scaffold, design, architect, or implement an AI agent, agent app, tool-calling agent, durable agent, mult… | vercel | claude-code | 1 files, 6 KB |
+| `build-agents` | Default guidance for building AI agents. Use for generic requests to build, create, scaffold, design, architect, or implement an AI agent, agent app, tool-calling agent, durable agent, mult… | vercel | claude-code | 2 files, 6 KB |
 | `build-mcp-app` | This skill should be used when the user wants to build an "MCP app", add "interactive UI" or "widgets" to an MCP server, "render components in chat", build "MCP UI resources", make a tool t… *(marketplace only)* | plugins | claude-code | 7 files, 47 KB |
 | `cavecrew` | Decision guide for delegating to caveman-style subagents. Tells the main thread WHEN to spawn `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit), or `cavecrew-reviewe… | caveman | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 4 KB |
 | `chat-format` | Format prompts for different LLM providers with chat templates and HNSW-powered context retrieval *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `claims` | Claims-based authorization for agents and operations. Grant, revoke, and verify permissions for secure multi-agent coordination. Use when: permission management, access control, secure oper… *(marketplace only)* | .agents | claude-code | 1 files, 2 KB |
-| `claude-api` | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the targ… *(marketplace only)* | skills | claude-code | 70 files, 1.1 MB |
-| `claude-automation-recommender` | Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize their Claude… *(marketplace only)* | plugins | claude-code | 6 files, 42 KB |
+| `claude-api` | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the targ… *(marketplace only)* | skills | claude-code | 117 files, 2.6 MB |
+| `claude-automation-recommender` | Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize their Claude… *(marketplace only)* | plugins | claude-code | 6 files, 43 KB |
 | `claude-devfleet` | Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. | ecc | claude-code | 1 files, 6 KB |
 | `claude-md-improver` | Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against temp… *(marketplace only)* | plugins | claude-code | 4 files, 15 KB |
-| `claude-opus-4-5-migration` | Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update their codebase, prompts, or API calls to use Opus 4.5. Handles model… *(marketplace only)* | plugins | claude-code | 3 files, 12 KB |
-| `claude-security` | The Claude Security menu — pick a job: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), or suggest patc… *(marketplace only)* | plugins | claude-code | 7 files, 106 KB |
+| `claude-security` | Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), triage existing findings (another sca… *(marketplace only)* | plugins | claude-code | 10 files, 159 KB |
 | `command-creator` | This skill should be used when creating a Claude Code slash command. Use when users ask to "create a command", "make a slash command", "add a command", or want to document a workflow as a r… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 4 files, 46 KB |
+| `computer-use` | Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or fo… | standalone | claude-code | 2 files, 10 KB |
+| `computer-use` | Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or fo… | standalone | claude-code | 2 files, 14 KB |
+| `computer-use` | Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or fo… | standalone | claude-code | 2 files, 14 KB |
 | `context-budget` | Audits Claude Code context window consumption across agents, skills, MCP servers, and rules. Identifies bloat, redundant components, and produces prioritized token-savings recommendations. | standalone | claude-code | 1 files, 6 KB |
 | `context-engineering-collection` | A comprehensive collection of Agent Skills for context engineering, harness engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, evaluating,… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 506 files, 11.2 MB |
 | `context-mode-ops` | Manage context-mode GitHub issues, PRs, releases, and marketing with parallel subagent army. Orchestrates 10-20 dynamic agents per task. Use when triaging issues, reviewing PRs, releasing v… | context-mode | claude-code | 9 files, 89 KB |
@@ -122,6 +123,7 @@
 | `create-subagent` | Create custom subagents for specialized AI tasks. Use when you want to create a new type of subagent, set up ta[REDACTED] agents, configure code reviewers, debuggers, or domain-specific ass… | standalone | cursor | 1 files, 6 KB |
 | `daa-agent` | Create and adapt Dynamic Agentic Architecture agents that learn and evolve *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `data-scraper-agent` | Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Scrapes on a schedule, enriches data with a free LLM (Ge… | ecc | claude-code | 1 files, 24 KB |
+| `devrelay-challenges` | Active DEV Challenges, MLH hackathons, and community events via the DEV Events API — deadlines, judging rubrics, sponsor tracks, prize categories, and FAQs from `full_details`. Surface them… | standalone | codex, cursor | 1 files, 9 KB |
 | `dispatching-parallel-agents` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 6 KB |
 | `dispatching-parallel-agents` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies | superpowers | claude-code | 1 files, 6 KB |
 | `dmux-workflows` | Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running mult… | ecc | claude-code | 1 files, 6 KB |
@@ -130,8 +132,8 @@
 | `eval-harness` | Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles | ecc | claude-code | 1 files, 7 KB |
 | `eval-harness` | Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles | agents-std-store | agents-std | 2 files, 6 KB |
 | `evaluation` | This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensional rubrics, quality gates, production monitoring, baseline comparis… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 49 KB |
-| `eve` | eve framework guidance for durable AI agents and agent-powered applications. Use when creating, editing, or debugging an eve project, when the user explicitly asks for eve, or when the buil… | vercel | claude-code | 3 files, 12 KB |
-| `eve` | Build durable backend AI agents with the eve framework. Use when creating, editing, or debugging an eve project — agent instructions, skills, tools, connections, channels, sandboxes, subage… | vercel | claude-code | 1 files, 2 KB |
+| `eve` | eve framework guidance for durable AI agents and agent-powered applications. Use when creating, editing, or debugging an eve project, when the user explicitly asks for eve, or when the buil… | vercel | claude-code | 4 files, 11 KB |
+| `eve` | Build durable backend AI agents with the eve framework. Use when creating, editing, or debugging an eve project — agent instructions, skills, tools, connections, channels, sandboxes, subage… | vercel | claude-code | 1 files, 1 KB |
 | `eve` | Build durable AI agents and agent-powered applications with the eve framework. Use when creating, editing, or debugging an eve project, or when choosing architecture for a new agent or agen… | vercel | codex | 2 files, 5 KB |
 | `everything-claude-code` | Development conventions and patterns for everything-claude-code. JavaScript project with conventional commits. | agents-std-store | agents-std | 2 files, 12 KB |
 | `exa-search` | Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural… | ecc | claude-code | 1 files, 4 KB |
@@ -152,9 +154,12 @@
 | `hive-mind-advanced` | Advanced Hive Mind collective intelligence system for queen-led multi-agent coordination with consensus mechanisms and persistent memory *(marketplace only)* | .claude | claude-code | 1 files, 17 KB |
 | `Hooks Automation` | Automated coordination, formatting, and learning from Claude Code operations using intelligent hooks with MCP integration. Includes pre$post task hooks, session management, Git integration,… *(marketplace only)* | .agents | claude-code | 1 files, 32 KB |
 | `Hooks Automation` | Automated coordination, formatting, and learning from Claude Code operations using intelligent hooks with MCP integration. Includes pre/post task hooks, session management, Git integration,… *(marketplace only)* | .claude | claude-code | 1 files, 32 KB |
+| `hosted` | Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an ID (also to fix it), check on a project, or say how to add this repository. Loa… *(marketplace only)* | plugins | claude-code | 1 files, 9 KB |
 | `hosted-agents` | This skill should be used when designing hosted or background agent infrastructure: sandboxed execution, remote coding environments, warm pools, session persistence, multiplayer collaborati… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 57 KB |
 | `init-project` | Initialize a new Ruflo project with MCP tools, hooks, and agent configuration *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `investigation-mode` | Orchestrated debugging coordinator. Triggers on frustration signals (stuck, hung, broken, waiting) and systematically triages: runtime logs → workflow status → browser verify → deploy/env.… | vercel | codex | 2 files, 9 KB |
+| `is-agentic` | Score how ready a website, domain, or public MCP endpoint is for AI agents using Is Agentic, and read or act on the resulting report. Use when asked to check a site's agent readiness, get i… | vercel | claude-code | 3 files, 9 KB |
+| `is-agentic` | Score how ready a website, domain, or public MCP endpoint is for AI agents using Is Agentic, and read or act on the resulting report. Use when asked to check a site's agent readiness, get i… | vercel | claude-code | 1 files, 4 KB |
 | `knowledge-agent` | Build and query AI-powered knowledge bases from claude-mem observations. Use when users want to create focused "brains" from their observation history, ask questions about past work pattern… | claude-mem | claude-code | 1 files, 2 KB |
 | `latent-briefing` | This skill should be used when the user asks to \"share memory between agents\", \"KV cache compaction for multi-agent\", \"orchestrator worker context\", \"latent briefing\", \"reduce work… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 16 KB |
 | `learn` | Use this skill when the user wants intellectual understanding — learning how or why something works, not getting a task done or soliciting Claude's judgment. Trigger for: - Explicit learnin… | standalone | claude-code | 2 files, 24 KB |
@@ -162,8 +167,7 @@
 | `llm-trading-agent-security` | Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend limits, pre-send simulation, circuit breakers, MEV protection, and key h… | ecc | claude-code | 1 files, 5 KB |
 | `long-horizon-prompting` | This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent or a parallel multi-agent orchestration attacking a hard problem: pseu… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 5 files, 64 KB |
 | `managed-agent` | Run an Anthropic Claude Managed Agent — a cloud agent harness (container + filesystem + tools), the cloud counterpart of the local wasm-agent runtime *(marketplace only)* | plugins | claude-code | 1 files, 5 KB |
-| `MCP Integration` | This skill should be used when the user asks to "add MCP server", "integrate MCP", "configure MCP in plugin", "use .mcp.json", "set up Model Context Protocol", "connect external service", m… *(marketplace only)* | plugins | claude-code | 7 files, 46 KB |
-| `mcp-integration` | This skill should be used when the user asks to "add MCP server", "integrate MCP", "configure MCP in plugin", "use .mcp.json", "set up Model Context Protocol", "connect external service", m… *(marketplace only)* | plugins | claude-code | 7 files, 45 KB |
+| `mcp-integration` | This skill should be used when the user asks to "add MCP server", "integrate MCP", "configure MCP in plugin", "use .mcp.json", "set up Model Context Protocol", "connect external service", m… *(marketplace only)* | plugins | claude-code | 7 files, 46 KB |
 | `memory-bridge` | Bridge Claude Code auto-memory into AgentDB with ONNX embeddings, deduplicate, and enable unified cross-project search *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `memory-management` | AgentDB memory system with HNSW vector search. Provides 150x-12,500x faster pattern retrieval, persistent storage, and semantic search capabilities for learning and knowledge management. Us… *(marketplace only)* | .agents | claude-code | 3 files, 4 KB |
 | `memory-management` | AgentDB memory system with HNSW vector search. Use when: need to store patterns, search for solutions, semantic lookup. Skip when: no learning needed, ephemeral tasks. *(marketplace only)* | v3 | claude-code | 1 files, 1 KB |
@@ -171,7 +175,7 @@
 | `multi-agent-patterns` | This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordination, explicit handoffs, parallel execution, or a decision on whether m… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 52 KB |
 | `neural-train` | Train SONA + MicroLoRA neural patterns from successful task completions; runs the DISTILL + CONSOLIDATE phases of the 4-step pipeline *(marketplace only)* | plugins | claude-code | 1 files, 4 KB |
 | `neural-training` | Neural pattern training with SONA (Self-Optimizing Neural Architecture), MoE (Mixture of Experts), and EWC++ for knowledge consolidation. Use when: pattern learning, model optimization, kno… *(marketplace only)* | .agents | claude-code | 1 files, 2 KB |
-| `openai-docs` | Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, customization, automations, and self-knowledge—including 'you,' 'your,' 'this app,' or 'this coding… | standalone | codex | 17 files, 91 KB |
+| `openai-docs` | API first-timers, Codex/Work Q&A. If the user already has an OpenAI API integration, skip this skill for API questions and use the developer docs. Read this skill before answering how Codex… | standalone | codex | 17 files, 91 KB |
 | `project-development` | This skill should be used for project-level decisions about LLM-powered systems: whether an LLM is the right primitive for the task at hand, the shape of a multi-stage batch or agent pipeli… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 4 files, 75 KB |
 | `prompt-engineering-patterns` | This skill should be used when the user asks to "optimize a prompt", "improve prompt performance", "design a prompt template", "write better prompts", "debug prompt issues", "use chain-of-t… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 10 files, 83 KB |
 | `prompt-lookup` | Activates when the user asks about AI prompts, needs prompt templates, wants to search for prompts, or mentions prompts.chat. Use for discovering, retrieving, and improving prompts. | prompts-chat | claude-code | 1 files, 2 KB |
@@ -191,6 +195,7 @@
 | `stream-chain` | Stream-JSON chaining for multi-agent pipelines, data transformation, and sequential workflows *(marketplace only)* | .agents | claude-code | 1 files, 13 KB |
 | `stream-chain` | Stream-JSON chaining for multi-agent pipelines, data transformation, and sequential workflows *(marketplace only)* | .claude | claude-code | 1 files, 13 KB |
 | `subagent-driven-development` | Use when executing implementation plans with independent tasks in the current session | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 7 files, 55 KB |
+| `subagent-driven-development` | Use when executing implementation plans with independent tasks in the current session | superpowers | claude-code | 15 files, 64 KB |
 | `subagent-driven-development` | Use when executing implementation plans with independent tasks in the current session | superpowers | claude-code | 4 files, 14 KB |
 | `Swarm Orchestration` | Orchestrate multi-agent swarms with agentic-flow for parallel task execution, dynamic topology, and intelligent coordination. Use when scaling beyond single agents, implementing complex wor… *(marketplace only)* | .claude | claude-code | 1 files, 4 KB |
 | `swarm-advanced` | Advanced swarm orchestration patterns for research, development, testing, and complex distributed workflows *(marketplace only)* | .agents | claude-code | 1 files, 24 KB |
@@ -211,11 +216,11 @@
 | `V3 MCP Optimization` | MCP server optimization and transport layer enhancement for claude-flow v3. Implements connection pooling, load balancing, tool registry optimization, and performance monitoring for sub-100… *(marketplace only)* | .claude | claude-code | 1 files, 22 KB |
 | `V3 Memory Unification` | Unify 6+ memory systems into AgentDB with HNSW indexing for 150x-12,500x search improvements. Implements ADR-006 (Unified Memory Service) and ADR-009 (Hybrid Memory Backend). *(marketplace only)* | .agents | claude-code | 1 files, 5 KB |
 | `V3 Swarm Coordination` | 15-agent hierarchical mesh coordination for v3 implementation. Orchestrates parallel execution across security, core, and integration domains following 10 ADRs with 14-week timeline. *(marketplace only)* | .agents | claude-code | 1 files, 12 KB |
+| `vercel-agent` | Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved actions, and product installation. Use when configuring or working with Ve… | vercel | claude-code | 2 files, 5 KB |
 | `Verification & Quality Assurance` | Comprehensive truth scoring, code quality verification, and automatic rollback system with 0.95 accuracy threshold for ensuring high-quality agent outputs and codebase reliability. *(marketplace only)* | .agents | claude-code | 1 files, 20 KB |
 | `Verification & Quality Assurance` | Comprehensive truth scoring, code quality verification, and automatic rollback system with 0.95 accuracy threshold for ensuring high-quality agent outputs and codebase reliability. *(marketplace only)* | .claude | claude-code | 1 files, 20 KB |
 | `wasm-agent` | Create and manage sandboxed WASM agents for isolated code execution *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
-| `workflow` | Vercel Workflow SDK expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume, retries, step-based execution, or crash-safe orche… | vercel | claude-code | 3 files, 89 KB |
-| `workflow` | Vercel Workflow SDK expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume, retries, step-based execution, or crash-safe orche… | vercel | claude-code | 3 files, 89 KB |
+| `workflow` | Vercel Workflow SDK expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume, retries, step-based execution, or crash-safe orche… | vercel | claude-code | 4 files, 99 KB |
 | `workflow` | Vercel Workflow DevKit (WDK) expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume, retries, step-based execution, or crash-s… | vercel | codex | 3 files, 30 KB |
 | `workflow-automation` | Workflow creation, execution, and template management. Automates complex multi-step processes with agent coordination. Use when: automating processes, creating reusable workflows, orchestra… *(marketplace only)* | .agents | claude-code | 1 files, 2 KB |
 
@@ -494,28 +499,6 @@ Agency agent wrapper for Tool Evaluator. Expert technology assessment specialist
 | Last modified | 2026-03-13 |
 | Category source | keywords |
 | Content hash | `b657f65cc36d` |
-
-### `Agent Development`
-
-This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontmatter", "when to use description", "agent examples", "agent tools", "agent colors", "autonomous agent", or needs guidance on agent structure, system prompts, triggering conditions, or agent development best practices for Claude Code plugins.
-
-| Field | Value |
-|---|---|
-| Pack | plugins |
-| Origin | marketplace `claude-code-plugins` |
-| Status | available, not installed |
-| Tools it reaches | claude-code |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/marketplaces/claude-code-plugins/plugins/plugin-dev/skills/agent-development` |
-| Size | 7 files, 69 KB |
-| SKILL.md | 416 lines, ~2,608 tokens |
-| Description cost | ~90 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-19 |
-| Category source | keywords |
-| Content hash | `24c8e83f9ebf` |
-| Bundled | `examples`, `references`, `scripts` |
 
 ### `agent-adaptive-coordinator`
 
@@ -912,7 +895,7 @@ This skill should be used when the user asks to "create an agent", "add an agent
 | Description cost | ~90 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `e8998e53c678` |
 | Bundled | `examples`, `references`, `scripts` |
@@ -2073,6 +2056,28 @@ Build, debug, or review Cloudflare Agents SDK applications using the agents pack
 | Content hash | `f10814c0b0f8` |
 | Bundled | `references` |
 
+### `ai-gateway`
+
+Vercel AI Gateway guidance for setup, model discovery, authentication, routing, fallbacks, virtual models, evaluation models, BYOK, budgets, spend reporting, observability, compatible APIs, and coding-agent configuration. Use when adding AI Gateway to an app, migrating provider calls, choosing models or providers, centralizing model configuration, evaluating application state, debugging gateway requests, or running `vercel ai-gateway` commands.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/ai-gateway` |
+| Size | 8 files, 69 KB |
+| SKILL.md | 294 lines, ~4,611 tokens |
+| Description cost | ~112 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `945752c8cee4` |
+| Bundled | `references` |
+
 ### `ai-sdk`
 
 Vercel AI SDK expert guidance. Use when building AI-powered features — chat interfaces, text generation, structured output, tool calling, agents, MCP integration, streaming, embeddings, reranking, image generation, or working with any LLM provider.
@@ -2083,17 +2088,17 @@ Vercel AI SDK expert guidance. Use when building AI-powered features — chat in
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/ai-sdk` |
-| Size | 11 files, 80 KB |
-| SKILL.md | 388 lines, ~5,054 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/ai-sdk` |
+| Size | 4 files, 43 KB |
+| SKILL.md | 388 lines, ~5,405 tokens |
 | Description cost | ~63 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `3dd710b23c04` |
-| Bundled | `references`, `upstream` |
+| Content hash | `ef7adc7c1b27` |
+| Bundled | `upstream` |
 
 ### `ai-sdk`
 
@@ -2105,17 +2110,16 @@ Answer questions about the AI SDK and help build AI-powered features. Use when d
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/ai-sdk/upstream` |
-| Size | 5 files, 25 KB |
-| SKILL.md | 79 lines, ~1,191 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/ai-sdk/upstream` |
+| Size | 1 files, 6 KB |
+| SKILL.md | 79 lines, ~1,480 tokens |
 | Description cost | ~151 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `f87221e0d601` |
-| Bundled | `references` |
+| Content hash | `95b4b0ec0ff6` |
 
 ### `ai-sdk`
 
@@ -2128,13 +2132,13 @@ Vercel AI SDK expert guidance. Use when building AI-powered features — chat in
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/ai-sdk` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/ai-sdk` |
 | Size | 7 files, 26 KB |
 | SKILL.md | 150 lines, ~1,629 tokens |
 | Description cost | ~63 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `4a2e70a6fbfc` |
 | Bundled | `agents`, `references` |
@@ -2170,38 +2174,16 @@ Advanced AI agent benchmark scenarios that push Vercel's cutting-edge platform f
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/.claude/skills/benchmark-agents` |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/.claude/skills/benchmark-agents` |
 | Size | 2 files, 26 KB |
-| SKILL.md | 311 lines, ~3,719 tokens |
+| SKILL.md | 311 lines, ~3,716 tokens |
 | Description cost | ~66 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `e402c89c97df` |
-
-### `benchmark-sandbox`
-
-Run vercel-plugin eval scenarios in Vercel Sandboxes instead of local WezTerm panels. Provisions ephemeral microVMs with Claude Code + plugin pre-installed, runs benchmark prompts, extracts hook artifacts, and produces coverage reports.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/.claude/skills/benchmark-sandbox` |
-| Size | 9 files, 193 KB |
-| SKILL.md | 388 lines, ~5,587 tokens |
-| Description cost | ~59 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-02 |
-| Category source | keywords |
-| Content hash | `ed4cc8dbaad9` |
-| Bundled | `spike` |
+| Content hash | `2c43fa309d6c` |
 
 ### `blueprint`
 
@@ -2234,16 +2216,16 @@ Default guidance for building AI agents. Use for generic requests to build, crea
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/build-agents` |
-| Size | 1 files, 6 KB |
-| SKILL.md | 174 lines, ~1,484 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/build-agents` |
+| Size | 2 files, 6 KB |
+| SKILL.md | 185 lines, ~1,625 tokens |
 | Description cost | ~56 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `17c1e5705c3c` |
+| Content hash | `a9bde421c797` |
 
 ### `build-mcp-app`
 
@@ -2262,7 +2244,7 @@ This skill should be used when the user wants to build an "MCP app", add "intera
 | Description cost | ~114 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `d66f9b04a223` |
 | Bundled | `references` |
@@ -2342,14 +2324,14 @@ Reference for the Claude API / Anthropic SDK — model ids, pricing, params, str
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/plugins/marketplaces/anthropic-agent-skills/skills/claude-api` |
-| Size | 70 files, 1.1 MB |
-| SKILL.md | 573 lines, ~21,693 tokens |
+| Size | 117 files, 2.6 MB |
+| SKILL.md | 641 lines, ~28,905 tokens |
 | Description cost | ~270 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-11 |
+| Last modified | 2026-12-04 |
 | Category source | keywords |
-| Content hash | `8de05eebc8b2` |
+| Content hash | `797070e3cb95` |
 | Bundled | `csharp`, `curl`, `go`, `java`, `php`, `python`, `ruby`, `shared` |
 
 ### `claude-automation-recommender`
@@ -2364,14 +2346,14 @@ Analyze a codebase and recommend Claude Code automations (hooks, subagents, skil
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-code-setup/skills/claude-automation-recommender` |
-| Size | 6 files, 42 KB |
-| SKILL.md | 290 lines, ~2,749 tokens |
+| Size | 6 files, 43 KB |
+| SKILL.md | 291 lines, ~2,793 tokens |
 | Description cost | ~89 tokens always in context |
 | Allowed tools | Read, Glob, Grep, Bash |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
-| Content hash | `7e64b26465b5` |
+| Content hash | `f17f00df390e` |
 | Bundled | `references` |
 
 ### `claude-devfleet`
@@ -2412,36 +2394,14 @@ Audit and improve CLAUDE.md files in repositories. Use when user asks to check, 
 | Description cost | ~85 tokens always in context |
 | Allowed tools | Read, Glob, Grep, Bash, Edit |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `159624e19a03` |
 | Bundled | `references` |
 
-### `claude-opus-4-5-migration`
-
-Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update their codebase, prompts, or API calls to use Opus 4.5. Handles model string updates and prompt adjustments for known Opus 4.5 behavioral differences. Does NOT migrate Haiku 4.5.
-
-| Field | Value |
-|---|---|
-| Pack | plugins |
-| Origin | marketplace `claude-code-plugins` |
-| Status | available, not installed |
-| Tools it reaches | claude-code |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/marketplaces/claude-code-plugins/plugins/claude-opus-4-5-migration/skills/claude-opus-4-5-migration` |
-| Size | 3 files, 12 KB |
-| SKILL.md | 106 lines, ~1,187 tokens |
-| Description cost | ~75 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-19 |
-| Category source | keywords |
-| Content hash | `ec58cf49eecf` |
-| Bundled | `references` |
-
 ### `claude-security`
 
-The Claude Security menu — pick a job: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), or suggest patches (findings turned into targeted patch files, each verified by a panel of agents, that you apply when you choose).
+Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), triage existing findings (another scanner's SARIF file or an earlier report, checked against the code), or suggest patches (findings turned into targeted patch files, each analyzed by a panel of agents, that you apply when you choose). Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, to triage, validate or prioritize a SARIF file's or an earlier report's findings with the Claude Security plugin, or to fix or patch the findings of a report that this plugin wrote.
 
 | Field | Value |
 |---|---|
@@ -2451,14 +2411,14 @@ The Claude Security menu — pick a job: scan the codebase (the whole repository
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/claude-security` |
-| Size | 7 files, 106 KB |
-| SKILL.md | 70 lines, ~1,312 tokens |
-| Description cost | ~77 tokens always in context |
-| Allowed tools | - Read - Write - Glob - Grep - AskUserQuestion - Workflow - Workflow(claude-security:scan) - Agent(claude-security:scan-inventory, claude-security:scan-researcher, claude-security:scan-verifier, claude-security:scan-loader, claude-security:patch-generator, claude-security:patch-verifier, claude-security:explore) - Bash(date *) - Bash(ls *) - Bash(wc *) - Bash(mkdir -p *) - Bash(git *) - Bash(GIT_CONFIG_GLOBAL=/dev/null GIT_TERMINAL_PROMPT=0 git *) - Bash(find . -maxdepth 1 -type d -name "CLAUDE-SECURITY-2*") - Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/render_report.py" *) - Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/save_result.py" *) - Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/write_scan_meta.py" *) - Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/keep-waiting.sh" *) - Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/patch_artifacts.py" *) - Bash(sleep *) - Bash(GIT_TERMINAL_PROMPT=0 git *) |
+| Size | 10 files, 159 KB |
+| SKILL.md | 66 lines, ~1,743 tokens |
+| Description cost | ~172 tokens always in context |
+| Allowed tools | - Read - Glob - Grep - AskUserQuestion |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
-| Content hash | `c466f4b51a75` |
+| Content hash | `221e1e552b9c` |
 | Bundled | `jobs`, `specs` |
 
 ### `command-creator`
@@ -2482,6 +2442,69 @@ This skill should be used when creating a Claude Code slash command. Use when us
 | Category source | keywords |
 | Content hash | `8dd8a112f7bf` |
 | Bundled | `references` |
+
+### `computer-use`
+
+Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/.trash/1791287193319-2736-lCV3O1/computer-use` |
+| Size | 2 files, 10 KB |
+| SKILL.md | 68 lines, ~2,317 tokens |
+| Description cost | ~234 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-26 |
+| Category source | keywords |
+| Content hash | `c5d405caab0e` |
+
+### `computer-use`
+
+Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/.trash/1794071571375-12888-42f8e0a923ea9941e373f66b88b66c66-pqr6cg/computer-use` |
+| Size | 2 files, 14 KB |
+| SKILL.md | 83 lines, ~3,215 tokens |
+| Description cost | ~234 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-10-29 |
+| Category source | keywords |
+| Content hash | `79e4349ac097` |
+
+### `computer-use`
+
+Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/computer-use` |
+| Size | 2 files, 14 KB |
+| SKILL.md | 83 lines, ~3,243 tokens |
+| Description cost | ~234 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-03 |
+| Category source | keywords |
+| Content hash | `d7b62f649d07` |
 
 ### `context-budget`
 
@@ -2673,6 +2696,27 @@ Build a fully automated AI-powered data collection agent for any public source �
 | Category source | keywords |
 | Content hash | `78834659c297` |
 
+### `devrelay-challenges`
+
+Active DEV Challenges, MLH hackathons, and community events via the DEV Events API — deadlines, judging rubrics, sponsor tracks, prize categories, and FAQs from `full_details`. Surface them unprompted when the user's work could qualify; use when they describe a project, name a deadline, sponsor, prize, or hackathon, or hit a milestone worth entering. Covers what the tracks are and how they are judged — for the credits attached to those tracks use devrelay-offers, for a sponsor's Agent Skills use devrelay-sponsor-skills, and to actually submit use devrelay-mlh-submissions.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex, cursor |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.codex/skills/devrelay-challenges` |
+| Size | 1 files, 9 KB |
+| SKILL.md | 174 lines, ~2,284 tokens |
+| Description cost | ~146 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-19 |
+| Category source | keywords |
+| Content hash | `89ce348da37c` |
+
 ### `dispatching-parallel-agents`
 
 Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
@@ -2854,16 +2898,16 @@ eve framework guidance for durable AI agents and agent-powered applications. Use
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/eve` |
-| Size | 3 files, 12 KB |
-| SKILL.md | 170 lines, ~1,536 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/eve` |
+| Size | 4 files, 11 KB |
+| SKILL.md | 149 lines, ~1,356 tokens |
 | Description cost | ~146 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `a0212dfcbc40` |
+| Content hash | `15da10479ba9` |
 | Bundled | `upstream` |
 
 ### `eve`
@@ -2876,16 +2920,16 @@ Build durable backend AI agents with the eve framework. Use when creating, editi
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/eve/upstream` |
-| Size | 1 files, 2 KB |
-| SKILL.md | 58 lines, ~531 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/eve/upstream` |
+| Size | 1 files, 1 KB |
+| SKILL.md | 37 lines, ~350 tokens |
 | Description cost | ~54 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `67deda6e689a` |
+| Content hash | `afe4638fc602` |
 
 ### `eve`
 
@@ -2898,13 +2942,13 @@ Build durable AI agents and agent-powered applications with the eve framework. U
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/eve` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/eve` |
 | Size | 2 files, 5 KB |
 | SKILL.md | 139 lines, ~1,198 tokens |
 | Description cost | ~151 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `04fcc05f1b8c` |
 | Bundled | `agents` |
@@ -3312,6 +3356,27 @@ Automated coordination, formatting, and learning from Claude Code operations usi
 | Category source | keywords |
 | Content hash | `d8bfb3ec7dab` |
 
+### `hosted`
+
+Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an ID (also to fix it), check on a project, or say how to add this repository. Load it before reading from a Claude Security connector or MCP tool: when the user asks about hosted Claude Security projects or findings, or pastes a claude.ai/security link, a find_... ID, or a prompt copied from Claude Security. Not for resolving or reopening a finding, nor for a project's documents.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/hosted` |
+| Size | 1 files, 9 KB |
+| SKILL.md | 82 lines, ~2,330 tokens |
+| Description cost | ~123 tokens always in context |
+| Allowed tools | - AskUserQuestion |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `55f262432100` |
+
 ### `hosted-agents`
 
 This skill should be used when designing hosted or background agent infrastructure: sandboxed execution, remote coding environments, warm pools, session persistence, multiplayer collaboration, self-spawning agents, or Modal-style sandboxes.
@@ -3366,16 +3431,59 @@ Orchestrated debugging coordinator. Triggers on frustration signals (stuck, hung
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/investigation-mode` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/investigation-mode` |
 | Size | 2 files, 9 KB |
 | SKILL.md | 277 lines, ~2,396 tokens |
 | Description cost | ~57 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `c6b121b0fe10` |
 | Bundled | `agents` |
+
+### `is-agentic`
+
+Score how ready a website, domain, or public MCP endpoint is for AI agents using Is Agentic, and read or act on the resulting report. Use when asked to check a site's agent readiness, get its Is Agentic score, fetch a scored report as JSON, or fix the issues that lower a site's score.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/is-agentic` |
+| Size | 3 files, 9 KB |
+| SKILL.md | 72 lines, ~1,050 tokens |
+| Description cost | ~72 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `5df3b4043c59` |
+| Bundled | `upstream` |
+
+### `is-agentic`
+
+Score how ready a website, domain, or public MCP endpoint is for AI agents using Is Agentic, and read or act on the resulting report. Use when asked to check a site's agent readiness, get its Is Agentic score, fetch a scored report as JSON, or fix the issues that lower a site's score.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/is-agentic/upstream` |
+| Size | 1 files, 4 KB |
+| SKILL.md | 62 lines, ~978 tokens |
+| Description cost | ~72 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `01ee320e323c` |
 
 ### `knowledge-agent`
 
@@ -3437,7 +3545,7 @@ Use this skill when the user wants intellectual understanding — learning how o
 | Description cost | ~246 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
 | Content hash | `3ed32b5355db` |
 
@@ -3526,28 +3634,6 @@ Run an Anthropic Claude Managed Agent — a cloud agent harness (container + fil
 | Category source | keywords |
 | Content hash | `569d5616a32b` |
 
-### `MCP Integration`
-
-This skill should be used when the user asks to "add MCP server", "integrate MCP", "configure MCP in plugin", "use .mcp.json", "set up Model Context Protocol", "connect external service", mentions "${CLAUDE_PLUGIN_ROOT} with MCP", or discusses MCP server types (SSE, stdio, HTTP, WebSocket). Provides comprehensive guidance for integrating Model Context Protocol servers into Claude Code plugins for external tool and service integration.
-
-| Field | Value |
-|---|---|
-| Pack | plugins |
-| Origin | marketplace `claude-code-plugins` |
-| Status | available, not installed |
-| Tools it reaches | claude-code |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/marketplaces/claude-code-plugins/plugins/plugin-dev/skills/mcp-integration` |
-| Size | 7 files, 46 KB |
-| SKILL.md | 555 lines, ~3,130 tokens |
-| Description cost | ~110 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-19 |
-| Category source | keywords |
-| Content hash | `144d8525277c` |
-| Bundled | `examples`, `references` |
-
 ### `mcp-integration`
 
 This skill should be used when the user asks to "add MCP server", "integrate MCP", "configure MCP in plugin", "use .mcp.json", "set up Model Context Protocol", "connect external service", mentions "${CLAUDE_PLUGIN_ROOT} with MCP", or discusses MCP server types (SSE, stdio, HTTP, WebSocket). Provides comprehensive guidance for integrating Model Context Protocol servers into Claude Code plugins for external tool and service integration.
@@ -3560,12 +3646,12 @@ This skill should be used when the user asks to "add MCP server", "integrate MCP
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/mcp-integration` |
-| Size | 7 files, 45 KB |
+| Size | 7 files, 46 KB |
 | SKILL.md | 555 lines, ~3,133 tokens |
 | Description cost | ~110 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `3a8c73fc7cad` |
 | Bundled | `examples`, `references` |
@@ -3722,7 +3808,7 @@ Neural pattern training with SONA (Self-Optimizing Neural Architecture), MoE (Mi
 
 ### `openai-docs`
 
-Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, customization, automations, and self-knowledge—including 'you,' 'your,' 'this app,' or 'this coding agent' when they refer to Codex—and for OpenAI APIs/products and ChatGPT Work. Also use for model choice/migration, prompting, SDKs, Responses, Realtime, agents, evals, and Chat/Work/Codex comparisons. Do not use for generic app/software tasks that merely mention Codex.
+API first-timers, Codex/Work Q&A. If the user already has an OpenAI API integration, skip this skill for API questions and use the developer docs. Read this skill before answering how Codex or ChatGPT Work behaves, where to find a feature, or how to configure or troubleshoot this app or coding agent. This includes conversation history, model and cache behavior, instruction precedence, permissions, and tool availability. Use for API onboarding only when the user is connecting to the OpenAI API for the first time. Skip action requests, such as scheduling an automation, and tasks fully answered by supplied text or data.
 
 | Field | Value |
 |---|---|
@@ -3733,13 +3819,13 @@ Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubles
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.codex/skills/.system/openai-docs` |
 | Size | 17 files, 91 KB |
-| SKILL.md | 39 lines, ~1,369 tokens |
-| Description cost | ~116 tokens always in context |
+| SKILL.md | 23 lines, ~772 tokens |
+| Description cost | ~156 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
-| Content hash | `2a860a157e27` |
+| Content hash | `2cd7292c1a86` |
 | Bundled | `agents`, `assets`, `references`, `scripts` |
 
 ### `project-development`
@@ -3971,7 +4057,7 @@ Perform a read-only, defect-first review of a specified code change and return e
 | Description cost | ~58 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `f53558561e05` |
 | Bundled | `agents` |
@@ -4015,7 +4101,7 @@ Generate an explorable HTML report of Claude Code session usage (tokens, cache, 
 | Description cost | ~39 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `786892c24d60` |
 
@@ -4135,7 +4221,7 @@ Use when executing implementation plans with independent tasks in the current se
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/subagent-driven-development` |
 | Size | 7 files, 55 KB |
 | SKILL.md | 569 lines, ~8,085 tokens |
@@ -4146,6 +4232,28 @@ Use when executing implementation plans with independent tasks in the current se
 | Category source | keywords |
 | Content hash | `45f51f16259e` |
 | Bundled | `scripts` |
+
+### `subagent-driven-development`
+
+Use when executing implementation plans with independent tasks in the current session
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/subagent-driven-development` |
+| Size | 15 files, 64 KB |
+| SKILL.md | 340 lines, ~4,935 tokens |
+| Description cost | ~22 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | keywords |
+| Content hash | `7c8382861852` |
+| Bundled | `references`, `scripts` |
 
 ### `subagent-driven-development`
 
@@ -4570,6 +4678,27 @@ Unify 6+ memory systems into AgentDB with HNSW indexing for 150x-12,500x search 
 | Category source | keywords |
 | Content hash | `968998b2eabb` |
 
+### `vercel-agent`
+
+Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved actions, and product installation. Use when configuring or working with Vercel's AI assistant.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-agent` |
+| Size | 2 files, 5 KB |
+| SKILL.md | 110 lines, ~1,196 tokens |
+| Description cost | ~53 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `71a83bdda981` |
+
 ### `Verification & Quality Assurance`
 
 Comprehensive truth scoring, code quality verification, and automatic rollback system with 0.95 accuracy threshold for ensuring high-quality agent outputs and codebase reliability.
@@ -4644,37 +4773,15 @@ Vercel Workflow SDK expert guidance. Use when building durable workflows, long-r
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/workflow` |
-| Size | 3 files, 89 KB |
-| SKILL.md | 1222 lines, ~11,301 tokens |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/workflow` |
+| Size | 4 files, 99 KB |
+| SKILL.md | 1258 lines, ~12,556 tokens |
 | Description cost | ~55 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `64b66ed66782` |
-| Bundled | `upstream` |
-
-### `workflow`
-
-Vercel Workflow SDK expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume, retries, step-based execution, or crash-safe orchestration with Vercel Workflow.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 3 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.49.0/skills/workflow` |
-| Size | 3 files, 89 KB |
-| SKILL.md | 1222 lines, ~11,300 tokens |
-| Description cost | ~55 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-12 |
-| Category source | keywords |
-| Content hash | `20d6fa5336ea` |
+| Content hash | `9e35f7b15025` |
 | Bundled | `upstream` |
 
 ### `workflow`
@@ -4688,13 +4795,13 @@ Vercel Workflow DevKit (WDK) expert guidance. Use when building durable workflow
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/workflow` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/workflow` |
 | Size | 3 files, 30 KB |
 | SKILL.md | 881 lines, ~7,099 tokens |
 | Description cost | ~57 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `917ced0afa7f` |
 | Bundled | `agents`, `references` |

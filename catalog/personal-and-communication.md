@@ -1,15 +1,14 @@
 # Personal & Communication
 
-13 skills — 12 installed, 1 available in a marketplace but not installed.
+12 skills — 11 installed, 1 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
 | Skill | What it does | Pack | Tools | Size |
 |---|---|---|---|---|
 | `agent-browser` | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, te… | agent-pack | claude-code, codex | 1 files, 3 KB |
-| `artifact-template-operating-calendar` | Create a spreadsheet using the Operating Calendar template and its retained reference file. Use when the user selects or names Operating Calendar. Plan annual and monthly operating mileston… | openai-templates | codex | 5 files, 136 KB |
-| `chat-sdk` | Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — Slack, Telegram, Microsoft Teams, Discord, Google Chat, GitHub, Linear — with a single codebase. Covers the Cha… | vercel | claude-code | 3 files, 27 KB |
-| `chat-sdk` | Build multi-platform chat bots with Chat SDK (`chat` npm package). Use when developers want to (1) Build a Slack, Teams, Google Chat, Discord, Telegram, GitHub, Linear, or WhatsApp bot, (2)… | vercel | claude-code | 1 files, 9 KB |
+| `chat-sdk` | Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — Slack, Telegram, Microsoft Teams, Discord, Google Chat, GitHub, Linear — with a single codebase. Covers the Cha… | vercel | claude-code | 4 files, 24 KB |
+| `chat-sdk` | Build multi-platform chat bots with Chat SDK (`chat` npm package). Use when developers want to scaffold a bot with create-chat-sdk, build a Slack, Teams, Google Chat, Discord, Telegram, Git… | vercel | claude-code | 1 files, 7 KB |
 | `chat-sdk` | Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — Slack, Telegram, Microsoft Teams, Discord, Google Chat, GitHub, Linear — with a single codebase. Covers the Cha… | vercel | codex | 2 files, 11 KB |
 | `cost-conversation` | Per-conversation cost view — list every session in cost-tracking with started-at, message count, top model, and total cost *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `daily-meeting-update` | Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status update', 'what did I do yesterday', 'prepare for meeting', 'morning update… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 23 KB |
@@ -43,28 +42,6 @@ Browser automation CLI for AI agents. Use when the user needs to interact with w
 | Category source | keywords |
 | Content hash | `1af376a8f8cb` |
 
-### `artifact-template-operating-calendar`
-
-Create a spreadsheet using the Operating Calendar template and its retained reference file. Use when the user selects or names Operating Calendar. Plan annual and monthly operating milestones, campaigns, launches, deadlines, and recurring events.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-calendar` |
-| Size | 5 files, 136 KB |
-| SKILL.md | 23 lines, ~375 tokens |
-| Description cost | ~62 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | keywords |
-| Content hash | `37a4fb7d998a` |
-| Bundled | `agents`, `assets` |
-
 ### `chat-sdk`
 
 Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — Slack, Telegram, Microsoft Teams, Discord, Google Chat, GitHub, Linear — with a single codebase. Covers the Chat class, adapters, threads, messages, cards, modals, streaming, state management, and webhook setup.
@@ -75,21 +52,21 @@ Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — 
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/chat-sdk` |
-| Size | 3 files, 27 KB |
-| SKILL.md | 333 lines, ~3,342 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/chat-sdk` |
+| Size | 4 files, 24 KB |
+| SKILL.md | 204 lines, ~3,027 tokens |
 | Description cost | ~74 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `bb0938d20515` |
+| Content hash | `f284bcf89e89` |
 | Bundled | `upstream` |
 
 ### `chat-sdk`
 
-Build multi-platform chat bots with Chat SDK (`chat` npm package). Use when developers want to (1) Build a Slack, Teams, Google Chat, Discord, Telegram, GitHub, Linear, or WhatsApp bot, (2) Use Chat SDK to handle mentions, direct messages, subscribed threads, reactions, slash commands, cards, modals, files, or AI streaming, (3) Set up webhook routes or multi-adapter bots, (4) Send rich cards or streamed AI responses to chat platforms, (5) Build or maintain a custom adapter or state adapter. Triggers on "chat sdk", "chat bot", "slack bot", "teams bot", "google chat bot", "discord bot", "telegram bot", "whatsapp bot", "@chat-adapter", "@chat-adapter/state-", "custom adapter", "state adapter", "build adapter", and building bots that work across multiple chat platforms.
+Build multi-platform chat bots with Chat SDK (`chat` npm package). Use when developers want to scaffold a bot with create-chat-sdk, build a Slack, Teams, Google Chat, Discord, Telegram, GitHub, Linear, or WhatsApp bot, handle mentions, direct messages, subscribed threads, reactions, slash commands, cards, modals, files, or AI streaming, set up webhook routes or multi-adapter bots, send rich cards or streamed AI responses to chat platforms, or build a custom adapter or state adapter.
 
 | Field | Value |
 |---|---|
@@ -97,16 +74,16 @@ Build multi-platform chat bots with Chat SDK (`chat` npm package). Use when deve
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/chat-sdk/upstream` |
-| Size | 1 files, 9 KB |
-| SKILL.md | 210 lines, ~2,301 tokens |
-| Description cost | ~194 tokens always in context |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/chat-sdk/upstream` |
+| Size | 1 files, 7 KB |
+| SKILL.md | 72 lines, ~1,916 tokens |
+| Description cost | ~122 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `45f889854e8e` |
+| Content hash | `68eab25890b9` |
 
 ### `chat-sdk`
 
@@ -119,13 +96,13 @@ Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — 
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/chat-sdk` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/chat-sdk` |
 | Size | 2 files, 11 KB |
 | SKILL.md | 289 lines, ~2,840 tokens |
 | Description cost | ~74 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `b0e81d32eab0` |
 | Bundled | `agents` |
@@ -256,7 +233,7 @@ Knowledge and utilities for creating animated GIFs optimized for Slack. Provides
 | Description cost | ~57 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
 | Content hash | `0c5b61f69069` |
 | Bundled | `core` |

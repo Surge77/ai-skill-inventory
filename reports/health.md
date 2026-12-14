@@ -43,14 +43,13 @@ A skill with no `description` in its frontmatter is never selected by the model,
 
 ## Marketplace skills not installed
 
-329 skills sit in cloned marketplace repositories under `~/.claude/plugins/marketplaces/` without being installed. They cost disk, not context.
+352 skills sit in cloned marketplace repositories under `~/.claude/plugins/marketplaces/` without being installed. They cost disk, not context.
 
 | Marketplace | Skills waiting |
 |---|---:|
 | `ruflo` | 278 |
-| `claude-plugins-official` | 28 |
-| `claude-code-plugins` | 9 |
-| `anthropic-agent-skills` | 8 |
+| `claude-plugins-official` | 59 |
+| `anthropic-agent-skills` | 9 |
 | `thedotmack` | 3 |
 | `prompts.chat` | 2 |
 | `Mixedbread-Grep` | 1 |

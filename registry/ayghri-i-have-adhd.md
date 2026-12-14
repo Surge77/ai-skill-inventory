@@ -8,12 +8,12 @@ A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 |---|---|
 | Repo | https://github.com/ayghri/i-have-adhd |
 | Skills published | 2 |
-| Installed here | 2 |
-| Stars / forks | 48,388 / 2,811 |
+| Installed here | 0 |
+| Stars / forks | 66,429 / 3,926 |
 | License | MIT |
-| Last push | 2026-09-16 |
-| Scanned at commit | `b15d0be58f55` |
-| Status | **Fully installed** |
+| Last push | 2026-12-10 |
+| Scanned at commit | `658a9d0ff51e` |
+| Status | **Not installed** |
 | Starred | 2026-09-19 |
 
 > installed 2026-09-19 — ADHD output shaping, opt-in only
@@ -28,13 +28,15 @@ A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 
 | Skill | On disk | Trigger | Size | Desc tokens | Description |
 |---|:---:|:---:|---:|---:|---|
-| `i-have-adhd` | ✅ | slash-only | 7 KB | 61 | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific… |
+| `i-have-adhd` | ⚠️ | slash-only | 7 KB | 61 | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific… |
 
 ### `skills`
 
 | Skill | On disk | Trigger | Size | Desc tokens | Description |
 |---|:---:|:---:|---:|---:|---|
-| `i-have-adhd` | ✅ | slash-only | 7 KB | 61 | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific… |
+| `i-have-adhd` | ⚠️ | slash-only | 7 KB | 61 | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific… |
+
+2 of these share a name with an unrelated skill already on this disk. Installing one would collide — rename it on the way in.
 
 ## Installing one of these
 

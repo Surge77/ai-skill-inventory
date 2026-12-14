@@ -2,21 +2,21 @@
 
 Every AI coding skill installed on one machine, scanned, deduplicated, categorised and documented.
 
-Generated **2026-09-19** from a live filesystem scan of 2,835 skill directories across 13 AI tools.
+Generated **2026-12-14** from a live filesystem scan of 2,700 skill directories across 13 AI tools.
 
 ## The numbers
 
 | | |
 |---|---|
-| Unique skills (deduplicated by content hash) | **1,269** |
-| Skill directories on disk | 2,835 |
+| Unique skills (deduplicated by content hash) | **1,292** |
+| Skill directories on disk | 2,700 |
 | Installed and loadable | 940 |
-| Sitting in a marketplace, not installed | 329 |
-| Shared across more than one tool | 169 |
+| Sitting in a marketplace, not installed | 352 |
+| Shared across more than one tool | 180 |
 | Symlinks into the shared store | 923 |
 | **Broken (empty directory, no SKILL.md)** | **1** |
-| Same name, different content | 143 |
-| Subagents | 118 |
+| Same name, different content | 144 |
+| Subagents | 46 |
 | Slash commands | 76 |
 | MCP servers | 28 |
 | Installed Claude Code plugins | 35 |
@@ -33,35 +33,35 @@ Generated **2026-09-19** from a live filesystem scan of 2,835 skill directories 
 
 | Category | Skills | |
 |---|---:|---|
-| AI & Agents | 212 | [open](catalog/ai-and-agents.md) |
-| Frontend & UI | 127 | [open](catalog/frontend-and-ui.md) |
-| DevOps & Infra | 88 | [open](catalog/devops-and-infra.md) |
+| AI & Agents | 217 | [open](catalog/ai-and-agents.md) |
+| Frontend & UI | 129 | [open](catalog/frontend-and-ui.md) |
+| Planning & Product | 88 | [open](catalog/planning-and-product.md) |
 | Marketing & Growth | 83 | [open](catalog/marketing-and-growth.md) |
-| Planning & Product | 78 | [open](catalog/planning-and-product.md) |
-| Meta & Skill Tooling | 74 | [open](catalog/meta-and-skill-tooling.md) |
-| Backend & APIs | 59 | [open](catalog/backend-and-apis.md) |
-| Debugging & Performance | 44 | [open](catalog/debugging-and-performance.md) |
-| Testing & QA | 41 | [open](catalog/testing-and-qa.md) |
-| Docs & Writing | 40 | [open](catalog/docs-and-writing.md) |
-| Security | 35 | [open](catalog/security.md) |
+| Meta & Skill Tooling | 72 | [open](catalog/meta-and-skill-tooling.md) |
+| Backend & APIs | 63 | [open](catalog/backend-and-apis.md) |
+| DevOps & Infra | 51 | [open](catalog/devops-and-infra.md) |
+| Debugging & Performance | 46 | [open](catalog/debugging-and-performance.md) |
+| Docs & Writing | 45 | [open](catalog/docs-and-writing.md) |
+| Testing & QA | 42 | [open](catalog/testing-and-qa.md) |
+| Security | 39 | [open](catalog/security.md) |
 | Code Quality & Review | 32 | [open](catalog/code-quality-and-review.md) |
 | Data & Databases | 28 | [open](catalog/data-and-databases.md) |
-| Business & Ops | 27 | [open](catalog/business-and-ops.md) |
-| Git & Workflow | 22 | [open](catalog/git-and-workflow.md) |
+| Business & Ops | 25 | [open](catalog/business-and-ops.md) |
 | Games & XR | 22 | [open](catalog/games-and-xr.md) |
-| Languages & Frameworks | 21 | [open](catalog/languages-and-frameworks.md) |
+| Languages & Frameworks | 22 | [open](catalog/languages-and-frameworks.md) |
 | Media & Content | 20 | [open](catalog/media-and-content.md) |
-| Research & Analysis | 18 | [open](catalog/research-and-analysis.md) |
-| Browser & Automation | 14 | [open](catalog/browser-and-automation.md) |
-| Personal & Communication | 13 | [open](catalog/personal-and-communication.md) |
-| Uncategorized | 171 | [open](catalog/uncategorized.md) |
+| Git & Workflow | 20 | [open](catalog/git-and-workflow.md) |
+| Research & Analysis | 19 | [open](catalog/research-and-analysis.md) |
+| Browser & Automation | 17 | [open](catalog/browser-and-automation.md) |
+| Personal & Communication | 12 | [open](catalog/personal-and-communication.md) |
+| Uncategorized | 200 | [open](catalog/uncategorized.md) |
 
 ## Where the skills live
 
 | Tool | Unique skills reachable |
 |---|---:|
-| claude-code | 960 |
-| codex | 272 |
+| claude-code | 986 |
+| codex | 269 |
 | shared-store | 163 |
 | continue | 140 |
 | factory | 140 |
@@ -69,7 +69,7 @@ Generated **2026-09-19** from a live filesystem scan of 2,835 skill directories 
 | qwen-code | 140 |
 | roo-code | 140 |
 | trae | 135 |
-| cursor | 120 |
+| cursor | 131 |
 | cline | 107 |
 | agents-std | 33 |
 | gemini | 1 |
@@ -80,19 +80,19 @@ Generated **2026-09-19** from a live filesystem scan of 2,835 skill directories 
 |---|---:|
 | `agents-std-store` | 187 |
 | `ecc` | 176 |
+| `plugins` | 157 |
 | `agency-roles` | 156 |
-| `plugins` | 135 |
-| `vercel` | 131 |
+| `standalone` | 122 |
+| `vercel` | 107 |
 | `agent-pack` | 100 |
-| `standalone` | 97 |
 | `marketing-skills` | 69 |
 | `.agents` | 45 |
 | `.claude` | 35 |
 | `agent-skills` | 25 |
-| `openai-templates` | 20 |
-| `superpowers` | 14 |
+| `superpowers` | 24 |
 | `claude-mem` | 13 |
 | `caveman` | 11 |
+| `skills` | 8 |
 
 ## Reports
 
@@ -108,10 +108,10 @@ Generated **2026-09-19** from a live filesystem scan of 2,835 skill directories 
 
 ## Inventory
 
-- [Subagents](inventory/agents.md) (118)
+- [Subagents](inventory/agents.md) (46)
 - [Slash commands](inventory/commands.md) (76)
 - [MCP servers](inventory/mcp-servers.md) (28)
-- [Hooks](inventory/hooks.md) (5)
+- [Hooks](inventory/hooks.md) (1)
 - [Plugins](inventory/plugins.md) (35)
 
 ## Data
@@ -133,10 +133,10 @@ To correct a category, add the skill's hash or name to `tools/overrides.json` an
 
 ## How categorisation works
 
-Keyword scoring over the skill name and its frontmatter description, with pack prefixes (`agency-`, `agent-`, `caveman-`) stripped first so that `agent-authentication` classifies as backend rather than as an agent skill. A skill the keywords cannot place inherits the dominant category of its own pack, and is marked `family-inference`. What neither reaches stays **Uncategorized** rather than being forced into a bucket — 171 skills are honestly unplaced.
+Keyword scoring over the skill name and its frontmatter description, with pack prefixes (`agency-`, `agent-`, `caveman-`) stripped first so that `agent-authentication` classifies as backend rather than as an agent skill. A skill the keywords cannot place inherits the dominant category of its own pack, and is marked `family-inference`. What neither reaches stays **Uncategorized** rather than being forced into a bucket — 200 skills are honestly unplaced.
 
 | Source | Skills |
 |---|---:|
-| keywords | 1013 |
-| none | 171 |
-| family-inference | 85 |
+| keywords | 1019 |
+| none | 200 |
+| family-inference | 73 |

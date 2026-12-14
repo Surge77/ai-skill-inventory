@@ -1,6 +1,6 @@
 # Debugging & Performance
 
-44 skills — 28 installed, 16 available in a marketplace but not installed.
+46 skills — 28 installed, 18 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -33,7 +33,6 @@
 | `error-handling-patterns` | Master error handling patterns across languages including exceptions, Result types, error propagation, and graceful degradation to build resilient applications. Use when implementing error… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 17 KB |
 | `golang-error-handling` | Idiomatic Golang error handling — creation, wrapping with %w, errors.Is/As, errors.Join, custom error types, sentinel errors, panic/recover, the single handling rule, structured logging wit… | standalone | codex | 5 files, 36 KB |
 | `golang-performance` | Golang performance optimization patterns and methodology - if X bottleneck, then apply Y. Covers allocation reduction, CPU efficiency, memory layout, GC tuning, pooling, caching, and hot-pa… | standalone | codex | 9 files, 170 KB |
-| `next-best-practices` | Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling | vercel | claude-code | 21 files, 85 KB |
 | `observe-trace` | Trace agent execution by collecting spans and building a trace tree for a task *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `Pair Programming` | AI-assisted pair programming with multiple modes (driver$navigator$switch), real-time verification, quality monitoring, and comprehensive testing. Supports TDD, debugging, refactoring, and… *(marketplace only)* | .agents | claude-code | 1 files, 25 KB |
 | `Pair Programming` | AI-assisted pair programming with multiple modes (driver/navigator/switch), real-time verification, quality monitoring, and comprehensive testing. Supports TDD, debugging, refactoring, and… *(marketplace only)* | .claude | claude-code | 1 files, 25 KB |
@@ -42,13 +41,16 @@
 | `performance-analysis` | Comprehensive performance analysis, bottleneck detection, and optimization recommendations for Claude Flow swarms *(marketplace only)* | .claude | claude-code | 1 files, 15 KB |
 | `performance-optimization` | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals o… | agent-skills | claude-code | 1 files, 21 KB |
 | `reasoning-trace-optimizer` | Debug and optimize AI agents by analyzing reasoning traces, context degradation, tool confusion, instruction drift, repeated task failures, and performance regressions. | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 63 files, 596 KB |
+| `root-cause-capa` | Reads sensor history, inspection measurements, maintenance records and prior tickets onto one verified timeline, runs the pattern checks in code rather than by eye — SPC drift, clustering b… *(marketplace only)* | plugins | claude-code | 5 files, 41 KB |
+| `supplier-escape-to-alternate-source` | Runs the cross-area chain from a nonconformance traced to purchased material through to an alternate-source RFQ: writes the NCR and its containment, establishes root cause against the suppl… *(marketplace only)* | plugins | claude-code | 1 files, 10 KB |
 | `systematic-debugging` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 11 files, 40 KB |
+| `systematic-debugging` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | superpowers | claude-code | 6 files, 28 KB |
 | `systematic-debugging` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | superpowers | claude-code | 11 files, 40 KB |
 | `token-optimizer` | Audit your OpenClaw setup for token waste, context bloat, and cost optimization opportunities | token-optimizer | claude-code | 1 files, 2 KB |
 | `token-optimizer` | Find the ghost tokens. Audit Claude Code or Codex setup, see where context goes, fix it. Use when context feels tight. | token-optimizer | claude-code | 67 files, 5.1 MB |
-| `turbopack` | Turbopack expert guidance. Use when configuring the Next.js bundler, optimizing HMR, debugging build issues, or understanding the Turbopack vs Webpack differences. | vercel | claude-code | 1 files, 11 KB |
 | `turbopack` | Turbopack expert guidance. Use when configuring the Next.js bundler, optimizing HMR, debugging build issues, or understanding the Turbopack vs Webpack differences. | vercel | codex | 2 files, 10 KB |
 | `V3 Performance Optimization` | Achieve aggressive v3 performance targets: 2.49x-7.47x Flash Attention speedup, 150x-12,500x search improvements, 50-75% memory reduction. Comprehensive benchmarking and optimization suite. *(marketplace only)* | .agents | claude-code | 1 files, 12 KB |
+| `vercel-tracing` | Set up OpenTelemetry instrumentation for Vercel Tracing and query the resulting spans. Use when adding or fixing `@vercel/otel`, wiring a framework's server startup hook (Next.js, SvelteKit… | vercel | claude-code | 14 files, 59 KB |
 | `web-perf` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. | agents-std-store | claude-code, shared-store | 1 files, 8 KB |
 
 ## Detail
@@ -629,28 +631,6 @@ Golang performance optimization patterns and methodology - if X bottleneck, then
 | Content hash | `c2ffb1b5ff66` |
 | Bundled | `assets`, `evals`, `references` |
 
-### `next-best-practices`
-
-Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/nextjs/upstream` |
-| Size | 21 files, 85 KB |
-| SKILL.md | 154 lines, ~1,040 tokens |
-| Description cost | ~41 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-02 |
-| Category source | keywords |
-| Content hash | `218844b772a2` |
-| Bundled | `references` |
-
 ### `observe-trace`
 
 Trace agent execution by collecting spans and building a trace tree for a task
@@ -821,6 +801,49 @@ Debug and optimize AI agents by analyzing reasoning traces, context degradation,
 | Content hash | `ed9afd5e7069` |
 | Bundled | `docs`, `examples`, `generated_skills`, `optimization_artifacts`, `reasoning_trace_optimizer`, `tests`, `iteration_1`, `iteration_10` |
 
+### `root-cause-capa`
+
+Reads sensor history, inspection measurements, maintenance records and prior tickets onto one verified timeline, runs the pattern checks in code rather than by eye — SPC drift, clustering by lot, shift, operator, machine and tool change, correlation with a maintenance event — then proposes ranked candidate causal chains, each with the evidence for it, the evidence against it, and the test that would confirm or kill it. Drafts the 8D. Where the leading candidate points at purchased material, raises the supplier-caused flag that starts a sourcing action. Use when someone says \"why did this happen,\" \"root cause,\" \"write the 8D,\" \"investigate this nonconformance,\" \"CAPA,\" or \"the customer wants a corrective action report.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/root-cause-capa` |
+| Size | 5 files, 41 KB |
+| SKILL.md | 406 lines, ~5,677 tokens |
+| Description cost | ~186 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `0c1e1c04be0d` |
+| Bundled | `reference` |
+
+### `supplier-escape-to-alternate-source`
+
+Runs the cross-area chain from a nonconformance traced to purchased material through to an alternate-source RFQ: writes the NCR and its containment, establishes root cause against the supplier rather than the process, records the corrective action, then builds the sourcing package with a response format that makes the returned bids comparable. Use when someone says \"run the supplier escape chain,\" \"a supplier caused this, find us an alternate,\" \"supplier escape to alternate source,\" or asks to source around a supplier who caused a defect.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source` |
+| Size | 1 files, 10 KB |
+| SKILL.md | 206 lines, ~2,491 tokens |
+| Description cost | ~138 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `b178a3aac56c` |
+
 ### `systematic-debugging`
 
 Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
@@ -831,7 +854,7 @@ Use when encountering any bug, test failure, or unexpected behavior, before prop
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/systematic-debugging` |
 | Size | 11 files, 40 KB |
 | SKILL.md | 284 lines, ~2,367 tokens |
@@ -841,6 +864,27 @@ Use when encountering any bug, test failure, or unexpected behavior, before prop
 | Last modified | 2026-09-16 |
 | Category source | keywords |
 | Content hash | `5f6d1e172658` |
+
+### `systematic-debugging`
+
+Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/systematic-debugging` |
+| Size | 6 files, 28 KB |
+| SKILL.md | 284 lines, ~2,383 tokens |
+| Description cost | ~23 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | keywords |
+| Content hash | `f7ba47e8781c` |
 
 ### `systematic-debugging`
 
@@ -913,38 +957,17 @@ Turbopack expert guidance. Use when configuring the Next.js bundler, optimizing 
 | Field | Value |
 |---|---|
 | Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/turbopack` |
-| Size | 1 files, 11 KB |
-| SKILL.md | 344 lines, ~2,760 tokens |
-| Description cost | ~41 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-02 |
-| Category source | keywords |
-| Content hash | `3cd37f50386c` |
-
-### `turbopack`
-
-Turbopack expert guidance. Use when configuring the Next.js bundler, optimizing HMR, debugging build issues, or understanding the Turbopack vs Webpack differences.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
 | Origin | plugin `vercel` from `openai-curated` |
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/turbopack` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/turbopack` |
 | Size | 2 files, 10 KB |
 | SKILL.md | 318 lines, ~2,563 tokens |
 | Description cost | ~41 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `316ea0b117dc` |
 | Bundled | `agents` |
@@ -969,6 +992,28 @@ Achieve aggressive v3 performance targets: 2.49x-7.47x Flash Attention speedup, 
 | Last modified | 2026-05-16 |
 | Category source | keywords |
 | Content hash | `5ec2c4f13106` |
+
+### `vercel-tracing`
+
+Set up OpenTelemetry instrumentation for Vercel Tracing and query the resulting spans. Use when adding or fixing `@vercel/otel`, wiring a framework's server startup hook (Next.js, SvelteKit, and others), adding custom spans, turning on spans from libraries such as the AI SDK, Flags SDK, or database clients, propagating trace context between services, configuring always-on tracing sampling, searching or inspecting spans with `vercel traces`, or debugging failed or slow server requests.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-tracing` |
+| Size | 14 files, 59 KB |
+| SKILL.md | 231 lines, ~3,360 tokens |
+| Description cost | ~123 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `3ccad60c14cb` |
+| Bundled | `references` |
 
 ### `web-perf`
 

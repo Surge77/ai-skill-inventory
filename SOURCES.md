@@ -12,6 +12,75 @@ judgment; the registry holds the shelf.
 
 ---
 
+## 2026-12-13 — `security-audit` from cloudflare/security-audit-skill, installed
+
+[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — MIT,
+86k stars, last push 2026-12-09, scanned at `b76cf16`. **Installed globally** at
+`~/.claude/skills/security-audit`, copied (not linked) from that commit.
+
+A multi-agent audit: one read-only reviewer per unit of about 12 files, an independent
+second check of every finding, then cross-unit, dependency (OSV), lifecycle, entry-point,
+history, variant and chain passes. There is also a one-agent diff review for a branch or PR.
+Its `AI-AND-LLM.md` class file covers prompt injection through retrieved content, tool and
+MCP trust, excessive agency, and unsafe rendering of model output, which fits the AI projects.
+
+Reviewed before install (every script in `skills/security-audit/`):
+
+- **Network** only in `deps/scan-deps.cjs`: OSV and public registries, refused without
+  `--yes`, and private packages are filtered out.
+- **Spawned `claude -p` reviewers** are locked down: Read/Grep/Glob only,
+  `--permission-mode dontAsk`, Bash, web and Task denied, no MCP.
+- **Caveat:** inside a Claude Code session it starts reviewers as `general-purpose`
+  subagents, which have Bash and Write. Read-only is then an instruction, not a limit, so
+  use it on our own repos, not untrusted code.
+- **Windows:** upstream CI skips the unit-review, diff-review, dependency and delegation
+  tests on Windows. Locally, `advise.cjs` ran clean and the six top-level test files passed
+  (138 tests, 0 failed).
+- No hooks, no settings changes, no telemetry.
+
+Local change: `disable-model-invocation: true` added to its `SKILL.md`, so it runs only as
+`/security-audit`. Its description fires on any security question and would load ~9k tokens
+and compete with the `security-reviewer` agent. **Re-add the line after every update.**
+
+Cost on our repos, from its own planner (`advise.cjs`): firstApply ~36 agents,
+ai-pr-review-bot ~32, multi-agent-doc-ppt-chatbot ~40, collaborative-whiteboard-ai ~54 for
+a full audit. Use the one-agent diff review for routine checks.
+
+Why the registry shows ⚠️ rather than ✅:
+
+- The disk scan (`data/scan-raw.json`) dates from 2026-09-07. It predates this install and
+  holds Ruflo's unrelated `security-audit` skill from its marketplace clone.
+- The local frontmatter edit changes the content hash anyway.
+
+The second row, `bench/audit-variants/lean`, is an upstream benchmark variant, not an
+installable skill.
+
+---
+
+## 2026-11-25 — `fable-goal` from duncan-buildroom/freeskills, tracked
+
+[duncan-buildroom/freeskills](https://github.com/duncan-buildroom/freeskills) — 55 skills,
+92 stars, no license file, last push 2026-10-14. Evaluated for one skill only:
+`fable-goal` (11 KB, ~136 description tokens). **Tracked, not installed.**
+
+`fable-goal` turns a rambling request into one copy-paste prompt for a long autonomous run:
+outcome, quantity, quality bar, named tools, explicit creative freedom, three self-check
+passes, and a list of the assumptions it filled. It is pure markdown — no scripts or hooks.
+
+Not installed because:
+
+- **Overlap.** `prompt-optimizer` (ECC) already turns a raw ask into a ready-to-paste prompt;
+  `writing-plans` and `ralph-loop` cover the autonomous-run side.
+- **Rule conflict.** Its prompts tell the session never to stop and ask. The global
+  CLAUDE.md requires a confirmation before irreversible actions (push, deploy, delete).
+- **Creator-oriented.** Its optional `/personalize` brand profile (niche, offer, audience)
+  does not fit engineering work.
+
+If installed later: copy only `fable-goal/`, not the repo, and add a "stop before push,
+deploy or delete" line. No license file — personal use only, do not redistribute.
+
+---
+
 ## 2026-09-07 — seven starred design/skill repos, evaluated
 
 Seven repositories starred on GitHub in one sitting, all "skills for designers and

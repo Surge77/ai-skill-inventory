@@ -1,6 +1,6 @@
 # Git & Workflow
 
-22 skills — 18 installed, 4 available in a marketplace but not installed.
+20 skills — 16 installed, 4 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -9,7 +9,6 @@
 | `agency-engineering-git-workflow-master` | Agency agent wrapper for Git Workflow Master. Expert in Git workflows, branching strategies, and version control best practices including conventional commits, rebasing, worktrees, and CI-f… | agency-roles | codex | 1 files, 4 KB |
 | `agency-project-management-jira-workflow-steward` | Agency agent wrapper for Jira Workflow Steward. Expert delivery operations specialist who enforces Jira-linked Git workflows, traceable commits, structured pull requests, and release-safe b… | agency-roles | codex | 1 files, 14 KB |
 | `agent-release-manager` | Agent skill for release-manager - invoke with $agent-release-manager *(marketplace only)* | agent-pack | claude-code | 1 files, 13 KB |
-| `artifact-template-investment-committee-memo` | Create a document using the Investment Committee Memo template and its retained reference file. Use when the user selects or names Investment Committee Memo. Prepare investment committee me… | openai-templates | codex | 5 files, 310 KB |
 | `caveman-commit` | Write a Conventional Commits message compressed to intent only. Use for "write a commit", "commit message", /commit or /caveman-commit. | caveman | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 4 KB |
 | `caveman-commit` | Ultra-compressed commit message generator. Cuts noise from commit messages while preserving intent and reasoning. Conventional Commits format. Subject ≤50 chars, body only when "why" isn't… | caveman | claude-code | 2 files, 4 KB |
 | `changelog-generator` | Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release not… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 3 KB |
@@ -23,7 +22,6 @@
 | `git-workflow-and-versioning` | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic… | agent-skills | claude-code | 1 files, 14 KB |
 | `github-release-management` | Comprehensive GitHub release orchestration with AI swarm coordination for automated versioning, testing, deployment, and rollback management *(marketplace only)* | .agents | claude-code | 1 files, 30 KB |
 | `github-release-management` | Comprehensive GitHub release orchestration with AI swarm coordination for automated versioning, testing, deployment, and rollback management *(marketplace only)* | .claude | claude-code | 1 files, 30 KB |
-| `next-upgrade` | Upgrade Next.js to the latest version following official migration guides and codemods. Use when upgrading Next.js versions, running codemods, or migrating between major releases. | vercel | claude-code | 3 files, 7 KB |
 | `next-upgrade` | Upgrade Next.js to the latest version following official migration guides and codemods. Use when upgrading Next.js versions, running codemods, or migrating between major releases. | vercel | codex | 2 files, 3 KB |
 | `release` | Release vercel-plugin — run gates, bump version, generate artifacts, commit, and push. Use when asked to "release", "ship", "bump and push", or "cut a release". | vercel | claude-code | 1 files, 2 KB |
 | `using-git-worktrees` | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree f… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 7 KB |
@@ -93,28 +91,6 @@ Agent skill for release-manager - invoke with $agent-release-manager
 | Last modified | 2026-05-16 |
 | Category source | keywords |
 | Content hash | `9c7f687318f7` |
-
-### `artifact-template-investment-committee-memo`
-
-Create a document using the Investment Committee Memo template and its retained reference file. Use when the user selects or names Investment Committee Memo. Prepare investment committee memos with the thesis, transaction details, financial analysis, risks, and recommendation.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-investment-committee-memo` |
-| Size | 5 files, 310 KB |
-| SKILL.md | 23 lines, ~374 tokens |
-| Description cost | ~70 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | keywords |
-| Content hash | `3dc5649c8ab7` |
-| Bundled | `agents`, `assets` |
 
 ### `caveman-commit`
 
@@ -234,13 +210,13 @@ Performs comprehensive code reviews of git branches, analyzing code quality, sec
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/code-review` |
+| Canonical path | `~/.claude/skills/.trash/1796871911329-17032-3b79f3bceaaac0b74fb28c5ee12b582a-iOO877/code-review` |
 | Size | 1 files, 11 KB |
 | SKILL.md | 310 lines, ~2,868 tokens |
 | Description cost | ~65 tokens always in context |
 | Allowed tools | mcp__zapier__jira_software_cloud_find_issue_by_key, Bash(git log:*), Bash(git diff:*), Bash(git show:*), Bash(git branch:*), Bash(git rev-parse:*), Bash(git status:*), Bash(git checkout:*), Bash(git fetch:*), Bash(git worktree:*), Bash(rm -rf:*), Bash(cat:*), Bash(pwd), Bash(cd *), Bash(pnpm:*), Bash(ls:*), Grep, Glob, Read, Write |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
 | Content hash | `a31196e912d3` |
 
@@ -399,39 +375,17 @@ Upgrade Next.js to the latest version following official migration guides and co
 | Field | Value |
 |---|---|
 | Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/next-upgrade` |
-| Size | 3 files, 7 KB |
-| SKILL.md | 104 lines, ~891 tokens |
-| Description cost | ~45 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-02 |
-| Category source | keywords |
-| Content hash | `8efdeb62e28e` |
-| Bundled | `upstream` |
-
-### `next-upgrade`
-
-Upgrade Next.js to the latest version following official migration guides and codemods. Use when upgrading Next.js versions, running codemods, or migrating between major releases.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
 | Origin | plugin `vercel` from `openai-curated` |
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/next-upgrade` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/next-upgrade` |
 | Size | 2 files, 3 KB |
 | SKILL.md | 84 lines, ~753 tokens |
 | Description cost | ~45 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `079b8320a9d6` |
 | Bundled | `agents` |
@@ -446,16 +400,16 @@ Release vercel-plugin — run gates, bump version, generate artifacts, commit, a
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/.claude/skills/release` |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/.claude/skills/release` |
 | Size | 1 files, 2 KB |
-| SKILL.md | 73 lines, ~548 tokens |
+| SKILL.md | 73 lines, ~572 tokens |
 | Description cost | ~41 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `7f9b369822e2` |
+| Content hash | `2d32655a2098` |
 
 ### `using-git-worktrees`
 

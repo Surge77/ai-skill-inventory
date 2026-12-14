@@ -2,7 +2,7 @@
 
 [← back](../README.md)
 
-923 of the 2,835 skill directories on disk are symlinks. The pattern is one shared store with every tool linking into it, which is the right shape: install once, reach every tool.
+923 of the 2,700 skill directories on disk are symlinks. The pattern is one shared store with every tool linking into it, which is the right shape: install once, reach every tool.
 
 ```
 ~/.agents/skills/<skill>/          <- the actual content

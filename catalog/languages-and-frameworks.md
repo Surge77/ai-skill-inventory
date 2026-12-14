@@ -1,6 +1,6 @@
 # Languages & Frameworks
 
-21 skills — 20 installed, 1 available in a marketplace but not installed.
+22 skills — 21 installed, 1 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -16,9 +16,10 @@
 | `kotlin-coroutines-flows` | Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handling, and testing. | ecc | claude-code | 1 files, 8 KB |
 | `kotlin-ktor-patterns` | Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing. | ecc | claude-code | 1 files, 20 KB |
 | `kotlin-patterns` | Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, and DSL builders. | ecc | claude-code | 1 files, 19 KB |
-| `mcp-builder` | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integr… | standalone | claude-code | 10 files, 119 KB |
+| `mcp-builder` | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integr… | standalone | claude-code | 11 files, 155 KB |
 | `nodejs-keccak256` | Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, and silently breaks selectors, signatures, storage slots, and address deri… | ecc | claude-code | 1 files, 3 KB |
 | `python-patterns` | Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications. | ecc | claude-code | 1 files, 17 KB |
+| `routing-middleware` | Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, Bun, and Python runtimes. Use… | vercel | claude-code | 2 files, 12 KB |
 | `rust-patterns` | Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications. | ecc | claude-code | 1 files, 14 KB |
 | `springboot-patterns` | Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work. | ecc | claude-code | 1 files, 10 KB |
 | `springboot-verification` | Verification loop for Spring Boot projects: build, static analysis, tests with coverage, security scans, and diff review before release or PR. | ecc | claude-code | 1 files, 6 KB |
@@ -47,7 +48,7 @@ This skill should be used when the user wants to "package an MCP server", "bundl
 | Description cost | ~101 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `96a999bce4af` |
 | Bundled | `references` |
@@ -254,14 +255,14 @@ Guide for creating high-quality MCP (Model Context Protocol) servers that enable
 | Tools it reaches | claude-code |
 | Installed copies | 2 (0 symlinked) |
 | Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/mcp-builder` |
-| Size | 10 files, 119 KB |
-| SKILL.md | 237 lines, ~2,273 tokens |
+| Size | 11 files, 155 KB |
+| SKILL.md | 253 lines, ~2,783 tokens |
 | Description cost | ~70 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
-| Content hash | `2f59cc4805c5` |
+| Content hash | `427744755061` |
 | Bundled | `reference`, `scripts` |
 
 ### `nodejs-keccak256`
@@ -305,6 +306,27 @@ Pythonic idioms, PEP 8 standards, type hints, and best practices for building ro
 | Last modified | 2026-05-17 |
 | Category source | keywords |
 | Content hash | `4320580a60b1` |
+
+### `routing-middleware`
+
+Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, Bun, and Python runtimes. Use when intercepting requests at the platform level.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/routing-middleware` |
+| Size | 2 files, 12 KB |
+| SKILL.md | 292 lines, ~3,021 tokens |
+| Description cost | ~61 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `50d414b9160e` |
 
 ### `rust-patterns`
 

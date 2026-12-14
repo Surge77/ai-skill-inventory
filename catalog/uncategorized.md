@@ -1,11 +1,12 @@
 # Uncategorized
 
-171 skills — 111 installed, 60 available in a marketplace but not installed.
+200 skills — 126 installed, 74 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
 | Skill | What it does | Pack | Tools | Size |
 |---|---|---|---|---|
+| `add-and-validate-guardian-developer-semgrep-rule` | write a custom semgrep rule with the user, add it to guardian in either user or repo scope, and prove it fires by writing a file that should trip it. use when someone wants guardian to catc… | semgrep | claude-code | 1 files, 9 KB |
 | `add-model-descriptions` | Add descriptions for new models from the HuggingFace router to chat-ui configuration. Use when new models are released on the router and need descriptions added to prod.yaml and dev.yaml. T… *(marketplace only)* | ruflo | claude-code | 1 files, 2 KB |
 | `agency-design-visual-storyteller` | Agency agent wrapper for Visual Storyteller. Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through desi… | agency-roles | codex | 1 files, 7 KB |
 | `agency-design-whimsy-injector` | Agency agent wrapper for Whimsy Injector. Expert creative specialist focused on adding personality, delight, and playful elements to brand experiences. Creates memorable, joyful interaction… | agency-roles | codex | 1 files, 16 KB |
@@ -19,19 +20,14 @@
 | `agency-paid-media-programmatic-buyer` | Agency agent wrapper for Programmatic & Display Buyer. Display advertising and programmatic media buying specialist covering managed placements, Google Display Network, DV360, trade desk pl… | agency-roles | codex | 1 files, 5 KB |
 | `agency-zk-steward` | Agency agent wrapper for ZK Steward. Knowledge-base steward in the spirit of Niklas Luhmann''s Zettelkasten. Default perspective: Luhmann; switches to domain experts (Feynman, Munger, Ogilv… | agency-roles | codex | 1 files, 11 KB |
 | `ai-first-engineering` | Engineering operating model for teams where AI agents generate a large share of implementation output. | ecc | claude-code | 1 files, 1 KB |
-| `artifact-template-design-report` | Create a document using the Design Report template and its retained reference file. Use when the user selects or names Design Report. Produce design reports with an executive summary, key f… | openai-templates | codex | 5 files, 3.0 MB |
-| `artifact-template-experiment-analysis` | Create a document using the Experiment Analysis template and its retained reference file. Use when the user selects or names Experiment Analysis. Analyze experiments with hypotheses, method… | openai-templates | codex | 5 files, 216 KB |
-| `artifact-template-market-trends-report` | Create a presentation using the Market Trends Report template and its retained reference file. Use when the user selects or names Market Trends Report. Communicate market or industry trends… | openai-templates | codex | 5 files, 1.9 MB |
-| `artifact-template-minimal-letterhead` | Create a document using the Minimal Letterhead template and its retained reference file. Use when the user selects or names Minimal Letterhead. Write professional business letters with send… | openai-templates | codex | 5 files, 70 KB |
-| `artifact-template-project-kickoff` | Create a presentation using the Project Kickoff template and its retained reference file. Use when the user selects or names Project Kickoff. Align teams on project goals, scope, roles, mil… | openai-templates | codex | 5 files, 2.0 MB |
-| `artifact-template-project-tracker` | Create a spreadsheet using the Project Tracker template and its retained reference file. Use when the user selects or names Project Tracker. Manage workstreams, tasks, owners, status, prior… | openai-templates | codex | 5 files, 56 KB |
-| `artifact-template-simple-light-mode` | Create a presentation using the Simple Light Mode template and its retained reference file. Use when the user selects or names Simple Light Mode. Create clean light-mode presentations with… | openai-templates | codex | 5 files, 1.5 MB |
-| `artifact-template-strategy-memorandum` | Create a document using the Strategy Memorandum template and its retained reference file. Use when the user selects or names Strategy Memorandum. Present strategic context, choices, rationa… | openai-templates | codex | 5 files, 2.6 MB |
-| `artifact-template-team-alignment` | Create a presentation using the Team Alignment template and its retained reference file. Use when the user selects or names Team Alignment. Facilitate team offsites and planning with contex… | openai-templates | codex | 5 files, 7.1 MB |
-| `artifact-template-three-statement-forecast` | Create a spreadsheet using the Three-Statement Forecast template and its retained reference file. Use when the user selects or names Three-Statement Forecast. Build an integrated income sta… | openai-templates | codex | 5 files, 188 KB |
+| `ai-gateway` | Vercel AI Gateway expert guidance. Use when configuring model routing, provider failover, cost tracking, or managing multiple AI providers through a unified API. | vercel | codex | 2 files, 19 KB |
+| `ai-generation-persistence` | AI generation persistence patterns — unique IDs, addressable URLs, database storage, and cost tracking for every LLM generation | vercel | codex | 2 files, 8 KB |
 | `autopilot-loop` | Run an autonomous /loop iteration -- check progress, work on next task, schedule next wake *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `autopilot-predict` | Use learned patterns and current state to predict the optimal next action *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `bdi-mental-states` | This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, intentions, RDF-to-belief transformations, rational agency traces, cognitive agents, BDI ont… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 5 files, 66 KB |
+| `bootstrap` | Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking, en… | vercel | claude-code | 1 files, 9 KB |
+| `bootstrap` | Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking, en… | vercel | codex | 2 files, 7 KB |
+| `breakdown-to-next-report` | Runs the chain from a machine going down to the diagnosis landing in tomorrow's production report: reads the sensor window, the maintenance history and its free-text close-out notes, techni… *(marketplace only)* | plugins | claude-code | 1 files, 10 KB |
 | `cardputer-buddy` | Iterate on the Cardputer-Adv MicroPython app bundle (Claude Buddy, Snake, Hello) after the device is already provisioned via m5-onboard. Use when the user wants to add a new app, push a sin… *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `carrier-relationship-management` | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. Informed by… | ecc | claude-code | 1 files, 23 KB |
 | `caveman` | Ultra-compressed communication mode. Cuts token usage ~75% by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra, wenyan-lit… | agents-std-store | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 4 KB |
@@ -41,7 +37,11 @@
 | `caveman-help` | Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode. Trigger: /caveman-help, "caveman help", "what caveman commands", "how do I use cav… | caveman | claude-code | 2 files, 3 KB |
 | `caveman-help` | Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode. Trigger: /caveman-help, "caveman help", "what caveman commands", "how do I use cav… | caveman | claude-code | 1 files, 2 KB |
 | `caveman-stats` | Show real token usage and estimated savings for the current session. Reads directly from the Claude Code session log — no AI estimation. Triggers on /caveman-stats. Output is injected by th… | caveman | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 1 KB |
+| `cdn-caching` | Debug Vercel CDN caching — cache hit rate, stale content, revalidation behavior, ISR + PPR, per-request cache reasons (cacheReason) and PPR state (ppr_state), and costs. | vercel | claude-code | 2 files, 22 KB |
+| `cdn-caching` | Debug Vercel CDN caching — cache hit rate, stale content, revalidation behavior, ISR + PPR, per-request cache reasons (cacheReason), and costs. | vercel | codex | 2 files, 19 KB |
 | `cisco-ios-patterns` | Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification. | ecc | claude-code | 1 files, 5 KB |
+| `climb` | Work out where a teammate, the champion, or a team is on the steps of AI adoption, and what to try next. Use when a champion wants to help someone move up a step. *(marketplace only)* | plugins | claude-code | 1 files, 11 KB |
+| `cms` | Headless CMS integration guidance — Sanity (native Vercel Marketplace), Contentful, DatoCMS, Storyblok, and Builder.io. Covers studio setup, content modeling, preview mode, revalidation web… | vercel | codex | 2 files, 11 KB |
 | `code-structure-cleanup` | Use after an AI-built feature works but the code has duplicated mechanics, repeated API calls, or messy structure. Guides a cleanup pass that extracts reusable service-layer modules without… | agents-std-store | claude-code, shared-store | 1 files, 3 KB |
 | `code-tour` | Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs, PR tours, RCA tours, and st… | ecc | claude-code | 1 files, 7 KB |
 | `codex` | Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refactoring, or automated editing. Uses GPT-5.2 by default for state-of-the-… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 5 KB |
@@ -50,6 +50,7 @@
 | `cognitive-pattern` | Define and manage cognitive patterns for agent reasoning and decision-making *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `compose-multiplatform-patterns` | Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance, and platform-specific UI. | ecc | claude-code | 1 files, 8 KB |
 | `compress` | Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input tokens. Preserves all technical substance, code, URLs, and structure. Compressed ver… | agents-std-store | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 8 files, 28 KB |
+| `computer-use` | Control Windows apps from ChatGPT | computer-use | codex | 1 files, 1 KB |
 | `content-hash-cache-pattern` | Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation. | ecc | claude-code | 1 files, 6 KB |
 | `context-compression` | This skill should be used when long-running agent sessions need context compression, structured summarization, compaction, token-per-task optimization, or durable handoff summaries that pre… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 4 files, 59 KB |
 | `context-degradation` | This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning, context clash, context confusion, attention-pattern issues, and agen… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 52 KB |
@@ -63,6 +64,7 @@
 | `cost-tracking` | Track and report Claude Code token usage, spending, and budgets from a local cost-tracking database. Use when the user asks about costs, spending, usage, tokens, budgets, or cost breakdowns… | ecc | claude-code | 1 files, 5 KB |
 | `cost-trend` | Read every docs/benchmarks/runs/*.json and surface drift in win rate, latency, escalation rate, and LLM-baseline cost over time *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `council` | Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing. | ecc | claude-code | 1 files, 6 KB |
+| `cron-jobs` | Vercel Cron Jobs configuration and best practices. Use when adding, editing, or debugging scheduled tasks in vercel.json. | vercel | codex | 2 files, 2 KB |
 | `cron-schedule` | Schedule persistent background workers via CronCreate *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `crosspost` | Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use wh… | ecc | claude-code | 1 files, 3 KB |
 | `crosspost` | Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use wh… | agents-std-store | agents-std | 2 files, 4 KB |
@@ -76,6 +78,7 @@
 | `ddd-validate` | Validate domain boundaries -- detect cross-context import violations and aggregate invariant issues *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `dependency-check` | Scan project dependencies for known vulnerabilities and CVEs *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `dependency-updater` | Smart dependency management for any language. Auto-detects project type, applies safe updates automatically, prompts for major versions, diagnoses and fixes dependency issues. | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 13 KB |
+| `design-space-explore` | Generates a batch of CAD variants directly in Autodesk Fusion by applying changed parameters to an engineer's existing model, never designing from scratch and never overwriting the base. Ch… *(marketplace only)* | plugins | claude-code | 5 files, 37 KB |
 | `diff-analyze` | Analyze git diffs for risk scoring, reviewer recommendations, and change classification *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `digital-brain` | This skill should be used for personal operating-system workflows: content creation, voice consistency, relationship lookup, meeting preparation, weekly review, goal tracking, personal bran… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 47 files, 131 KB |
 | `do` | Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan. | claude-mem | claude-code | 1 files, 2 KB |
@@ -84,9 +87,12 @@
 | `dossier-collect` | Build a graph-structured dossier on a seed entity via parallel fan-out + recursive expansion across web, memory, knowledge-graph, codebase, ADR index, and git intel *(marketplace only)* | plugins | claude-code | 1 files, 4 KB |
 | `durable-objects` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. | agents-std-store | claude-code, shared-store | 4 files, 18 KB |
 | `email-ops` | Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or send through the real mail sur… | ecc | claude-code | 1 files, 3 KB |
+| `env-vars` | Vercel environment variable expert guidance. Use when working with .env files, vercel env commands, Secret or Config variable types, OIDC tokens, or managing environment-specific configurat… | vercel | claude-code | 2 files, 12 KB |
+| `env-vars` | Vercel environment variable expert guidance. Use when working with .env files, vercel env commands, OIDC tokens, or managing environment-specific configuration. | vercel | codex | 2 files, 9 KB |
 | `evm-token-decimals` | Prevent silent decimal mismatch bugs across EVM chains. Covers runtime decimal lookup, chain-aware caching, bridged-token precision drift, and safe normalization for bots, dashboards, and D… | ecc | claude-code | 1 files, 4 KB |
 | `example-command` | An example user-invoked skill that demonstrates frontmatter options and the skills/<name>/SKILL.md layout *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
-| `excel-live-control` | Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session. Use when the user tags the Microsoft Excel app in Codex or follows up on an established l… | spreadsheets | codex | 10 files, 79 KB |
+| `excel-live-control` | Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session. Use when the user tags the Microsoft Excel app in Codex or follows up on an established l… | spreadsheets | codex | 13 files, 121 KB |
+| `faq` | Turn repeat questions into a pinned FAQ. Use when a champion keeps answering the same questions. *(marketplace only)* | plugins | claude-code | 1 files, 6 KB |
 | `federation-init` | Initialize federation on this node — generate keypair and configure peers *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `federation-status` | Show federation health — peers, sessions, trust levels, and message metrics *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `foundation-models-on-device` | Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+. | ecc | claude-code | 1 files, 8 KB |
@@ -102,6 +108,7 @@
 | `huashu-design` | 花叔Design——用HTML做高保真原型、幻灯片、动画、可视化与专家评审。任何新设计100%先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定后才执行。触发词：做原型、PPT、幻灯片、动画、设计风格、评审、做个HTML页面、UI mockup、导出MP4/GIF、做个好看的。生产级Web App/需后端的系统不适用。 | agents-std-store | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 191 files, 31.7 MB |
 | `idea-refine` | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before comm… | agent-skills | claude-code | 5 files, 39 KB |
 | `incremental-implementation` | Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use whe… | agent-skills | claude-code | 1 files, 9 KB |
+| `inspection-to-capa` | Runs the quality chain end to end: writes the nonconformance against the requirement it violates, searches history at the moment of writing to say whether this has happened before and wheth… *(marketplace only)* | plugins | claude-code | 1 files, 10 KB |
 | `intelligence-route` | Route tasks via the 3-tier model selector and learned patterns; emits a routing rationale via hooks_explain *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
 | `intelligence-transfer` | Publish or fetch learned patterns across projects via IPFS (Pinata) -- the cross-project pattern transfer that hooks_transfer enables *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
 | `investor-materials` | Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projecti… | ecc | claude-code | 1 files, 3 KB |
@@ -116,13 +123,17 @@
 | `kg-extract` | Extract entities and relations from source files to build a knowledge graph *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `kg-traverse` | Pathfinder traversal of the knowledge graph starting from a seed entity *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `knowledge-ops` | Knowledge base management, ingestion, sync, and retrieval across multiple storage layers (local files, MCP memory, vector stores, Git repos). Use when the user wants to save, organize, sync… | ecc | claude-code | 1 files, 7 KB |
+| `knowledge-update` | Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start. | vercel | claude-code | 1 files, 12 KB |
+| `knowledge-update` | Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start. | vercel | codex | 2 files, 7 KB |
 | `learn-codebase` | Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to "learn the codebase", "read the codebase", "prime", or… | claude-mem | claude-code | 1 files, 1 KB |
 | `lesson-learned` | Analyze recent code changes via git history and extract software engineering lessons. Use when the user asks 'what is the lesson here?', 'what can I learn from this?', 'engineering takeaway… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 13 KB |
 | `liquid-glass-design` | iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit. | ecc | claude-code | 1 files, 9 KB |
+| `login` | Sign the Greptile CLI in to your Greptile account | greptile | claude-code | 1 files, 1 KB |
 | `m5-onboard` | End-to-end onboarding for a freshly-plugged-in M5Stack ESP32 device (Cardputer, Cardputer-Adv, Core, CoreS3, Stick) — detect on USB, flash UIFlow 2.0 firmware, and install the Claude Buddy… *(marketplace only)* | plugins | claude-code | 1 files, 23 KB |
 | `market-ingest` | Ingest and normalize market data into OHLCV vectors with HNSW indexing *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `market-pattern` | Detect and classify candlestick patterns from ingested OHLCV data *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
 | `math-olympiad` | Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial verification that catches the errors self-verification misses. Activates when asked to 'solve this IMO problem',… *(marketplace only)* | plugins | claude-code | 11 files, 62 KB |
+| `maturity` | Evaluate an organization's AI maturity on the steps of AI adoption and write a polished, shareable HTML report with evidence for each score. Use when a champion wants to know where their or… *(marketplace only)* | plugins | claude-code | 2 files, 38 KB |
 | `mem-search` | Search claude-mem's persistent cross-session memory database. Use when user asks "did we already solve this?", "how did we do X last time?", or needs work from previous sessions. | claude-mem | claude-code | 1 files, 4 KB |
 | `memory-search` | SOTA semantic search — hybrid (sparse+dense), Graph RAG multi-hop, MMR diversity reranking, recency weighting *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
 | `messages-ops` | Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which message source… | ecc | claude-code | 1 files, 3 KB |
@@ -131,46 +142,64 @@
 | `monitor-stream` | Stream live swarm events using the Monitor tool for real-time observability *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `mysql-patterns` | MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends. | ecc | claude-code | 1 files, 12 KB |
 | `nanoclaw-repl` | Operate and extend NanoClaw v2, ECC's zero-dependency session-aware REPL built on claude -p. | ecc | claude-code | 1 files, 1 KB |
+| `ncc` | Expert guidance for @vercel/ncc — a simple CLI for compiling Node.js modules into a single file with all dependencies included. Use when bundling serverless functions, CLI tools, or any Nod… | vercel | codex | 2 files, 5 KB |
 | `netmiko-ssh-automation` | Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handling. | ecc | claude-code | 1 files, 6 KB |
+| `next-forge` | next-forge expert guidance — production-grade Turborepo monorepo SaaS starter by Vercel. Use when working in a next-forge project, scaffolding with `npx next-forge init`, or editing @repo/*… | vercel | codex | 6 files, 33 KB |
 | `observe-metrics` | Aggregate and display system metrics with anomaly detection for a time period *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
+| `office-hours` | Set up and run Claude Code office hours, including the calendar event when the champion's own calendar connector allows it. Use when a champion wants a regular time for teammates to bring p… *(marketplace only)* | plugins | claude-code | 1 files, 5 KB |
+| `offload-to-sandbox` | Offload heavy builds, full test suites and parallel experiments from the local machine to Vercel Sandboxes with the `vercel sandbox` CLI. Use when a local machine is overloaded or shared by… | vercel | claude-code | 1 files, 26 KB |
 | `openclaw` | — *(marketplace only)* | openclaw | claude-code | 17 files, 222 KB |
+| `patterns` | Find patterns worth sharing from recent PRs and repo history, both repeats to fix and good practices worth spreading. Use when a champion wants to know what the team should reuse or learn f… *(marketplace only)* | plugins | claude-code | 1 files, 10 KB |
+| `pets` | List, inspect, select, download, or delete animated pets in ChatGPT Work mode. Use for an explicit pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets;… | work-pets | codex | 2 files, 4 KB |
 | `pii-detect` | Detect and flag personally identifiable information (PII) in text, code, and configurations *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `pinokio` | Discover, launch, and use apps and tools for the current task. | agents-std-store | claude-code, shared-store | 2 files, 21 KB |
 | `playground` | Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visually through controls, see a live preview, and copy out a prompt. Use when… *(marketplace only)* | plugins | claude-code | 7 files, 29 KB |
 | `prototype` | Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. Only runs whe… | agents-std-store | claude-code, shared-store | 2 files, 15 KB |
 | `quality-nonconformance` | Codified expertise for quality control, non-conformance investigation, root cause analysis, corrective action, and supplier quality management in regulated manufacturing. Informed by qualit… | ecc | claude-code | 1 files, 30 KB |
+| `quote-build` | Produces the make-to-order quote from the intake form, comparable prior jobs and cost history, with every number traced to where it came from — material at the price actually paid on a name… *(marketplace only)* | plugins | claude-code | 5 files, 58 KB |
 | `redesign-existing-projects` | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works wi… | agents-std-store | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 15 KB |
 | `reducing-entropy` | Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success by final code amount, not effort. Bias toward deletion. | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 6 files, 14 KB |
+| `remove-guardian-developer-semgrep-rule` | Remove a custom Semgrep rule from Guardian — list what is installed, work out which file holds the rule, and delete or edit it out of the user or repo rules directory. Use when someone want… | semgrep | claude-code | 1 files, 4 KB |
+| `routines` | Set up recurring champion routines as Claude Code scheduled tasks. Use when a champion wants work like a weekly patterns digest, a stale guidance check, or a monthly lead update to happen w… *(marketplace only)* | plugins | claude-code | 1 files, 10 KB |
 | `ruflo-doctor` | Run health checks on the Ruflo installation and fix common issues *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `rvf-manage` | Manage RVF (Ruflo Vector Format) files for portable agent memory and cross-platform transfer *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `safety-scan` | Scan inputs for prompt injection, unsafe content, and adversarial attacks using AIDefence *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
+| `sandbox` | Creates isolated Linux MicroVMs using Vercel Sandbox SDK. Use when building code execution environments, running untrusted code, spinning up dev servers, testing in isolation, streaming a s… | vercel | claude-code | 1 files, 44 KB |
 | `sandbox-migrate-to-next` | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview. | agents-std-store | claude-code, shared-store | 1 files, 8 KB |
 | `sandbox-next` | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app. | agents-std-store | claude-code, shared-store | 3 files, 10 KB |
 | `sandbox-stable` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations. | agents-std-store | claude-code, shared-store | 1 files, 9 KB |
 | `search-first` | Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Invokes the researcher agent. | ecc | claude-code | 1 files, 8 KB |
+| `siege` | Work on one hard mathematics problem in rounds: each round a judge writes a few self-contained questions, independent workers answer them, and the judge keeps a ledger of what is proved, re… *(marketplace only)* | plugins | claude-code | 2 files, 104 KB |
 | `smart-explore` | Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase eff… | claude-mem | claude-code | 1 files, 8 KB |
+| `solo` | Work on one hard mathematics problem in this session yourself, with no sub-agents: reason in stages, record each settled step in a notes file so that nothing written is lost if a response i… *(marketplace only)* | plugins | claude-code | 1 files, 6 KB |
 | `source-code-context` | Use when an AI coding agent is guessing API names or framework behavior from incomplete docs. Shows how to provide local source-code references so the agent searches the real implementation… | agents-std-store | claude-code, shared-store | 1 files, 3 KB |
 | `sparc-implement` | Run the SPARC Architecture and Implementation phases — design module boundaries, write pseudocode, implement code, and run tests *(marketplace only)* | plugins | claude-code | 1 files, 5 KB |
-| `Spreadsheets` | Create, edit, analyze, and verify standalone spreadsheet files or Google Sheets-ready workbooks, including .xlsx, .xls, .csv, and .tsv. Do not use for live controlling Microsoft Excel app o… | spreadsheets | codex | 12 files, 100 KB |
+| `Spreadsheets` | Use skill when user requests to create, modify, analyze, visualize, or work with spreadsheet files (`.xlsx`, `.xls`, `.csv`, `.tsv`) or Google Sheets with formulas, formatting, charts, tabl… | spreadsheets | codex | 25 files, 269 KB |
 | `strategic-compact` | Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. | ecc | claude-code | 2 files, 7 KB |
 | `strategic-compact` | Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. | agents-std-store | agents-std | 2 files, 4 KB |
+| `supplier-quote-request` | Builds the RFQ package that goes out to suppliers — drawing and specification at the verified current revision, the demand picture, the quality clause list, commercial terms, and a mandated… *(marketplace only)* | plugins | claude-code | 6 files, 57 KB |
 | `team-builder` | Interactive agent picker for composing and dispatching parallel teams | ecc | claude-code | 1 files, 7 KB |
 | `terminal-ops` | Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fix pushed with exact proof of what was executed an… | ecc | claude-code | 1 files, 3 KB |
 | `timeline-report` | Generate a "Journey Into [Project]" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analy… | claude-mem | claude-code | 1 files, 12 KB |
 | `token-dashboard` | Open the Token Optimizer dashboard. Collects latest session data, regenerates the dashboard, and opens it in your browser. | token-optimizer | claude-code | 1 files, 2 KB |
+| `trade-study-report` | Turns a filled-in trade study matrix and its analysis results into a scored comparison and a decision memo, with every score cited to its source. Runs the sensitivity analysis every time —… *(marketplace only)* | plugins | claude-code | 4 files, 24 KB |
 | `trader-backtest` | Run a historical backtest using npx neural-trader with Rust/NAPI engine (8-19x faster) and walk-forward validation *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `trader-portfolio` | Optimize portfolio allocation using npx neural-trader mean-variance engine with risk constraints and rebalancing plan *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `trader-regime` | Detect current market regime using npx neural-trader — bull/bear/ranging/volatile classification with recommended strategy *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `trader-risk` | Assess portfolio risk using npx neural-trader — VaR, CVaR, Sharpe, position sizing, circuit breaker status *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `trader-signal` | Generate trading signals using npx neural-trader anomaly detection engine with Z-score scoring and neural prediction *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `trader-train` | Train neural models (LSTM, Transformer, N-BEATS) on market data using npx neural-trader with confidence intervals *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
+| `turborepo` | Turborepo expert guidance. Use when setting up or optimizing monorepo builds, configuring task caching, remote caching, parallel execution, or the --affected flag for incremental CI. | vercel | codex | 2 files, 17 KB |
+| `update-pet` | Inspect, validate, preview, repair, or update a custom pet in ChatGPT Work mode, including its name, description, or sprite sheet. Use for a pet in ChatGPT or established ChatGPT Pets conte… | work-pets | codex | 2 files, 4 KB |
 | `using-superpowers` | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 6 files, 17 KB |
+| `using-superpowers` | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions | superpowers | claude-code | 8 files, 20 KB |
 | `using-superpowers` | Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions | superpowers | claude-code | 1 files, 4 KB |
 | `verification-before-completion` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claim… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 4 KB |
 | `verification-before-completion` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claim… | superpowers | claude-code | 1 files, 4 KB |
 | `verification-loop` | A comprehensive verification system for Claude Code sessions. | ecc | claude-code | 1 files, 3 KB |
 | `verification-loop` | A comprehensive verification system for Claude Code sessions. | agents-std-store | agents-std | 2 files, 3 KB |
-| `visualize` | Create visualizations and interactive tools directly in conversation. Use when asked to show how something works, make simulators or labs, maps, plots, charts or graphs, comparisons, UI moc… | visualize | codex | 5 files, 60 KB |
+| `visualize` | Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; comp… | visualize | codex | 44 files, 3.8 MB |
+| `visualize` | Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; comp… | visualize | codex | 44 files, 3.8 MB |
 | `wasm-gallery` | Browse, publish, and install WASM agents from the community gallery *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `web-to-markdown` | Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Converts webpage URLs to clean Markdown by calling the local web2md CLI (… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 4 KB |
 | `witness` | Sign, verify, and track fix-marker regressions over time using a deterministic Ed25519 witness manifest. Works in any project — clone the toolkit, run init, register fixes, regen on each re… *(marketplace only)* | plugins | claude-code | 1 files, 4 KB |
@@ -179,6 +208,27 @@
 | `zoom-out` | Tell the agent to zoom out and give broader context or a higher-level perspective. Use when you're unfamiliar with a section of code or need to understand how it fits into the bigger pictur… | agents-std-store | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store | 1 files, 1 KB |
 
 ## Detail
+
+### `add-and-validate-guardian-developer-semgrep-rule`
+
+write a custom semgrep rule with the user, add it to guardian in either user or repo scope, and prove it fires by writing a file that should trip it. use when someone wants guardian to catch something it currently misses, asks to write or add a semgrep rule, or wants a project convention enforced on the code claude writes.
+
+| Field | Value |
+|---|---|
+| Pack | semgrep |
+| Origin | plugin `semgrep` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/semgrep/2.7.0/skills/add-and-validate-guardian-developer-semgrep-rule` |
+| Size | 1 files, 9 KB |
+| SKILL.md | 178 lines, ~2,242 tokens |
+| Description cost | ~81 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-10-16 |
+| Category source | none |
+| Content hash | `696b884ea6fd` |
 
 ### `add-model-descriptions`
 
@@ -453,225 +503,49 @@ Engineering operating model for teams where AI agents generate a large share of 
 | Category source | none |
 | Content hash | `c4c548f4f023` |
 
-### `artifact-template-design-report`
+### `ai-gateway`
 
-Create a document using the Design Report template and its retained reference file. Use when the user selects or names Design Report. Produce design reports with an executive summary, key findings, implications, recommendations, and appendix.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-design-report` |
-| Size | 5 files, 3.0 MB |
-| SKILL.md | 23 lines, ~360 tokens |
-| Description cost | ~61 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `f862e221e859` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-experiment-analysis`
-
-Create a document using the Experiment Analysis template and its retained reference file. Use when the user selects or names Experiment Analysis. Analyze experiments with hypotheses, methodology, results, interpretation, limitations, and next steps.
+Vercel AI Gateway expert guidance. Use when configuring model routing, provider failover, cost tracking, or managing multiple AI providers through a unified API.
 
 | Field | Value |
 |---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-experiment-analysis` |
-| Size | 5 files, 216 KB |
-| SKILL.md | 23 lines, ~364 tokens |
-| Description cost | ~63 tokens always in context |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/ai-gateway` |
+| Size | 2 files, 19 KB |
+| SKILL.md | 563 lines, ~4,924 tokens |
+| Description cost | ~41 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 1970-01-01 |
+| Last modified | 2026-12-13 |
 | Category source | none |
-| Content hash | `8b7911cb653f` |
-| Bundled | `agents`, `assets` |
+| Content hash | `ac2df5b05e49` |
+| Bundled | `agents` |
 
-### `artifact-template-market-trends-report`
+### `ai-generation-persistence`
 
-Create a presentation using the Market Trends Report template and its retained reference file. Use when the user selects or names Market Trends Report. Communicate market or industry trends, supporting evidence, implications, and recommended responses.
+AI generation persistence patterns — unique IDs, addressable URLs, database storage, and cost tracking for every LLM generation
 
 | Field | Value |
 |---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-market-trends-report` |
-| Size | 5 files, 1.9 MB |
-| SKILL.md | 23 lines, ~375 tokens |
-| Description cost | ~63 tokens always in context |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/ai-generation-persistence` |
+| Size | 2 files, 8 KB |
+| SKILL.md | 242 lines, ~1,998 tokens |
+| Description cost | ~33 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 1970-01-01 |
+| Last modified | 2026-12-13 |
 | Category source | none |
-| Content hash | `545153b3cba5` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-minimal-letterhead`
-
-Create a document using the Minimal Letterhead template and its retained reference file. Use when the user selects or names Minimal Letterhead. Write professional business letters with sender, recipient, message, and signature fields in a minimal letterhead layout.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-minimal-letterhead` |
-| Size | 5 files, 70 KB |
-| SKILL.md | 23 lines, ~368 tokens |
-| Description cost | ~67 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `f0d8f95ed244` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-project-kickoff`
-
-Create a presentation using the Project Kickoff template and its retained reference file. Use when the user selects or names Project Kickoff. Align teams on project goals, scope, roles, milestones, risks, and the working model.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-kickoff` |
-| Size | 5 files, 2.0 MB |
-| SKILL.md | 23 lines, ~366 tokens |
-| Description cost | ~57 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `7b2e57938eda` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-project-tracker`
-
-Create a spreadsheet using the Project Tracker template and its retained reference file. Use when the user selects or names Project Tracker. Manage workstreams, tasks, owners, status, priority, dates, launch pulse, and a Gantt schedule.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-tracker` |
-| Size | 5 files, 56 KB |
-| SKILL.md | 23 lines, ~371 tokens |
-| Description cost | ~59 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `600e56d194ab` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-simple-light-mode`
-
-Create a presentation using the Simple Light Mode template and its retained reference file. Use when the user selects or names Simple Light Mode. Create clean light-mode presentations with spacious typography, simple sections, charts, and imagery.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-simple-light-mode` |
-| Size | 5 files, 1.5 MB |
-| SKILL.md | 23 lines, ~372 tokens |
-| Description cost | ~62 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `625707c5dd14` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-strategy-memorandum`
-
-Create a document using the Strategy Memorandum template and its retained reference file. Use when the user selects or names Strategy Memorandum. Present strategic context, choices, rationale, risks, milestones, and a clear recommendation.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-strategy-memorandum` |
-| Size | 5 files, 2.6 MB |
-| SKILL.md | 23 lines, ~362 tokens |
-| Description cost | ~60 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `024f5e19e679` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-team-alignment`
-
-Create a presentation using the Team Alignment template and its retained reference file. Use when the user selects or names Team Alignment. Facilitate team offsites and planning with context, goals, priorities, decisions, and action items.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-team-alignment` |
-| Size | 5 files, 7.1 MB |
-| SKILL.md | 23 lines, ~369 tokens |
-| Description cost | ~60 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `0ebabb9cf8b5` |
-| Bundled | `agents`, `assets` |
-
-### `artifact-template-three-statement-forecast`
-
-Create a spreadsheet using the Three-Statement Forecast template and its retained reference file. Use when the user selects or names Three-Statement Forecast. Build an integrated income statement, balance sheet, and cash flow forecast with assumptions, checks, and an executive summary.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-three-statement-forecast` |
-| Size | 5 files, 188 KB |
-| SKILL.md | 23 lines, ~388 tokens |
-| Description cost | ~72 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | none |
-| Content hash | `4a1a53cf2d38` |
-| Bundled | `agents`, `assets` |
+| Content hash | `a368e84cee29` |
+| Bundled | `agents` |
 
 ### `autopilot-loop`
 
@@ -737,6 +611,70 @@ This skill should be used when modeling agent mental states with BDI concepts: b
 | Content hash | `f98198582707` |
 | Bundled | `references` |
 
+### `bootstrap`
+
+Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking, environment provisioning, env pulls, and first-run db/dev commands happen in the correct safe order.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/bootstrap` |
+| Size | 1 files, 9 KB |
+| SKILL.md | 245 lines, ~2,365 tokens |
+| Description cost | ~72 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | none |
+| Content hash | `2f1868e4adca` |
+
+### `bootstrap`
+
+Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking, environment provisioning, env pulls, and first-run db/dev commands happen in the correct safe order.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/bootstrap` |
+| Size | 2 files, 7 KB |
+| SKILL.md | 203 lines, ~1,798 tokens |
+| Description cost | ~72 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `46569fd1b3f8` |
+| Bundled | `agents` |
+
+### `breakdown-to-next-report`
+
+Runs the chain from a machine going down to the diagnosis landing in tomorrow's production report: reads the sensor window, the maintenance history and its free-text close-out notes, technician photographs and the manufacturer's manual together, ranks likely causes with the cheapest test that tells them apart, then folds the diagnosis and its downtime into the next morning's downtime log and exceptions. Use when someone says \"run the breakdown chain,\" \"a machine went down,\" \"diagnose this and get it into the report,\" or \"breakdown to next report.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/breakdown-to-next-report` |
+| Size | 1 files, 10 KB |
+| SKILL.md | 211 lines, ~2,577 tokens |
+| Description cost | ~141 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `f5a580dc2e29` |
+
 ### `cardputer-buddy`
 
 Iterate on the Cardputer-Adv MicroPython app bundle (Claude Buddy, Snake, Hello) after the device is already provisioned via m5-onboard. Use when the user wants to add a new app, push a single changed .py without re-flashing, watch device serial logs, or run a one-shot REPL command. Trigger on "add an app", "push to the cardputer", "tail the device", "run on the device", or follow-up work after /maker-setup.
@@ -754,7 +692,7 @@ Iterate on the Cardputer-Adv MicroPython app bundle (Claude Buddy, Snake, Hello)
 | Description cost | ~103 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | none |
 | Content hash | `a85c4653c0bd` |
 
@@ -928,6 +866,49 @@ Show real token usage and estimated savings for the current session. Reads direc
 | Category source | none |
 | Content hash | `0b818890fad1` |
 
+### `cdn-caching`
+
+Debug Vercel CDN caching — cache hit rate, stale content, revalidation behavior, ISR + PPR, per-request cache reasons (cacheReason) and PPR state (ppr_state), and costs.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/cdn-caching` |
+| Size | 2 files, 22 KB |
+| SKILL.md | 293 lines, ~5,617 tokens |
+| Description cost | ~43 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | none |
+| Content hash | `53dc54139da3` |
+
+### `cdn-caching`
+
+Debug Vercel CDN caching — cache hit rate, stale content, revalidation behavior, ISR + PPR, per-request cache reasons (cacheReason), and costs.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/cdn-caching` |
+| Size | 2 files, 19 KB |
+| SKILL.md | 259 lines, ~4,791 tokens |
+| Description cost | ~37 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `320b951c5096` |
+| Bundled | `agents` |
+
 ### `cisco-ios-patterns`
 
 Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification.
@@ -948,6 +929,49 @@ Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildca
 | Last modified | 2026-05-17 |
 | Category source | none |
 | Content hash | `bf03cafeabcd` |
+
+### `climb`
+
+Work out where a teammate, the champion, or a team is on the steps of AI adoption, and what to try next. Use when a champion wants to help someone move up a step.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/climb` |
+| Size | 1 files, 11 KB |
+| SKILL.md | 84 lines, ~2,855 tokens |
+| Description cost | ~41 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `7d7a545cc1c0` |
+
+### `cms`
+
+Headless CMS integration guidance — Sanity (native Vercel Marketplace), Contentful, DatoCMS, Storyblok, and Builder.io. Covers studio setup, content modeling, preview mode, revalidation webhooks, and Visual Editing. Use when building content-driven sites with a headless CMS on Vercel.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/cms` |
+| Size | 2 files, 11 KB |
+| SKILL.md | 337 lines, ~2,717 tokens |
+| Description cost | ~72 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `50cb50684860` |
+| Bundled | `agents` |
 
 ### `code-structure-cleanup`
 
@@ -1117,6 +1141,27 @@ Compress natural language memory files (CLAUDE.md, todos, preferences) into cave
 | Category source | none |
 | Content hash | `a70bc74c0e44` |
 | Bundled | `scripts` |
+
+### `computer-use`
+
+Control Windows apps from ChatGPT
+
+| Field | Value |
+|---|---|
+| Pack | computer-use |
+| Origin | plugin `computer-use` from `openai-bundled` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-bundled/computer-use/26.1209.22210/skills/computer-use` |
+| Size | 1 files, 1 KB |
+| SKILL.md | 30 lines, ~375 tokens |
+| Description cost | ~9 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-08-11 |
+| Category source | none |
+| Content hash | `a7b041eeb58a` |
 
 ### `content-hash-cache-pattern`
 
@@ -1393,6 +1438,28 @@ Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go ca
 | Category source | none |
 | Content hash | `1d9414c9bd03` |
 
+### `cron-jobs`
+
+Vercel Cron Jobs configuration and best practices. Use when adding, editing, or debugging scheduled tasks in vercel.json.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/cron-jobs` |
+| Size | 2 files, 2 KB |
+| SKILL.md | 72 lines, ~541 tokens |
+| Description cost | ~31 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `b4abb9fa813c` |
+| Bundled | `agents` |
+
 ### `cron-schedule`
 
 Schedule persistent background workers via CronCreate
@@ -1668,6 +1735,28 @@ Smart dependency management for any language. Auto-detects project type, applies
 | Content hash | `f09d1a73d615` |
 | Bundled | `scripts` |
 
+### `design-space-explore`
+
+Generates a batch of CAD variants directly in Autodesk Fusion by applying changed parameters to an engineer's existing model, never designing from scratch and never overwriting the base. Checks first whether the parameters the engineer wants to vary actually drive the model's geometry, and stops rather than generating garbage if they don't. Confirms the variant count with the engineer before generating anything. Captures mass, volume, bounding box and every other model-computed property per variant, and hands the batch off in the shape trade-study-report consumes — it does not run analysis itself. Use when someone says \"explore the design space,\" \"generate variants,\" \"try different wall thicknesses,\" \"run a parameter sweep,\" or \"vary this and see what happens.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/design-space-explore` |
+| Size | 5 files, 37 KB |
+| SKILL.md | 235 lines, ~2,804 tokens |
+| Description cost | ~196 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `b5752db44251` |
+| Bundled | `reference` |
+
 ### `diff-analyze`
 
 Analyze git diffs for risk scoring, reviewer recommendations, and change classification
@@ -1838,6 +1927,49 @@ Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe f
 | Category source | none |
 | Content hash | `5948a9e8ae12` |
 
+### `env-vars`
+
+Vercel environment variable expert guidance. Use when working with .env files, vercel env commands, Secret or Config variable types, OIDC tokens, or managing environment-specific configuration.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/env-vars` |
+| Size | 2 files, 12 KB |
+| SKILL.md | 313 lines, ~3,183 tokens |
+| Description cost | ~49 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | none |
+| Content hash | `510c6c6f8a56` |
+
+### `env-vars`
+
+Vercel environment variable expert guidance. Use when working with .env files, vercel env commands, OIDC tokens, or managing environment-specific configuration.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/env-vars` |
+| Size | 2 files, 9 KB |
+| SKILL.md | 259 lines, ~2,355 tokens |
+| Description cost | ~40 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `6751d40cf2f2` |
+| Bundled | `agents` |
+
 ### `evm-token-decimals`
 
 Prevent silent decimal mismatch bugs across EVM chains. Covers runtime decimal lookup, chain-aware caching, bridged-token precision drift, and safe normalization for bots, dashboards, and DeFi tools.
@@ -1876,7 +2008,7 @@ An example user-invoked skill that demonstrates frontmatter options and the skil
 | Description cost | ~27 tokens always in context |
 | Allowed tools | [Read, Glob, Grep, Bash] |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | none |
 | Content hash | `c644e984feb3` |
 
@@ -1891,16 +2023,37 @@ Control an open or active Microsoft Excel workbook through the ChatGPT add-in or
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.805.11740/skills/excel-live-control` |
-| Size | 10 files, 79 KB |
-| SKILL.md | 231 lines, ~5,939 tokens |
+| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1213.11034/skills/excel-live-control` |
+| Size | 13 files, 121 KB |
+| SKILL.md | 519 lines, ~18,235 tokens |
 | Description cost | ~67 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-08-06 |
+| Last modified | 2026-12-09 |
 | Category source | none |
-| Content hash | `8aa1cb652e45` |
-| Bundled | `agents`, `domain_guidance`, `features` |
+| Content hash | `3f7fd161b68a` |
+| Bundled | `agents`, `domain_guidance`, `features`, `references`, `workflows` |
+
+### `faq`
+
+Turn repeat questions into a pinned FAQ. Use when a champion keeps answering the same questions.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/faq` |
+| Size | 1 files, 6 KB |
+| SKILL.md | 44 lines, ~1,453 tokens |
+| Description cost | ~24 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `e3194837265d` |
 
 ### `federation-init`
 
@@ -2221,6 +2374,27 @@ Delivers changes incrementally in thin, verifiable slices. Use when implementing
 | Category source | none |
 | Content hash | `7d6c324bff24` |
 
+### `inspection-to-capa`
+
+Runs the quality chain end to end: writes the nonconformance against the requirement it violates, searches history at the moment of writing to say whether this has happened before and whether the last fix held, reads sensor and inspection data on one verified timeline, proposes ranked candidate causes with evidence for and against, drafts the 8D, and produces the customer pack behind a redaction diff. Use when someone says \"run the CAPA chain,\" \"take this nonconformance through to an 8D,\" \"inspection to CAPA,\" or asks for the full corrective-action workflow.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/inspection-to-capa` |
+| Size | 1 files, 10 KB |
+| SKILL.md | 194 lines, ~2,442 tokens |
+| Description cost | ~143 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `b94351d2deef` |
+
 ### `intelligence-route`
 
 Route tasks via the 3-tier model selector and learned patterns; emits a routing rationale via hooks_explain
@@ -2516,6 +2690,49 @@ Knowledge base management, ingestion, sync, and retrieval across multiple storag
 | Category source | none |
 | Content hash | `47ab73ed4b93` |
 
+### `knowledge-update`
+
+Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/knowledge-update` |
+| Size | 1 files, 12 KB |
+| SKILL.md | 107 lines, ~3,159 tokens |
+| Description cost | ~29 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | none |
+| Content hash | `df8ba93b3e73` |
+
+### `knowledge-update`
+
+Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/knowledge-update` |
+| Size | 2 files, 7 KB |
+| SKILL.md | 85 lines, ~1,803 tokens |
+| Description cost | ~29 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `f538af59cbf1` |
+| Bundled | `agents` |
+
 ### `learn-codebase`
 
 Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to "learn the codebase", "read the codebase", "prime", or "get up to speed".
@@ -2580,6 +2797,27 @@ iOS 26 Liquid Glass design system — dynamic glass material with blur, reflecti
 | Category source | none |
 | Content hash | `57f421fd0544` |
 
+### `login`
+
+Sign the Greptile CLI in to your Greptile account
+
+| Field | Value |
+|---|---|
+| Pack | greptile |
+| Origin | plugin `greptile` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/greptile/1.3.1/skills/login` |
+| Size | 1 files, 1 KB |
+| SKILL.md | 34 lines, ~328 tokens |
+| Description cost | ~13 tokens always in context |
+| Allowed tools | Bash(node ${CLAUDE_PLUGIN_ROOT}/scripts/greptile.mjs:*) |
+| Model | — |
+| Last modified | 2026-11-07 |
+| Category source | none |
+| Content hash | `50e8410c306c` |
+
 ### `m5-onboard`
 
 End-to-end onboarding for a freshly-plugged-in M5Stack ESP32 device (Cardputer, Cardputer-Adv, Core, CoreS3, Stick) — detect on USB, flash UIFlow 2.0 firmware, and install the Claude Buddy MicroPython app bundle. Use whenever the user plugs in or wants to flash/provision/reset an M5Stack or ESP32 board, or says "m5-onboard go".
@@ -2597,7 +2835,7 @@ End-to-end onboarding for a freshly-plugged-in M5Stack ESP32 device (Cardputer, 
 | Description cost | ~83 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | none |
 | Content hash | `8d784d26e79d` |
 
@@ -2660,10 +2898,31 @@ Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial veri
 | Description cost | ~177 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | none |
 | Content hash | `3194b4eb541a` |
 | Bundled | `evals`, `references`, `scripts` |
+
+### `maturity`
+
+Evaluate an organization's AI maturity on the steps of AI adoption and write a polished, shareable HTML report with evidence for each score. Use when a champion wants to know where their org or team stands, or to compare with an earlier report.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/maturity` |
+| Size | 2 files, 38 KB |
+| SKILL.md | 79 lines, ~2,941 tokens |
+| Description cost | ~61 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `fc996d24cb91` |
 
 ### `mem-search`
 
@@ -2833,6 +3092,28 @@ Operate and extend NanoClaw v2, ECC's zero-dependency session-aware REPL built o
 | Category source | none |
 | Content hash | `c8ff7bc402af` |
 
+### `ncc`
+
+Expert guidance for @vercel/ncc — a simple CLI for compiling Node.js modules into a single file with all dependencies included. Use when bundling serverless functions, CLI tools, or any Node.js project into a self-contained file.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/ncc` |
+| Size | 2 files, 5 KB |
+| SKILL.md | 158 lines, ~1,168 tokens |
+| Description cost | ~58 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `13ea4e0e90dc` |
+| Bundled | `agents` |
+
 ### `netmiko-ssh-automation`
 
 Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handling.
@@ -2853,6 +3134,28 @@ Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFS
 | Last modified | 2026-05-17 |
 | Category source | none |
 | Content hash | `be69e2750f82` |
+
+### `next-forge`
+
+next-forge expert guidance — production-grade Turborepo monorepo SaaS starter by Vercel. Use when working in a next-forge project, scaffolding with `npx next-forge init`, or editing @repo/* workspace packages.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/next-forge` |
+| Size | 6 files, 33 KB |
+| SKILL.md | 238 lines, ~1,938 tokens |
+| Description cost | ~53 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `6a59b5faf052` |
+| Bundled | `agents`, `references` |
 
 ### `observe-metrics`
 
@@ -2875,6 +3178,48 @@ Aggregate and display system metrics with anomaly detection for a time period
 | Category source | none |
 | Content hash | `dacbd9a811c9` |
 
+### `office-hours`
+
+Set up and run Claude Code office hours, including the calendar event when the champion's own calendar connector allows it. Use when a champion wants a regular time for teammates to bring problems.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/office-hours` |
+| Size | 1 files, 5 KB |
+| SKILL.md | 49 lines, ~1,320 tokens |
+| Description cost | ~50 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `15aee5ffcff4` |
+
+### `offload-to-sandbox`
+
+Offload heavy builds, full test suites and parallel experiments from the local machine to Vercel Sandboxes with the `vercel sandbox` CLI. Use when a local machine is overloaded or shared by several agents, when a test suite should be sharded, or when many tasks should run side by side without consuming local CPU, memory or disk.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/offload-to-sandbox` |
+| Size | 1 files, 26 KB |
+| SKILL.md | 430 lines, ~6,608 tokens |
+| Description cost | ~83 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | none |
+| Content hash | `bc043e4aae1f` |
+
 ### `openclaw`
 
 _No description in frontmatter._
@@ -2896,6 +3241,49 @@ _No description in frontmatter._
 | Category source | none |
 | Content hash | `6bf0dbf82623` |
 | Bundled | `skills`, `src`, `do`, `make-plan` |
+
+### `patterns`
+
+Find patterns worth sharing from recent PRs and repo history, both repeats to fix and good practices worth spreading. Use when a champion wants to know what the team should reuse or learn from.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/patterns` |
+| Size | 1 files, 10 KB |
+| SKILL.md | 74 lines, ~2,635 tokens |
+| Description cost | ~49 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `537d60721b3a` |
+
+### `pets`
+
+List, inspect, select, download, or delete animated pets in ChatGPT Work mode. Use for an explicit pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets; clarify before invoking.
+
+| Field | Value |
+|---|---|
+| Pack | work-pets |
+| Origin | plugin `work-pets` from `openai-curated-remote` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/pets` |
+| Size | 2 files, 4 KB |
+| SKILL.md | 50 lines, ~888 tokens |
+| Description cost | ~54 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 1970-01-01 |
+| Category source | none |
+| Content hash | `421e59167338` |
+| Bundled | `agents` |
 
 ### `pii-detect`
 
@@ -2956,7 +3344,7 @@ Creates interactive HTML playgrounds — self-contained single-file explorers th
 | Description cost | ~68 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | none |
 | Content hash | `d2917333c61e` |
 | Bundled | `templates` |
@@ -3003,6 +3391,28 @@ Codified expertise for quality control, non-conformance investigation, root caus
 | Category source | none |
 | Content hash | `7d44699a152a` |
 
+### `quote-build`
+
+Produces the make-to-order quote from the intake form, comparable prior jobs and cost history, with every number traced to where it came from — material at the price actually paid on a named purchase order, machine hours per operation from a labelled ladder (current routing, closed-job actuals, the confirmed design, first principles) with setup and run kept apart, setup re-amortized at each quantity break, and margin on its own line. Checks the promised date against real shop load before committing to it. Revises in place when a customer counters, preserving what changed and why. Use when someone says \"build the quote,\" \"price this job,\" \"what should we charge,\" \"quote this RFQ,\" or \"the customer came back on price.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/quote-build` |
+| Size | 5 files, 58 KB |
+| SKILL.md | 491 lines, ~7,172 tokens |
+| Description cost | ~185 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `95cab1e71576` |
+| Bundled | `reference` |
+
 ### `redesign-existing-projects`
 
 Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS.
@@ -3045,6 +3455,48 @@ Manual-only skill for minimizing total codebase size. Only activate when explici
 | Category source | none |
 | Content hash | `cb07eb918249` |
 | Bundled | `references` |
+
+### `remove-guardian-developer-semgrep-rule`
+
+Remove a custom Semgrep rule from Guardian — list what is installed, work out which file holds the rule, and delete or edit it out of the user or repo rules directory. Use when someone wants Guardian to stop flagging something, asks to remove, delete or disable a custom rule, or wants to clear room under the rule limit.
+
+| Field | Value |
+|---|---|
+| Pack | semgrep |
+| Origin | plugin `semgrep` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/semgrep/2.7.0/skills/remove-guardian-developer-semgrep-rule` |
+| Size | 1 files, 4 KB |
+| SKILL.md | 83 lines, ~1,063 tokens |
+| Description cost | ~81 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-10-16 |
+| Category source | none |
+| Content hash | `d7d9548d47a0` |
+
+### `routines`
+
+Set up recurring champion routines as Claude Code scheduled tasks. Use when a champion wants work like a weekly patterns digest, a stale guidance check, or a monthly lead update to happen without kicking it off by hand.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/routines` |
+| Size | 1 files, 10 KB |
+| SKILL.md | 59 lines, ~2,504 tokens |
+| Description cost | ~55 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `cb9e284a2d1c` |
 
 ### `ruflo-doctor`
 
@@ -3108,6 +3560,27 @@ Scan inputs for prompt injection, unsafe content, and adversarial attacks using 
 | Last modified | 2026-05-16 |
 | Category source | none |
 | Content hash | `137e667bfd2c` |
+
+### `sandbox`
+
+Creates isolated Linux MicroVMs using Vercel Sandbox SDK. Use when building code execution environments, running untrusted code, spinning up dev servers, testing in isolation, streaming a sandbox desktop for graphical applications or computer-use agents, or when the user mentions "sandbox", "microvm", "isolated execution", or "@vercel/sandbox".
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-sandbox/upstream` |
+| Size | 1 files, 44 KB |
+| SKILL.md | 1395 lines, ~11,329 tokens |
+| Description cost | ~87 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | none |
+| Content hash | `6aa5155ded56` |
 
 ### `sandbox-migrate-to-next`
 
@@ -3194,6 +3667,28 @@ Research-before-coding workflow. Search for existing tools, libraries, and patte
 | Category source | none |
 | Content hash | `bb90c76bcd35` |
 
+### `siege`
+
+Work on one hard mathematics problem in rounds: each round a judge writes a few self-contained questions, independent workers answer them, and the judge keeps a ledger of what is proved, refuted and open, until the judge concludes or the rounds run out, and then a proof.md says plainly what is and is not proved. A run takes hours and dozens of worker runs. Usage: /math-proof:siege [NAME=value settings] <the problem, stated in full, or the path of a file holding it>.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/math-proof/skills/siege` |
+| Size | 2 files, 104 KB |
+| SKILL.md | 733 lines, ~18,879 tokens |
+| Description cost | ~118 tokens always in context |
+| Allowed tools | Read, Write, Edit, Glob, Grep, Agent, Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/ledger.py *), Bash(python3 ${CLAUDE_PLUGIN_ROOT}/skills/siege/scripts/ledger.py *), Bash(python ${CLAUDE_SKILL_DIR}/scripts/ledger.py *), Bash(python ${CLAUDE_PLUGIN_ROOT}/skills/siege/scripts/ledger.py *), Bash(mkdir *), Bash(cp *), Bash(mv *), Bash(cat *), Bash(test *), Bash(ls *), Bash(wc *), Bash(cmp *), Bash(grep *), Bash(printf *), Bash(echo *) |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `0873b130a7a9` |
+| Bundled | `scripts` |
+
 ### `smart-explore`
 
 Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently.
@@ -3214,6 +3709,27 @@ Token-optimized structural code search using tree-sitter AST parsing. Use instea
 | Last modified | 2026-05-01 |
 | Category source | none |
 | Content hash | `6e8097a4f1f3` |
+
+### `solo`
+
+Work on one hard mathematics problem in this session yourself, with no sub-agents: reason in stages, record each settled step in a notes file so that nothing written is lost if a response is cut off, and end with a self-contained proof.md. Usage: /math-proof:solo <the problem, stated in full, or the path of a file holding it>.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/math-proof/skills/solo` |
+| Size | 1 files, 6 KB |
+| SKILL.md | 70 lines, ~1,551 tokens |
+| Description cost | ~82 tokens always in context |
+| Allowed tools | Read, Write, Edit, Glob, Grep, Bash(mkdir *), Bash(cp *), Bash(cmp *) |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `d38b0632c857` |
 
 ### `source-code-context`
 
@@ -3259,7 +3775,7 @@ Run the SPARC Architecture and Implementation phases — design module boundarie
 
 ### `Spreadsheets`
 
-Create, edit, analyze, and verify standalone spreadsheet files or Google Sheets-ready workbooks, including .xlsx, .xls, .csv, and .tsv. Do not use for live controlling Microsoft Excel app or a live Excel session.
+Use skill when user requests to create, modify, analyze, visualize, or work with spreadsheet files (`.xlsx`, `.xls`, `.csv`, `.tsv`) or Google Sheets with formulas, formatting, charts, tables, and recalculation. Do not use for live controlling Microsoft Excel app or a live Excel session.
 
 | Field | Value |
 |---|---|
@@ -3268,16 +3784,16 @@ Create, edit, analyze, and verify standalone spreadsheet files or Google Sheets-
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.805.11740/skills/spreadsheets` |
-| Size | 12 files, 100 KB |
-| SKILL.md | 193 lines, ~3,830 tokens |
-| Description cost | ~53 tokens always in context |
+| Canonical path | `~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1213.11034/skills/spreadsheets` |
+| Size | 25 files, 269 KB |
+| SKILL.md | 322 lines, ~10,039 tokens |
+| Description cost | ~72 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-08-06 |
+| Last modified | 2026-12-14 |
 | Category source | none |
-| Content hash | `8e8112b1a074` |
-| Bundled | `agents`, `artifact_tool_docs`, `assets`, `domain_guidance`, `features`, `routing` |
+| Content hash | `86ddf11af2cc` |
+| Bundled | `agents`, `assets`, `container_tools`, `domain_guidance`, `features`, `references`, `routing`, `workflows` |
 
 ### `strategic-compact`
 
@@ -3321,6 +3837,28 @@ Suggests manual context compaction at logical intervals to preserve context thro
 | Category source | none |
 | Content hash | `560c8a5ef20e` |
 | Bundled | `agents` |
+
+### `supplier-quote-request`
+
+Builds the RFQ package that goes out to suppliers — drawing and specification at the verified current revision, the demand picture, the quality clause list, commercial terms, and a mandated response format that makes the returned bids comparable by construction. Lists everything missing. Hard stops on a revision mismatch or restricted technical data. Then runs the supplier loop: candidates from the approved supplier list with unapproved and single-source flagged, one email draft per supplier for the buyer to send, response tracking with chase drafts, returned bids read into one shape with every missing field listed, a comparison per quantity break computed in code, and a recommendation. The buyer decides; the skill records who and when. Use when someone says \"source this part,\" \"send an RFQ to suppliers,\" \"we need an alternate supplier,\" \"get quotes on this,\" \"who else can make this?\", \"chase the suppliers,\" \"compare these bids,\" or \"we're going with this supplier.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/supplier-quote-request` |
+| Size | 6 files, 57 KB |
+| SKILL.md | 413 lines, ~5,764 tokens |
+| Description cost | ~250 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `b58108b61243` |
+| Bundled | `reference` |
 
 ### `team-builder`
 
@@ -3405,6 +3943,28 @@ Open the Token Optimizer dashboard. Collects latest session data, regenerates th
 | Last modified | 2026-05-17 |
 | Category source | none |
 | Content hash | `71d75f943d45` |
+
+### `trade-study-report`
+
+Turns a filled-in trade study matrix and its analysis results into a scored comparison and a decision memo, with every score cited to its source. Runs the sensitivity analysis every time — where the winner flips, which criterion the decision actually rests on, whether an option never wins under any plausible weighting — because a recommendation with no sensitivity check is a spreadsheet, not a decision. Disqualifies options that violate a hard constraint rather than scoring them low. Consumes design-space-explore's variant manifest when one exists, or a matrix filled in by hand when it doesn't. Use when someone says \"compare these options,\" \"write the trade study,\" \"which design should we pick,\" \"score these against the requirements,\" or \"how sensitive is this decision to the weighting.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/trade-study-report` |
+| Size | 4 files, 24 KB |
+| SKILL.md | 237 lines, ~2,991 tokens |
+| Description cost | ~203 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | none |
+| Content hash | `bc74794f143a` |
+| Bundled | `reference` |
 
 ### `trader-backtest`
 
@@ -3532,6 +4092,50 @@ Train neural models (LSTM, Transformer, N-BEATS) on market data using npx neural
 | Category source | none |
 | Content hash | `ff52bbcbbcf1` |
 
+### `turborepo`
+
+Turborepo expert guidance. Use when setting up or optimizing monorepo builds, configuring task caching, remote caching, parallel execution, or the --affected flag for incremental CI.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `openai-curated` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/turborepo` |
+| Size | 2 files, 17 KB |
+| SKILL.md | 612 lines, ~4,370 tokens |
+| Description cost | ~46 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | none |
+| Content hash | `0b2f6a5fb246` |
+| Bundled | `agents` |
+
+### `update-pet`
+
+Inspect, validate, preview, repair, or update a custom pet in ChatGPT Work mode, including its name, description, or sprite sheet. Use for a pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets; clarify before invoking.
+
+| Field | Value |
+|---|---|
+| Pack | work-pets |
+| Origin | plugin `work-pets` from `openai-curated-remote` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/update-pet` |
+| Size | 2 files, 4 KB |
+| SKILL.md | 44 lines, ~1,068 tokens |
+| Description cost | ~64 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 1970-01-01 |
+| Category source | none |
+| Content hash | `4c498e3dac08` |
+| Bundled | `agents` |
+
 ### `using-superpowers`
 
 Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
@@ -3542,7 +4146,7 @@ Use when starting any conversation - establishes how to find and use skills, req
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/using-superpowers` |
 | Size | 6 files, 17 KB |
 | SKILL.md | 64 lines, ~777 tokens |
@@ -3552,6 +4156,28 @@ Use when starting any conversation - establishes how to find and use skills, req
 | Last modified | 2026-09-16 |
 | Category source | none |
 | Content hash | `867aaf4971a0` |
+| Bundled | `references` |
+
+### `using-superpowers`
+
+Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/using-superpowers` |
+| Size | 8 files, 20 KB |
+| SKILL.md | 66 lines, ~798 tokens |
+| Description cost | ~39 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | none |
+| Content hash | `68589f4b71c5` |
 | Bundled | `references` |
 
 ### `using-superpowers`
@@ -3662,7 +4288,7 @@ A comprehensive verification system for Claude Code sessions.
 
 ### `visualize`
 
-Create visualizations and interactive tools directly in conversation. Use when asked to show how something works, make simulators or labs, maps, plots, charts or graphs, comparisons, UI mockups, scenarios, adjustable inputs, and exploration beyond regular text.
+Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; compare or inspect; create simulations, maps, charts, graphs, and mockups. Use standard tools for static scientific figures.
 
 | Field | Value |
 |---|---|
@@ -3671,16 +4297,38 @@ Create visualizations and interactive tools directly in conversation. Use when a
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-bundled/visualize/1.0.20/skills/visualize` |
-| Size | 5 files, 60 KB |
-| SKILL.md | 479 lines, ~6,850 tokens |
-| Description cost | ~66 tokens always in context |
+| Canonical path | `~/.codex/plugins/cache/openai-bundled/visualize/1.0.132/skills/visualize` |
+| Size | 44 files, 3.8 MB |
+| SKILL.md | 302 lines, ~7,277 tokens |
+| Description cost | ~78 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-08-05 |
+| Last modified | 2026-12-11 |
 | Category source | none |
-| Content hash | `2f8b3e16d4ec` |
-| Bundled | `agents`, `assets`, `scripts` |
+| Content hash | `b19e4e3d77cc` |
+| Bundled | `agents`, `assets`, `charts`, `scripts`, `widgets` |
+
+### `visualize`
+
+Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; compare or inspect; create simulations, maps, charts, graphs, and mockups. Use standard tools for static scientific figures.
+
+| Field | Value |
+|---|---|
+| Pack | visualize |
+| Origin | plugin `visualize` from `openai-curated-remote` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/visualize/1.0.131/skills/visualize` |
+| Size | 44 files, 3.8 MB |
+| SKILL.md | 319 lines, ~7,765 tokens |
+| Description cost | ~78 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 1970-01-01 |
+| Category source | none |
+| Content hash | `a4663eb36da5` |
+| Bundled | `agents`, `assets`, `charts`, `scripts`, `widgets` |
 
 ### `wasm-gallery`
 

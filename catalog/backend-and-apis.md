@@ -1,6 +1,6 @@
 # Backend & APIs
 
-59 skills — 45 installed, 14 available in a marketplace but not installed.
+63 skills — 49 installed, 14 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -21,15 +21,22 @@
 | `api-design` | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. | agents-std-store | agents-std | 2 files, 14 KB |
 | `api-design-principles` | Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or esta… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 6 files, 40 KB |
 | `api-docs` | Generate API documentation from source code with JSDoc and OpenAPI support *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
-| `auth` | Authentication integration guidance — Clerk (native Vercel Marketplace), Descope, and Auth0 setup for Next.js applications. Covers middleware auth patterns, sign-in/sign-up flows, and Marke… | vercel | claude-code | 1 files, 12 KB |
+| `auth` | Authentication integration guidance — Clerk (native Vercel Marketplace), Better Auth, Descope, and Auth0 setup for Next.js applications, plus Sign in with Vercel, Vercel Passport, and Verce… | vercel | claude-code | 2 files, 26 KB |
 | `auth` | Authentication integration guidance — Clerk (native Vercel Marketplace), Descope, and Auth0 setup for Next.js applications. Covers middleware auth patterns, sign-in/sign-up flows, and Marke… | vercel | codex | 2 files, 10 KB |
 | `backend-patterns` | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. | ecc | claude-code | 1 files, 13 KB |
 | `backend-patterns` | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. | agents-std-store | agents-std | 2 files, 14 KB |
 | `backend-to-frontend-handoff-docs` | Create API handoff documentation for frontend developers. Use when backend work is complete and needs to be documented for frontend integration, or user says 'create handoff', 'document API… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 5 KB |
+| `better-auth-best-practices` | Skill for integrating Better Auth - the comprehensive TypeScript authentication framework. | standalone | claude-code | 1 files, 6 KB |
+| `botid` | Protect specific routes and server actions from bots in code with Vercel BotID (`botid` npm package). Use when installing BotID, calling `initBotId()` or `checkBotId()`, mounting `<BotIdCli… | vercel | claude-code | 2 files, 7 KB |
 | `browser-auth-flow` | Probe a site's authentication flow for redirect leaks, missing CSRF, weak session cookies, and OAuth misconfiguration; produces an auth findings.md *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
 | `build-mcp-server` | This skill should be used when the user asks to "build an MCP server", "create an MCP", "make an MCP integration", "wrap an API for Claude", "expose tools to Claude", "make an MCP app", or… *(marketplace only)* | plugins | claude-code | 9 files, 49 KB |
-| `create-a-backend` | Backend architecture guidance. Use when planning, building, or migrating an API or backend; choosing between Functions, Services, containers, Workflow, Queues, and Marketplace databases; or… | vercel | claude-code | 2 files, 6 KB |
+| `create-a-backend` | Backend architecture guidance. Use when planning, building, or migrating an API or backend; choosing between Functions, Services, containers, Daemons, Workflow, Queues, and Marketplace data… | vercel | claude-code | 3 files, 7 KB |
+| `custom-metrics` | Emit and query Vercel Custom Metrics. Use proactively whenever you write or change server code that runs as a Vercel Function (route handlers, API routes, server actions, webhooks, schedule… | vercel | claude-code | 2 files, 9 KB |
+| `daemons` | Vercel Daemons guidance — long-running background workers built from a Dockerfile and declared under the `daemons` key in vercel.json. Use when running queue consumers, Celery/Sidekiq/BullM… | vercel | claude-code | 1 files, 19 KB |
+| `devrelay-offers` | Sponsor promo codes and credits — free API credit, domains, hosting — at MLH events the user is registered for, via the DevRelay MCP gateway (search_mlh_events, register_for_mlh_event, list… | standalone | codex, cursor | 1 files, 5 KB |
+| `devrelay-sessions` | Save, curate, browse, and embed AI agent session transcripts on DEV (Forem) via DevRelay. Use when the user asks to save, export, or share their coding session transcript to DEV, when compl… | standalone | codex, cursor | 1 files, 5 KB |
 | `django-patterns` | Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps. | ecc | claude-code | 1 files, 21 KB |
+| `domains` | Search, register, connect, transfer, and renew domain names on Vercel using the CLI or Domains Registrar API. Use for domain availability and pricing, custom domains, DNS records, nameserve… | vercel | claude-code | 2 files, 9 KB |
 | `fastapi-patterns` | FastAPI patterns for async APIs, dependency injection, Pydantic request and response models, OpenAPI docs, tests, security, and production readiness. | ecc | claude-code | 1 files, 9 KB |
 | `laravel-patterns` | Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps. | ecc | claude-code | 1 files, 11 KB |
 | `loop-worker` | Run Ruflo background workers using Claude Code native /loop scheduling *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
@@ -39,22 +46,19 @@
 | `openapi-to-typescript` | Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks to generate types from OpenAPI, convert schema to TS, create API interf… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 8 KB |
 | `payments` | Stripe payments integration guidance — native Vercel Marketplace setup, checkout sessions, webhook handling, subscription billing, and the Stripe SDK. Use when implementing payments, subscr… | vercel | codex | 2 files, 11 KB |
 | `quarkus-patterns` | Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API design, CDI services, data access with Panache, and async processing. Use for Java Quarkus backend work with even… | ecc | claude-code | 1 files, 22 KB |
-| `receipts` | Generate a personal Claude Code usage & impact report ("receipts") from this machine's local session transcripts — for justifying Claude Code usage/spend to a manager, self-review, or "what… *(marketplace only)* | plugins | claude-code | 2 files, 80 KB |
-| `routing-middleware` | Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, and Bun runtimes. Use when in… | vercel | claude-code | 1 files, 11 KB |
-| `routing-middleware` | Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, and Bun runtimes. Use when in… | vercel | claude-code | 1 files, 11 KB |
+| `queues` | Vercel Queues guidance — durable topics with at-least-once delivery, independent consumer groups, retries, delays, and idempotency keys via @vercel/queue (JS) or vercel-queue (Python). Use… | vercel | claude-code | 2 files, 10 KB |
+| `receipts` | Generate a personal Claude Code usage & impact report ("receipts") from this machine's local session transcripts — for justifying Claude Code usage/spend to a manager, self-review, or "what… *(marketplace only)* | plugins | claude-code | 2 files, 82 KB |
 | `routing-middleware` | Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, and Bun runtimes. Use when in… | vercel | codex | 2 files, 10 KB |
-| `runtime-cache` | Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with tag-based invalidation. Shared across Functions, Routing Middleware, and Builds. Use when implementing caching… | vercel | claude-code | 1 files, 9 KB |
+| `runtime-cache` | Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with tag-based invalidation. Shared across Functions, Routing Middleware, and Builds. Use when implementing caching… | vercel | claude-code | 2 files, 9 KB |
 | `runtime-cache` | Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with tag-based invalidation. Shared across Functions, Routing Middleware, and Builds. Use when implementing caching… | vercel | codex | 2 files, 8 KB |
 | `sdk` | Guide users building apps, scripts, CI pipelines, or automations on top of the Cursor TypeScript SDK (`@cursor/sdk`). Use when the user mentions integrating, installing, or writing code aga… | standalone | cursor | 1 files, 13 KB |
 | `session-handoff` | Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests handoff/memory/context save, (2) context window approaches capacity, (3) m… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 11 files, 76 KB |
 | `session-persist` | Persist and restore agent sessions across conversations with state snapshots *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `turnstile-spin` | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. | agents-std-store | claude-code, shared-store | 13 files, 90 KB |
 | `vercel-api` | Vercel app and REST API expert guidance. Use when the agent needs live access to Vercel projects, deployments, environment variables, domains, logs, or documentation through the connected V… | vercel | codex | 2 files, 10 KB |
-| `vercel-connect` | Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third-party services (Slack, GitHub, MCP servers, OAuth, Snowflake) on behalf of apps or users via Vercel OIDC. Use… | vercel | claude-code | 1 files, 19 KB |
-| `vercel-connect` | Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third-party services (Slack, GitHub, MCP servers, OAuth, Snowflake) on behalf of apps or users via Vercel OIDC. Use… | vercel | claude-code | 1 files, 19 KB |
+| `vercel-connect` | Vercel Connect expert guidance for securely obtaining scoped credentials for third-party services on behalf of apps or users. Use when wiring up provider API access, OAuth, API-key services… | vercel | claude-code | 2 files, 23 KB |
 | `vercel-connect` | Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third-party services (Slack, GitHub, MCP servers, OAuth, Snowflake) on behalf of apps or users via Vercel OIDC. Use… | vercel | codex | 2 files, 18 KB |
 | `vercel-queues` | Vercel Queues guidance (public beta) — durable event streaming with topics, consumer groups, retries, and delayed delivery. $0.60/1M ops. Powers Workflow DevKit. Use when building async pro… | vercel | codex | 2 files, 9 KB |
-| `verification` | Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data → response. Triggers on dev server start and 'why isn't this wor… | vercel | claude-code | 1 files, 8 KB |
 | `verification` | Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data → response. Triggers on dev server start and 'why isn't this wor… | vercel | claude-code | 1 files, 8 KB |
 | `verification` | Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data → response. Triggers on dev server start and 'why isn't this wor… | vercel | codex | 2 files, 8 KB |
 | `worker-benchmarks` | Run comprehensive worker system benchmarks and performance analysis *(marketplace only)* | .agents | claude-code | 1 files, 4 KB |
@@ -62,7 +66,7 @@
 | `worker-integration` | Worker-Agent integration for intelligent task dispatch and performance tracking *(marketplace only)* | .agents | claude-code | 1 files, 4 KB |
 | `worker-integration` | Worker-Agent integration for intelligent task dispatch and performance tracking *(marketplace only)* | .claude | claude-code | 1 files, 4 KB |
 | `workers-best-practices` | Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers. | agents-std-store | claude-code, shared-store | 4 files, 29 KB |
-| `workflow` | Creates durable, resumable workflows using Vercel's Workflow SDK. Use when building workflows that need to survive restarts, pause for external events, retry on failure, or coordinate multi… | vercel | claude-code | 1 files, 31 KB |
+| `workflow` | Creates durable, resumable workflows using Vercel's Workflow SDK. Use when building workflows that need to survive restarts, pause for external events, retry on failure, or coordinate multi… | vercel | claude-code | 1 files, 36 KB |
 | `x-api` | X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the u… | ecc | claude-code | 1 files, 7 KB |
 | `x-api` | X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the u… | agents-std-store | agents-std | 2 files, 7 KB |
 
@@ -387,7 +391,7 @@ Generate API documentation from source code with JSDoc and OpenAPI support
 
 ### `auth`
 
-Authentication integration guidance — Clerk (native Vercel Marketplace), Descope, and Auth0 setup for Next.js applications. Covers middleware auth patterns, sign-in/sign-up flows, and Marketplace provisioning. Use when implementing user authentication.
+Authentication integration guidance — Clerk (native Vercel Marketplace), Better Auth, Descope, and Auth0 setup for Next.js applications, plus Sign in with Vercel, Vercel Passport, and Vercel KMS. Covers server config, route handlers, proxy.ts auth patterns, sign-in/sign-up flows, and Marketplace provisioning. Use when implementing user authentication, sessions, protected routes, or protecting deployments.
 
 | Field | Value |
 |---|---|
@@ -395,16 +399,16 @@ Authentication integration guidance — Clerk (native Vercel Marketplace), Desco
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/auth` |
-| Size | 1 files, 12 KB |
-| SKILL.md | 408 lines, ~2,951 tokens |
-| Description cost | ~64 tokens always in context |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/auth` |
+| Size | 2 files, 26 KB |
+| SKILL.md | 669 lines, ~6,637 tokens |
+| Description cost | ~103 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `d9575915a095` |
+| Content hash | `1175fda8db4c` |
 
 ### `auth`
 
@@ -417,13 +421,13 @@ Authentication integration guidance — Clerk (native Vercel Marketplace), Desco
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/auth` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/auth` |
 | Size | 2 files, 10 KB |
 | SKILL.md | 356 lines, ~2,436 tokens |
 | Description cost | ~64 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `52a826ee9eb0` |
 | Bundled | `agents` |
@@ -492,6 +496,48 @@ Create API handoff documentation for frontend developers. Use when backend work 
 | Category source | keywords |
 | Content hash | `18db81ed7b1a` |
 
+### `better-auth-best-practices`
+
+Skill for integrating Better Auth - the comprehensive TypeScript authentication framework.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/Desktop/Open-Source/Just Clones/novu/.claude/skills/better-auth-best-practices` |
+| Size | 1 files, 6 KB |
+| SKILL.md | 166 lines, ~1,580 tokens |
+| Description cost | ~23 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-21 |
+| Category source | keywords |
+| Content hash | `23534cb97336` |
+
+### `botid`
+
+Protect specific routes and server actions from bots in code with Vercel BotID (`botid` npm package). Use when installing BotID, calling `initBotId()` or `checkBotId()`, mounting `<BotIdClient />`, gating signup, login, checkout or AI inference endpoints, allowing verified bots such as ChatGPT agents through, enabling Deep Analysis, or debugging a route that always reports a bot. For site-wide bot rules (Bot Protection, AI Bots, custom rules on bot name or category), use the `vercel-firewall` skill.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/botid` |
+| Size | 2 files, 7 KB |
+| SKILL.md | 174 lines, ~1,844 tokens |
+| Description cost | ~126 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `e417b6b172ff` |
+
 ### `browser-auth-flow`
 
 Probe a site's authentication flow for redirect leaks, missing CSRF, weak session cookies, and OAuth misconfiguration; produces an auth findings.md
@@ -530,14 +576,14 @@ This skill should be used when the user asks to "build an MCP server", "create a
 | Description cost | ~122 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `45791cdfb5c0` |
 | Bundled | `references` |
 
 ### `create-a-backend`
 
-Backend architecture guidance. Use when planning, building, or migrating an API or backend; choosing between Functions, Services, containers, Workflow, Queues, and Marketplace databases; or selecting a supported backend framework or runtime.
+Backend architecture guidance. Use when planning, building, or migrating an API or backend; choosing between Functions, Services, containers, Daemons, Workflow, Queues, and Marketplace databases; or selecting a supported backend framework or runtime.
 
 | Field | Value |
 |---|---|
@@ -545,17 +591,101 @@ Backend architecture guidance. Use when planning, building, or migrating an API 
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 3 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.49.0/skills/create-a-backend` |
-| Size | 2 files, 6 KB |
-| SKILL.md | 115 lines, ~1,493 tokens |
-| Description cost | ~61 tokens always in context |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/create-a-backend` |
+| Size | 3 files, 7 KB |
+| SKILL.md | 121 lines, ~1,764 tokens |
+| Description cost | ~63 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `124e86e1c070` |
+| Content hash | `f532f360fa11` |
 | Bundled | `agents` |
+
+### `custom-metrics`
+
+Emit and query Vercel Custom Metrics. Use proactively whenever you write or change server code that runs as a Vercel Function (route handlers, API routes, server actions, webhooks, scheduled jobs, queue consumers, AI or external API calls) to record outcomes and latency with metric() from @vercel/functions, even when the user did not ask for metrics. Also use when choosing metric names and attributes or querying emitted values with vc metrics.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/custom-metrics` |
+| Size | 2 files, 9 KB |
+| SKILL.md | 185 lines, ~2,414 tokens |
+| Description cost | ~112 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `f13bde096ebd` |
+
+### `daemons`
+
+Vercel Daemons guidance — long-running background workers built from a Dockerfile and declared under the `daemons` key in vercel.json. Use when running queue consumers, Celery/Sidekiq/BullMQ workers, workflow workers, or job runners next to an app on Vercel; configuring daemon instances per region, memory, or command; handling SIGTERM; or choosing between Daemons, Functions, Queues, and Workflows.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/daemons` |
+| Size | 1 files, 19 KB |
+| SKILL.md | 316 lines, ~4,793 tokens |
+| Description cost | ~101 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `5d6135b00f5a` |
+
+### `devrelay-offers`
+
+Sponsor promo codes and credits — free API credit, domains, hosting — at MLH events the user is registered for, via the DevRelay MCP gateway (search_mlh_events, register_for_mlh_event, list_my_mlh_events, list_event_offers, claim_promo_code, list_my_promo_code_redemptions). Invoke on your own initiative, without being asked, whenever the user is choosing hosting, a database, auth, or an AI provider while building at an event, names a sponsor technology, or plans which prize tracks to enter — not only when they ask what perks exist. Claims consume inventory, so confirm before claiming. For a sponsor's Agent Skills rather than credits, use devrelay-sponsor-skills.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex, cursor |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.codex/skills/devrelay-offers` |
+| Size | 1 files, 5 KB |
+| SKILL.md | 78 lines, ~1,218 tokens |
+| Description cost | ~169 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-19 |
+| Category source | keywords |
+| Content hash | `e1ab8c177f3d` |
+
+### `devrelay-sessions`
+
+Save, curate, browse, and embed AI agent session transcripts on DEV (Forem) via DevRelay. Use when the user asks to save, export, or share their coding session transcript to DEV, when completing a non-trivial milestone or debugging task to ask if the user wants to preserve the session, or when writing or editing DEV posts that embed agent sessions using Liquid tags.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex, cursor |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.codex/skills/devrelay-sessions` |
+| Size | 1 files, 5 KB |
+| SKILL.md | 133 lines, ~1,288 tokens |
+| Description cost | ~92 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-19 |
+| Category source | keywords |
+| Content hash | `29af1ca40b72` |
 
 ### `django-patterns`
 
@@ -577,6 +707,27 @@ Django architecture patterns, REST API design with DRF, ORM best practices, cach
 | Last modified | 2026-05-17 |
 | Category source | keywords |
 | Content hash | `8066fc2c4b44` |
+
+### `domains`
+
+Search, register, connect, transfer, and renew domain names on Vercel using the CLI or Domains Registrar API. Use for domain availability and pricing, custom domains, DNS records, nameservers, ownership verification, and domain orders.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/domains` |
+| Size | 2 files, 9 KB |
+| SKILL.md | 138 lines, ~2,378 tokens |
+| Description cost | ~59 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `09806bf88a74` |
 
 ### `fastapi-patterns`
 
@@ -695,13 +846,13 @@ Expert guidance for micro — asynchronous HTTP microservices framework by Verce
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/micro` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/micro` |
 | Size | 2 files, 4 KB |
 | SKILL.md | 180 lines, ~1,045 tokens |
 | Description cost | ~46 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `49dad35398ae` |
 | Bundled | `agents` |
@@ -738,13 +889,13 @@ Stripe payments integration guidance — native Vercel Marketplace setup, checko
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/payments` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/payments` |
 | Size | 2 files, 11 KB |
 | SKILL.md | 352 lines, ~2,735 tokens |
 | Description cost | ~57 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `29c511006b6d` |
 | Bundled | `agents` |
@@ -770,6 +921,27 @@ Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API desi
 | Category source | keywords |
 | Content hash | `12089770504d` |
 
+### `queues`
+
+Vercel Queues guidance — durable topics with at-least-once delivery, independent consumer groups, retries, delays, and idempotency keys via @vercel/queue (JS) or vercel-queue (Python). Use when deferring background work, buffering traffic, fanning out events, or choosing between Queues and Workflows.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/queues` |
+| Size | 2 files, 10 KB |
+| SKILL.md | 238 lines, ~2,544 tokens |
+| Description cost | ~76 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `28e9dfd01ec6` |
+
 ### `receipts`
 
 Generate a personal Claude Code usage & impact report ("receipts") from this machine's local session transcripts — for justifying Claude Code usage/spend to a manager, self-review, or "what have I been using this for" check-ins. Mines ~/.claude/projects locally (no extra API calls beyond one final write-up), cross-references local git history, and writes a markdown report plus a self-contained HTML receipt to your home directory. Use when the user asks for "receipts", an "impact report", "usage report", wants to "show my Claude Code activity", "prove the value of Claude Code", or runs `/receipts`.
@@ -782,57 +954,15 @@ Generate a personal Claude Code usage & impact report ("receipts") from this mac
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
 | Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/receipts/skills/receipts` |
-| Size | 2 files, 80 KB |
+| Size | 2 files, 82 KB |
 | SKILL.md | 301 lines, ~4,314 tokens |
 | Description cost | ~152 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-19 |
+| Last modified | 2026-12-14 |
 | Category source | keywords |
 | Content hash | `988fed05487c` |
 | Bundled | `scripts` |
-
-### `routing-middleware`
-
-Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, and Bun runtimes. Use when intercepting requests at the platform level.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/routing-middleware` |
-| Size | 1 files, 11 KB |
-| SKILL.md | 292 lines, ~2,867 tokens |
-| Description cost | ~59 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-02 |
-| Category source | keywords |
-| Content hash | `281966b31099` |
-
-### `routing-middleware`
-
-Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, and Bun runtimes. Use when intercepting requests at the platform level.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 3 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.49.0/skills/routing-middleware` |
-| Size | 1 files, 11 KB |
-| SKILL.md | 292 lines, ~2,868 tokens |
-| Description cost | ~59 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-12 |
-| Category source | keywords |
-| Content hash | `a307a498fa21` |
 
 ### `routing-middleware`
 
@@ -845,13 +975,13 @@ Vercel Routing Middleware guidance — request interception before cache, rewrit
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/routing-middleware` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/routing-middleware` |
 | Size | 2 files, 10 KB |
 | SKILL.md | 251 lines, ~2,438 tokens |
 | Description cost | ~59 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `0cb22ad8e7d5` |
 | Bundled | `agents` |
@@ -866,16 +996,16 @@ Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with 
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/runtime-cache` |
-| Size | 1 files, 9 KB |
-| SKILL.md | 283 lines, ~2,373 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/runtime-cache` |
+| Size | 2 files, 9 KB |
+| SKILL.md | 283 lines, ~2,414 tokens |
 | Description cost | ~59 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `d8f7a78fa225` |
+| Content hash | `f3b6b3eab59a` |
 
 ### `runtime-cache`
 
@@ -888,13 +1018,13 @@ Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with 
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/runtime-cache` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/runtime-cache` |
 | Size | 2 files, 8 KB |
 | SKILL.md | 249 lines, ~2,053 tokens |
 | Description cost | ~59 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `c150415a3923` |
 | Bundled | `agents` |
@@ -996,20 +1126,20 @@ Vercel app and REST API expert guidance. Use when the agent needs live access to
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/vercel-api` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-api` |
 | Size | 2 files, 10 KB |
 | SKILL.md | 275 lines, ~2,523 tokens |
 | Description cost | ~53 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `02ba1584c696` |
 | Bundled | `agents` |
 
 ### `vercel-connect`
 
-Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third-party services (Slack, GitHub, MCP servers, OAuth, Snowflake) on behalf of apps or users via Vercel OIDC. Use when wiring up third-party API access, connecting to MCP servers, sending Slack messages, accessing GitHub APIs, receiving webhook events from Slack/Linear/GitHub and forwarding them to your agents and apps, or building eve agent connections.
+Vercel Connect expert guidance for securely obtaining scoped credentials for third-party services on behalf of apps or users. Use when wiring up provider API access, OAuth, API-key services, MCP servers, triggers, framework adapters, eve agent connections, or provider tokens for Passport-authenticated users.
 
 | Field | Value |
 |---|---|
@@ -1018,36 +1148,15 @@ Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/vercel-connect` |
-| Size | 1 files, 19 KB |
-| SKILL.md | 411 lines, ~4,874 tokens |
-| Description cost | ~109 tokens always in context |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-connect` |
+| Size | 2 files, 23 KB |
+| SKILL.md | 445 lines, ~5,777 tokens |
+| Description cost | ~78 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `3ec678dca66e` |
-
-### `vercel-connect`
-
-Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third-party services (Slack, GitHub, MCP servers, OAuth, Snowflake) on behalf of apps or users via Vercel OIDC. Use when wiring up third-party API access, connecting to MCP servers, sending Slack messages, accessing GitHub APIs, receiving webhook events from Slack/Linear/GitHub and forwarding them to your agents and apps, or building eve agent connections.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 3 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.49.0/skills/vercel-connect` |
-| Size | 1 files, 19 KB |
-| SKILL.md | 411 lines, ~4,873 tokens |
-| Description cost | ~109 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-12 |
-| Category source | keywords |
-| Content hash | `7bba01a66f48` |
+| Content hash | `c6880e323d05` |
 
 ### `vercel-connect`
 
@@ -1060,13 +1169,13 @@ Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/vercel-connect` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-connect` |
 | Size | 2 files, 18 KB |
 | SKILL.md | 367 lines, ~4,480 tokens |
 | Description cost | ~109 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `1888c7d7a075` |
 | Bundled | `agents` |
@@ -1082,13 +1191,13 @@ Vercel Queues guidance (public beta) — durable event streaming with topics, co
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/vercel-queues` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-queues` |
 | Size | 2 files, 9 KB |
 | SKILL.md | 230 lines, ~2,147 tokens |
 | Description cost | ~62 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `924ad3587fb0` |
 | Bundled | `agents` |
@@ -1104,36 +1213,15 @@ Full-story verification — infers what the user is building, then verifies the 
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/verification` |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/verification` |
 | Size | 1 files, 8 KB |
 | SKILL.md | 197 lines, ~2,032 tokens |
 | Description cost | ~53 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `47de174a2f2f` |
-
-### `verification`
-
-Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data → response. Triggers on dev server start and 'why isn't this working' signals.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 3 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.49.0/skills/verification` |
-| Size | 1 files, 8 KB |
-| SKILL.md | 197 lines, ~2,031 tokens |
-| Description cost | ~53 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-12 |
-| Category source | keywords |
-| Content hash | `4584d7a1e271` |
+| Content hash | `5b8ecb022026` |
 
 ### `verification`
 
@@ -1146,13 +1234,13 @@ Full-story verification — infers what the user is building, then verifies the 
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/verification` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/verification` |
 | Size | 2 files, 8 KB |
 | SKILL.md | 168 lines, ~1,921 tokens |
 | Description cost | ~53 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `96515f4a040d` |
 | Bundled | `agents` |
@@ -1273,16 +1361,16 @@ Creates durable, resumable workflows using Vercel's Workflow SDK. Use when build
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/workflow/upstream` |
-| Size | 1 files, 31 KB |
-| SKILL.md | 795 lines, ~7,832 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/workflow/upstream` |
+| Size | 1 files, 36 KB |
+| SKILL.md | 853 lines, ~9,324 tokens |
 | Description cost | ~93 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `5705594e0e87` |
+| Content hash | `84426f0b0796` |
 
 ### `x-api`
 

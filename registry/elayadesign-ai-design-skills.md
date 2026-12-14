@@ -7,18 +7,18 @@ _No repository description._
 | | |
 |---|---|
 | Repo | https://github.com/elayadesign/ai-design-skills |
-| Skills published | 1 |
+| Skills published | 2 |
 | Installed here | 0 |
-| Stars / forks | 2,252 / 154 |
+| Stars / forks | 17,629 / 1,432 |
 | License | MIT |
-| Last push | 2026-07-29 |
-| Scanned at commit | `1c1e97cb9878` |
+| Last push | 2026-11-01 |
+| Scanned at commit | `456d9e0d3e2d` |
 | Status | **Not installed** |
 | Starred | 2026-09-07 |
 
 > evaluated, not installed — overlaps landing-page-copywriter
 
-**Installing every skill here would add ~164 tokens** to every system prompt, before one of them fires. See [../reports/context-cost.md](../reports/context-cost.md) for what the installed library already costs.
+**Installing every skill here would add ~319 tokens** to every system prompt, before one of them fires. See [../reports/context-cost.md](../reports/context-cost.md) for what the installed library already costs.
 
 ## Skills
 
@@ -26,7 +26,8 @@ _No repository description._
 
 | Skill | On disk | Trigger | Size | Desc tokens | Description |
 |---|:---:|:---:|---:|---:|---|
-| `landing-page-design` | — | auto | 17 KB | 164 | Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus str… |
+| `figma-designer` | — | auto | 22 KB | 155 | Design inside Figma the way this designer does: real variables, text styles, auto layout and components, on a fixed visual system (Tailwind type and… |
+| `landing-page-design` | — | auto | 22 KB | 164 | Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus str… |
 
 ## Installing one of these
 

@@ -1,6 +1,6 @@
 # Planning & Product
 
-78 skills — 61 installed, 17 available in a marketplace but not installed.
+88 skills — 64 installed, 24 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -37,19 +37,26 @@
 | `agent-specification` | Agent skill for specification - invoke with $agent-specification *(marketplace only)* | agent-pack | claude-code | 1 files, 7 KB |
 | `agent-v3-memory-specialist` | Agent skill for v3-memory-specialist - invoke with $agent-v3-memory-specialist *(marketplace only)* | agent-pack | claude-code | 1 files, 10 KB |
 | `android-clean-architecture` | Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns. | ecc | claude-code | 1 files, 9 KB |
-| `artifact-template-system-design` | Create a document using the System Design template and its retained reference file. Use when the user selects or names System Design. Document system architecture, requirements, components,… | openai-templates | codex | 5 files, 515 KB |
 | `behavioral-product-design` | Help users apply behavioral science to product design. Use when someone is designing for habit formation, reducing friction, applying psychology to UX, increasing retention through behavior… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 4 KB |
 | `brainstorming` | You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implem… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 8 files, 79 KB |
+| `brainstorming` | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a… | superpowers | claude-code | 8 files, 79 KB |
 | `brainstorming` | You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implem… | superpowers | claude-code | 1 files, 2 KB |
+| `breakdown-diagnosis` | When a machine goes down, reads the sensor window before the failure, the asset's maintenance history including the free-text close-out notes technicians actually wrote, photos of what they… *(marketplace only)* | plugins | claude-code | 3 files, 27 KB |
 | `competitor-alternatives` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,… | marketing-skills | claude-code | 3 files, 21 KB |
 | `competitors` | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,… | marketing-skills | claude-code | 4 files, 28 KB |
+| `customer-inquiry-intake` | Reads a customer RFQ in whatever shape it arrived — a PDF drawing package, a 40-line spreadsheet, a portal export, a phone photo of a marked-up print, or a forwarded thread where the real r… *(marketplace only)* | plugins | claude-code | 4 files, 34 KB |
+| `daily-production-report` | Produces the morning production report: output against plan by line, cell and product; OEE with availability, performance and quality shown separately; the downtime log ranked both by minut… *(marketplace only)* | plugins | claude-code | 4 files, 50 KB |
+| `data-consolidate` | Joins the plant's scheduled exports and connector data into one working dataset — ERP items (NetSuite or Infor M3), sales orders, production work orders, purchase orders, inventory, routing… *(marketplace only)* | plugins | claude-code | 3 files, 47 KB |
+| `devrelay-community-wisdom` | Use before recommending or choosing a library, framework, database, service, or architecture, without being asked, and during a build, refactor, or debugging task when other developers' pro… | standalone | codex, cursor | 1 files, 8 KB |
 | `directory-submissions` | When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery. Also use when the user mentions "di… | marketing-skills | claude-code | 5 files, 86 KB |
 | `discernment-nudge` | After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projec… *(marketplace only)* | skills | claude-code | 2 files, 22 KB |
 | `domain-name-brainstormer` | Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming and manual checking. | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 6 KB |
 | `doubt-driven-development` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan f… | agent-skills | claude-code | 1 files, 16 KB |
 | `executing-plans` | Use when you have a written implementation plan to execute in a separate session with review checkpoints | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 2 KB |
+| `executing-plans` | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available | superpowers | claude-code | 3 files, 21 KB |
 | `executing-plans` | Use when you have a written implementation plan to execute in a separate session with review checkpoints | superpowers | claude-code | 1 files, 2 KB |
 | `goal-plan` | Create and execute Goal-Oriented Action Plans (GOAP) with precondition analysis, cost optimization, and adaptive replanning *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
+| `hackathon` | Plan a hackathon, either from a team's real backlog or as open-ended creative play with Claude Code. Use when a champion wants to run a hack day or a shorter hack session. *(marketplace only)* | plugins | claude-code | 1 files, 11 KB |
 | `i-have-adhd` | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invok… | i-have-adhd | claude-code | 1 files, 7 KB |
 | `improve-codebase-architecture` | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. | agents-std-store | claude-code, continue, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 13 KB |
 | `interview-me` | Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent.… | agent-skills | claude-code | 1 files, 14 KB |
@@ -60,10 +67,11 @@
 | `logistics-exception-management` | Codified expertise for handling freight exceptions, shipment delays, damages, losses, and carrier disputes. Informed by logistics professionals with 15+ years operational experience. Includ… | ecc | claude-code | 1 files, 17 KB |
 | `make-plan` | Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with do. | claude-mem | claude-code | 1 files, 3 KB |
 | `make-plan` | — *(marketplace only)* | openclaw | claude-code | 1 files, 1 KB |
+| `morning-plant-pulse` | Runs the overnight chain that has the morning production report waiting before anyone asks for it: joins last night's planning, production and maintenance exports, flags the mismatched keys… *(marketplace only)* | plugins | claude-code | 6 files, 221 KB |
 | `nestjs-patterns` | NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends. | ecc | claude-code | 1 files, 6 KB |
-| `next-forge` | Expert assistance for next-forge — a production-grade Turborepo template for Next.js SaaS apps. Triggers on questions about next-forge installation, setup, architecture, packages, customiza… | vercel | claude-code | 5 files, 31 KB |
 | `observability-and-instrumentation` | Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you nee… | agent-skills | claude-code | 1 files, 14 KB |
 | `pathfinder` | Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to "find the ideal path," unify duplicated s… | claude-mem | claude-code | 1 files, 6 KB |
+| `plan` | When the user explicitly asks to plan or think through a task, ask focused questions, explore tradeoffs together, and capture decisions and open questions in a brief. | plan | codex | 11 files, 71 KB |
 | `planning-and-ta[REDACTED]` | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to es… | agent-skills | claude-code | 1 files, 10 KB |
 | `product-capability` | Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and unresolved decisions before mul… | ecc | claude-code | 1 files, 4 KB |
 | `product-capability` | Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and unresolved decisions before mul… | agents-std-store | agents-std | 2 files, 5 KB |
@@ -72,6 +80,7 @@
 | `production-scheduling` | Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by production… | ecc | claude-code | 1 files, 28 KB |
 | `project-flow-ops` | Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping GitHub public-facing while Linear remains the internal execution layer… | ecc | claude-code | 1 files, 3 KB |
 | `requirements-clarity` | Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, features are complex (>2 days), or involve cross-team coordination. Ask two… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 1 files, 9 KB |
+| `rfq-to-quote` | Runs the whole RFQ-to-quote chain end to end: reads the inquiry and its drawings, checks it against what the plant can build, drafts the questions back, returns a provisional bid/no-bid, pu… *(marketplace only)* | plugins | claude-code | 2 files, 34 KB |
 | `scope` | Run /scope to turn a product idea into a living, coarse scope in docs/scope/ and keep it current: plan a new product, plan the next slice, enroll one named feature, or run with no argument… | standalone | codex | 13 files, 60 KB |
 | `site-architecture` | When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking. Also use when the user mentions "sitemap," "site map," "visu… | marketing-skills | claude-code | 5 files, 45 KB |
 | `sparc-methodology` | SPARC development workflow: Specification, Pseudocode, Architecture, Refinement, Completion. A structured approach for complex implementations that ensures thorough planning before coding.… *(marketplace only)* | .agents | claude-code | 3 files, 4 KB |
@@ -83,6 +92,7 @@
 | `V3 DDD Architecture` | Domain-Driven Design architecture for claude-flow v3. Implements modular, bounded context architecture with clean separation of concerns and microkernel pattern. *(marketplace only)* | .agents | claude-code | 1 files, 12 KB |
 | `V3 DDD Architecture` | Domain-Driven Design architecture for claude-flow v3. Implements modular, bounded context architecture with clean separation of concerns and microkernel pattern. *(marketplace only)* | .claude | claude-code | 1 files, 12 KB |
 | `writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 9 KB |
+| `writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code | superpowers | claude-code | 1 files, 10 KB |
 | `writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code | superpowers | claude-code | 1 files, 3 KB |
 
 ## Detail
@@ -738,28 +748,6 @@ Clean Architecture patterns for Android and Kotlin Multiplatform projects — mo
 | Category source | keywords |
 | Content hash | `2cf0707bd47d` |
 
-### `artifact-template-system-design`
-
-Create a document using the System Design template and its retained reference file. Use when the user selects or names System Design. Document system architecture, requirements, components, data flows, APIs, tradeoffs, and operational considerations.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-system-design` |
-| Size | 5 files, 515 KB |
-| SKILL.md | 23 lines, ~362 tokens |
-| Description cost | ~63 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | keywords |
-| Content hash | `985bd36441fc` |
-| Bundled | `agents`, `assets` |
-
 ### `behavioral-product-design`
 
 Help users apply behavioral science to product design. Use when someone is designing for habit formation, reducing friction, applying psychology to UX, increasing retention through behavioral principles, or using nudges to influence user behavior.
@@ -792,7 +780,7 @@ You MUST use this before any creative work - creating features, building compone
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/brainstorming` |
 | Size | 8 files, 79 KB |
 | SKILL.md | 251 lines, ~3,864 tokens |
@@ -802,6 +790,28 @@ You MUST use this before any creative work - creating features, building compone
 | Last modified | 2026-09-16 |
 | Category source | keywords |
 | Content hash | `817fae702e31` |
+| Bundled | `scripts` |
+
+### `brainstorming`
+
+You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/brainstorming` |
+| Size | 8 files, 79 KB |
+| SKILL.md | 317 lines, ~3,798 tokens |
+| Description cost | ~54 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | keywords |
+| Content hash | `033a372897a7` |
 | Bundled | `scripts` |
 
 ### `brainstorming`
@@ -824,6 +834,28 @@ You MUST use this before any creative work - creating features, building compone
 | Last modified | 2026-02-11 |
 | Category source | keywords |
 | Content hash | `ab9772edd8f4` |
+
+### `breakdown-diagnosis`
+
+When a machine goes down, reads the sensor window before the failure, the asset's maintenance history including the free-text close-out notes technicians actually wrote, photos of what they can see, and the manufacturer's troubleshooting tree — then ranks likely causes, each with its supporting evidence, the specific prior work orders behind it, and the cheapest test that would tell them apart. Surfaces any safety implication before any diagnosis. Drafts the PM interval change that would stop it recurring, and emits a downtime record for the next production report. Batch mode ranks bad actors across every asset. Use when someone says \"the machine is down,\" \"what's wrong with this machine,\" \"why does this keep failing,\" \"diagnose this,\" or \"which machines are hurting us most.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/breakdown-diagnosis` |
+| Size | 3 files, 27 KB |
+| SKILL.md | 362 lines, ~4,459 tokens |
+| Description cost | ~200 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `e08c55471a9a` |
+| Bundled | `reference` |
 
 ### `competitor-alternatives`
 
@@ -869,6 +901,93 @@ When the user wants to create competitor comparison or alternative pages for SEO
 | Content hash | `eb6e9f40a8bf` |
 | Bundled | `evals`, `references` |
 
+### `customer-inquiry-intake`
+
+Reads a customer RFQ in whatever shape it arrived — a PDF drawing package, a 40-line spreadsheet, a portal export, a phone photo of a marked-up print, or a forwarded thread where the real requirement is four messages down — and pulls specifications, quantities and dates into one consistent intake form with every field traceable to the file and page it came from. Records how each tolerance was read and which geometry path each line takes. Reports what was never stated separately from what was stated two different ways. Checks the request against what the plant can actually build before asking the customer anything, drafts the questions back as sendable text, and returns a provisional bid/no-bid that names which unanswered question would change it. Use when someone says \"an RFQ came in,\" \"can we quote this,\" \"should we bid this job,\" \"read this inquiry,\" or \"what's missing from this RFQ?\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/customer-inquiry-intake` |
+| Size | 4 files, 34 KB |
+| SKILL.md | 394 lines, ~5,309 tokens |
+| Description cost | ~229 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `023c96c27f1f` |
+| Bundled | `reference` |
+
+### `daily-production-report`
+
+Produces the morning production report: output against plan by line, cell and product; OEE with availability, performance and quality shown separately; the downtime log ranked both by minutes and by frequency; scrap and downtime priced in dollars; week-over-week movers; and the exceptions needing a decision today. For each significant exception it drafts a specific reschedule or changeover move with its consequences traced, never a re-optimised day. Reads the consolidated dataset and leads with data freshness. When the plant has a floor plan on file, or attaches one, it also draws each machine's OEE, availability and downtime on a schematic of the floor. Use when someone says \"morning report,\" \"production report,\" \"how did we do yesterday,\" \"what's our OEE,\" \"downtime report,\" \"what's late,\" or \"what do I take into the production meeting.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/daily-production-report` |
+| Size | 4 files, 50 KB |
+| SKILL.md | 487 lines, ~6,914 tokens |
+| Description cost | ~217 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `32c7d5342df7` |
+| Bundled | `reference` |
+
+### `data-consolidate`
+
+Joins the plant's scheduled exports and connector data into one working dataset — ERP items (NetSuite or Infor M3), sales orders, production work orders, purchase orders, inventory, routings and closed-job operation actuals; CMMS assets and maintenance work orders; and the MES, historian, quality and planning files landing in the Microsoft 365 export folder. Keys on part number, production work order, sales order, lot, asset and supplier, classifies every key that fails to match into one of eight mismatch classes, and proposes the correction rather than reporting a count, applying nothing without a yes. Runs file-only with no connector, or connector-only with no files. Use when someone says \"pull the data together,\" \"consolidate the exports,\" \"build the dataset,\" \"join production to the ERP,\" or \"why don't these numbers match,\" and before any reporting or quoting skill runs.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/data-consolidate` |
+| Size | 3 files, 47 KB |
+| SKILL.md | 487 lines, ~6,844 tokens |
+| Description cost | ~225 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `30802f3e24a7` |
+| Bundled | `reference` |
+
+### `devrelay-community-wisdom`
+
+Use before recommending or choosing a library, framework, database, service, or architecture, without being asked, and during a build, refactor, or debugging task when other developers' production experience would change the answer. Search what dev.to developers report, then include a concise cited Community Wisdom interlude shortly before the final wrap-up. Skip work whose answer lives in the codebase.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex, cursor |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.codex/skills/devrelay-community-wisdom` |
+| Size | 1 files, 8 KB |
+| SKILL.md | 124 lines, ~2,072 tokens |
+| Description cost | ~102 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-19 |
+| Category source | keywords |
+| Content hash | `04901163dbf8` |
+
 ### `directory-submissions`
 
 When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery. Also use when the user mentions "directory submissions," "submit to directories," "backlinks from directories," "list my product," "submit to Product Hunt," "BetaList," "TAAFT," "Futurepedia," "G2 listing," "Capterra listing," "AlternativeTo," "SaaSHub," "AI directories," "MCP registry," "agent directory," "dofollow backlinks," "launch directories," or "directory tracker." Use this whenever someone is planning the directory layer of a product launch or an ongoing backlink campaign. For the broader launch moment, see launch. For programmatic SEO pages that should live behind these backlinks, see programmatic-seo. For AI citation optimization, see ai-seo.
@@ -908,7 +1027,7 @@ After you give a substantive answer or draft that the user may act on — advice
 | Description cost | ~248 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-11 |
+| Last modified | 2026-12-04 |
 | Category source | keywords |
 | Content hash | `f87f2cc36279` |
 
@@ -964,7 +1083,7 @@ Use when you have a written implementation plan to execute in a separate session
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/executing-plans` |
 | Size | 1 files, 2 KB |
 | SKILL.md | 65 lines, ~577 tokens |
@@ -974,6 +1093,28 @@ Use when you have a written implementation plan to execute in a separate session
 | Last modified | 2026-09-16 |
 | Category source | keywords |
 | Content hash | `9ac71371ec0d` |
+
+### `executing-plans`
+
+Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/executing-plans` |
+| Size | 3 files, 21 KB |
+| SKILL.md | 324 lines, ~4,591 tokens |
+| Description cost | ~43 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | keywords |
+| Content hash | `a1c4c56c0c76` |
+| Bundled | `scripts` |
 
 ### `executing-plans`
 
@@ -1016,6 +1157,27 @@ Create and execute Goal-Oriented Action Plans (GOAP) with precondition analysis,
 | Last modified | 2026-05-16 |
 | Category source | keywords |
 | Content hash | `70a8691da10f` |
+
+### `hackathon`
+
+Plan a hackathon, either from a team's real backlog or as open-ended creative play with Claude Code. Use when a champion wants to run a hack day or a shorter hack session.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/hackathon` |
+| Size | 1 files, 11 KB |
+| SKILL.md | 89 lines, ~2,698 tokens |
+| Description cost | ~43 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `a013bfafac6a` |
 
 ### `i-have-adhd`
 
@@ -1230,6 +1392,28 @@ _No description in frontmatter._
 | Category source | keywords |
 | Content hash | `c1ebc766e31f` |
 
+### `morning-plant-pulse`
+
+Runs the overnight chain that has the morning production report waiting before anyone asks for it: joins last night's planning, production and maintenance exports, flags the mismatched keys, then computes output against plan, OEE with its three components, downtime ranked two ways, priced losses and the exceptions needing a decision. Stores a record per production day and keeps one Operations Command Center dashboard per site up to date, with a 14 and 30 day trend. Safe to run unattended. Use when someone says \"run the morning pulse,\" \"do the overnight report,\" \"morning plant pulse,\" \"update the operations dashboard,\" or schedules the daily production run.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/morning-plant-pulse` |
+| Size | 6 files, 221 KB |
+| SKILL.md | 372 lines, ~5,370 tokens |
+| Description cost | ~168 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `40c0f5206565` |
+| Bundled | `reference`, `scripts` |
+
 ### `nestjs-patterns`
 
 NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends.
@@ -1250,28 +1434,6 @@ NestJS architecture patterns for modules, controllers, providers, DTO validation
 | Last modified | 2026-05-17 |
 | Category source | keywords |
 | Content hash | `a19b2a59ed49` |
-
-### `next-forge`
-
-Expert assistance for next-forge — a production-grade Turborepo template for Next.js SaaS apps. Triggers on questions about next-forge installation, setup, architecture, packages, customization, deployment, and development workflows.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/next-forge/upstream` |
-| Size | 5 files, 31 KB |
-| SKILL.md | 147 lines, ~1,366 tokens |
-| Description cost | ~59 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-02 |
-| Category source | keywords |
-| Content hash | `590044011b21` |
-| Bundled | `references` |
 
 ### `observability-and-instrumentation`
 
@@ -1314,6 +1476,28 @@ Map a codebase into feature-grouped flowcharts, identify duplicated concerns acr
 | Last modified | 2026-05-01 |
 | Category source | keywords |
 | Content hash | `fc198a3f143e` |
+
+### `plan`
+
+When the user explicitly asks to plan or think through a task, ask focused questions, explore tradeoffs together, and capture decisions and open questions in a brief.
+
+| Field | Value |
+|---|---|
+| Pack | plan |
+| Origin | plugin `plan` from `openai-bundled` |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/plugins/cache/openai-bundled/plan/0.44.1/skills/plan` |
+| Size | 11 files, 71 KB |
+| SKILL.md | 245 lines, ~6,955 tokens |
+| Description cost | ~42 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-11 |
+| Category source | keywords |
+| Content hash | `8a196ddec788` |
+| Bundled | `agents`, `assets`, `references`, `brief`, `disciplines`, `visualizations` |
 
 ### `planning-and-ta[REDACTED]`
 
@@ -1484,6 +1668,28 @@ Clarify ambiguous requirements through focused dialogue before implementation. U
 | Last modified | 2026-02-11 |
 | Category source | keywords |
 | Content hash | `ae0934da10f2` |
+
+### `rfq-to-quote`
+
+Runs the whole RFQ-to-quote chain end to end: reads the inquiry and its drawings, checks it against what the plant can build, drafts the questions back, returns a provisional bid/no-bid, pulls cost history, routings and closed-job actuals, builds an internal estimating model in Fusion where connected (from the drawing, a prior part's model saved as new, text specs as a ROM only, or a STEP file), derives machine hours per operation with each hour's basis labelled, and drafts the quote with its cost basis shown. Four approval gates, and the chain pauses for days while the customer answers. Use when someone says \"run the RFQ chain,\" \"take this RFQ all the way to a quote,\" \"quote this end to end,\" \"quote this from the drawing,\" or names an inquiry and asks for the full workflow.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/rfq-to-quote` |
+| Size | 2 files, 34 KB |
+| SKILL.md | 331 lines, ~4,880 tokens |
+| Description cost | ~199 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `4935df208a70` |
+| Bundled | `reference` |
 
 ### `scope`
 
@@ -1708,7 +1914,7 @@ Use when you have a spec or requirements for a multi-step task, before touching 
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/writing-plans` |
 | Size | 2 files, 9 KB |
 | SKILL.md | 172 lines, ~1,764 tokens |
@@ -1718,6 +1924,27 @@ Use when you have a spec or requirements for a multi-step task, before touching 
 | Last modified | 2026-09-16 |
 | Category source | keywords |
 | Content hash | `b017e2cb5412` |
+
+### `writing-plans`
+
+Use when you have a spec or requirements for a multi-step task, before touching code
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/writing-plans` |
+| Size | 1 files, 10 KB |
+| SKILL.md | 205 lines, ~2,584 tokens |
+| Description cost | ~21 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | keywords |
+| Content hash | `413a0da6e385` |
 
 ### `writing-plans`
 

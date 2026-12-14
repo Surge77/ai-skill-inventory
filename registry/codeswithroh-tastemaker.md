@@ -9,10 +9,10 @@ A Claude Code skill that grounds AI-generated UI in real reference images and a 
 | Repo | https://github.com/codeswithroh/tastemaker |
 | Skills published | 2 |
 | Installed here | 0 |
-| Stars / forks | 392 / 28 |
+| Stars / forks | 656 / 67 |
 | License | MIT |
-| Last push | 2026-09-10 |
-| Scanned at commit | `20c438e1bdb3` |
+| Last push | 2026-12-07 |
+| Scanned at commit | `e94338dcfcbe` |
 | Status | **Not installed** |
 | Starred | 2026-09-07 |
 
@@ -28,7 +28,7 @@ A Claude Code skill that grounds AI-generated UI in real reference images and a 
 
 | Skill | On disk | Trigger | Size | Desc tokens | Description |
 |---|:---:|:---:|---:|---:|---|
-| `tastemaker` | — | auto | 67 KB | 218 | Generate genuinely beautiful, on-brand UI instead of generic "AI slop" — use whenever the user asks to build, design, style, or improve a UI, landing… |
+| `tastemaker` | — | auto | 69 KB | 218 | Generate genuinely beautiful, on-brand UI instead of generic "AI slop" — use whenever the user asks to build, design, style, or improve a UI, landing… |
 
 ### `skills/tastemaker`
 

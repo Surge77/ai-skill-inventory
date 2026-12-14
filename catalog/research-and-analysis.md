@@ -1,6 +1,6 @@
 # Research & Analysis
 
-18 skills — 13 installed, 5 available in a marketplace but not installed.
+19 skills — 14 installed, 5 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -12,6 +12,7 @@
 | `comprehensive-research-agent` | Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 4 files, 22 KB |
 | `cost-benchmark` | Run the corpus benchmark — booster locally, optional Gemini/Sonnet/Opus baselines — and persist a verifiable measured-vs-claimed table *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
 | `customer-research` | When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions "customer research," "ICP research," "talk to customers," "analyze transcripts," "custom… | marketing-skills | claude-code | 3 files, 39 KB |
+| `deep-research` | Use this skill when the user's prompt requires (1) researching a topic across multiple sources, comparing options or alternatives, analyzing trends or history, understanding markets or indu… | standalone | claude-code | 3 files, 23 KB |
 | `deep-research` | Multi-source deep research using firecrawl and exa MCPs. Searches the web, synthesizes findings, and delivers cited reports with source attribution. Use when the user wants thorough researc… | ecc | claude-code | 1 files, 5 KB |
 | `deep-research` | Multi-source deep research using firecrawl and exa MCPs. Searches the web, synthesizes findings, and delivers cited reports with source attribution. Use when the user wants thorough researc… | agents-std-store | agents-std | 2 files, 5 KB |
 | `deep-research` | Orchestrate multi-phase deep research with web search, memory retrieval, pattern matching, and synthesis into structured findings *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
@@ -79,14 +80,14 @@ End-to-end benchmark suite for vercel-plugin. Runs realistic projects through sk
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 4 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/.claude/skills/benchmark-e2e` |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/.claude/skills/benchmark-e2e` |
 | Size | 1 files, 5 KB |
 | SKILL.md | 143 lines, ~1,381 tokens |
 | Description cost | ~61 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
 | Content hash | `727d87a213bd` |
 
@@ -154,6 +155,28 @@ When the user wants to conduct, analyze, or synthesize customer research. Use wh
 | Category source | keywords |
 | Content hash | `5ce70bbae4a4` |
 | Bundled | `evals`, `references` |
+
+### `deep-research`
+
+Use this skill when the user's prompt requires (1) researching a topic across multiple sources, comparing options or alternatives, analyzing trends or history, understanding markets or industries, or reviewing literature or studies and (2) synthesizing that research into a comprehensive, narrative report. If you're planning to search the web or internal knowledge bases, consider using this skill. This skill coordinates research subagents, so use it only when you have a tool for spawning subagents (the Agent or Task tool); otherwise, research the question directly.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 3 (0 symlinked) |
+| Canonical path | `~/.claude/skills/.trash/1791287193319-2736-9nck4i/deep-research` |
+| Size | 3 files, 23 KB |
+| SKILL.md | 147 lines, ~3,283 tokens |
+| Description cost | ~143 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-26 |
+| Category source | keywords |
+| Content hash | `8aec9bc788bf` |
+| Bundled | `references` |
 
 ### `deep-research`
 
@@ -230,13 +253,13 @@ Identifies high-quality leads for your product or service by analyzing your busi
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/lead-research-assistant` |
+| Canonical path | `~/.claude/skills/.trash/1796871911328-17032-7f7fd825b6df2a8dceac9bf82b11ed19-McOPV2/lead-research-assistant` |
 | Size | 1 files, 6 KB |
 | SKILL.md | 200 lines, ~1,647 tokens |
 | Description cost | ~58 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
 | Content hash | `d673aae91a82` |
 

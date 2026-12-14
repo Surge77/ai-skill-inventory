@@ -1,6 +1,6 @@
 # Data & Databases
 
-28 skills — 20 installed, 8 available in a marketplace but not installed.
+28 skills — 19 installed, 9 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -13,9 +13,9 @@
 | `agent-migration-plan` | Agent skill for migration-plan - invoke with $agent-migration-plan *(marketplace only)* | agent-pack | claude-code | 1 files, 19 KB |
 | `analytics` | When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4," "Google Analytics," "conversion tracking," "ev… | marketing-skills | claude-code | 5 files, 38 KB |
 | `analytics-tracking` | When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4," "Google Analytics," "conversion tracking," "ev… | marketing-skills | claude-code | 4 files, 31 KB |
-| `artifact-template-analytics-dashboard` | Create a spreadsheet using the Analytics Dashboard template and its retained reference file. Use when the user selects or names Analytics Dashboard. Monitor acquisition, engagement, retenti… | openai-templates | codex | 5 files, 89 KB |
 | `clickhouse-io` | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. | ecc | claude-code | 1 files, 11 KB |
 | `cloudflare-one-migrations` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. | agents-std-store | claude-code, shared-store | 1 files, 12 KB |
+| `custom-connector` | Gets the plugin talking to a manufacturing system that has no vendor MCP, working down a seven-tier access ladder in order — vendor MCP, community MCP, a scoped API wrapper, a read-only dat… *(marketplace only)* | plugins | claude-code | 4 files, 45 KB |
 | `database-migrations` | Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments across PostgreSQL, MySQL, and common ORMs (Prisma, Drizzle, Kysely, Django, T… | ecc | claude-code | 1 files, 12 KB |
 | `database-schema-designer` | Design robust, scalable database schemas for SQL and NoSQL databases. Provides normalization guidelines, indexing strategies, migration patterns, constraint design, and performance optimiza… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 3 files, 23 KB |
 | `deprecation-and-migration` | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in pro… | agent-skills | claude-code | 1 files, 12 KB |
@@ -186,28 +186,6 @@ When the user wants to set up, improve, or audit analytics tracking and measurem
 | Content hash | `24365eb7c081` |
 | Bundled | `references` |
 
-### `artifact-template-analytics-dashboard`
-
-Create a spreadsheet using the Analytics Dashboard template and its retained reference file. Use when the user selects or names Analytics Dashboard. Monitor acquisition, engagement, retention, revenue, and conversion funnel KPIs with charts.
-
-| Field | Value |
-|---|---|
-| Pack | openai-templates |
-| Origin | plugin `openai-templates` from `openai-curated-remote` |
-| Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-analytics-dashboard` |
-| Size | 5 files, 89 KB |
-| SKILL.md | 23 lines, ~375 tokens |
-| Description cost | ~61 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 1970-01-01 |
-| Category source | keywords |
-| Content hash | `270d2334682a` |
-| Bundled | `agents`, `assets` |
-
 ### `clickhouse-io`
 
 ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.
@@ -249,6 +227,28 @@ Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudfla
 | Last modified | 2026-09-16 |
 | Category source | keywords |
 | Content hash | `b2fbf819caff` |
+
+### `custom-connector`
+
+Gets the plugin talking to a manufacturing system that has no vendor MCP, working down a seven-tier access ladder in order — vendor MCP, community MCP, a scoped API wrapper, a read-only database view, a Zapier bridge, screen automation as a last resort, or a scheduled export contract — and stopping at the highest rung that actually works. States plainly at every rung what the customer gets, what it costs, and how it will eventually break. Most often the answer is that a vendor MCP already exists and nothing needs building — just an admin turning it on. Maps whatever it reaches onto the consolidated dataset schema, so no downstream skill changes. Credentials never enter the conversation. Use when someone says \"connect our ERP,\" \"we use SAP,\" \"can you reach our MES,\" \"set up a connector for this system,\" or \"our system isn't supported.\"
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/custom-connector` |
+| Size | 4 files, 45 KB |
+| SKILL.md | 419 lines, ~5,786 tokens |
+| Description cost | ~216 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `46446f45922c` |
+| Bundled | `reference` |
 
 ### `database-migrations`
 

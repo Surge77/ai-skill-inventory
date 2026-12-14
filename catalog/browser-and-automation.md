@@ -1,6 +1,6 @@
 # Browser & Automation
 
-14 skills — 3 installed, 11 available in a marketplace but not installed.
+17 skills — 6 installed, 11 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -17,7 +17,10 @@
 | `browser-replay` | Replay a recorded session trajectory against the same URL or a mutated variant; uses browser-selectors embedding similarity to recover from DOM drift *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
 | `browser-scrape` | DEPRECATED in v0.2.0 -- use browser-extract instead; this is a thin shim for backward compatibility, removed in v0.3.0 *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
 | `browser-screenshot-diff` | Visual + DOM diff between two recorded sessions at matching trajectory step ids; used for visual regression and replay verification *(marketplace only)* | plugins | claude-code | 1 files, 2 KB |
-| `control-in-app-browser` | Control the in-app Browser for opening, navigating, inspecting visible or interactive page state, clicking, typing, screenshots, and local web testing. It can have existing signed-in sessio… | browser | codex | 2 files, 13 KB |
+| `built-in-browser` | Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or… | standalone | claude-code | 2 files, 8 KB |
+| `built-in-browser` | Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or… | standalone | claude-code | 2 files, 8 KB |
+| `chrome-browser` | Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the ext… | standalone | claude-code | 2 files, 7 KB |
+| `chrome-browser` | Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the ext… | standalone | claude-code | 2 files, 7 KB |
 | `github-workflow-automation` | Advanced GitHub Actions workflow automation with AI swarm coordination, intelligent CI/CD pipelines, and comprehensive repository management *(marketplace only)* | .agents | claude-code | 1 files, 24 KB |
 | `github-workflow-automation` | Advanced GitHub Actions workflow automation with AI swarm coordination, intelligent CI/CD pipelines, and comprehensive repository management *(marketplace only)* | .claude | claude-code | 1 files, 24 KB |
 
@@ -34,13 +37,13 @@ Browser automation CLI for AI agents. Use when the user needs to interact with w
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/agent-browser` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/agent-browser` |
 | Size | 2 files, 7 KB |
 | SKILL.md | 228 lines, ~1,711 tokens |
 | Description cost | ~76 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `4ad05c784189` |
 | Bundled | `agents` |
@@ -56,13 +59,13 @@ Automated browser verification for dev servers. Triggers when a dev server start
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1dc19589/skills/agent-browser-verify` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/agent-browser-verify` |
 | Size | 2 files, 7 KB |
 | SKILL.md | 196 lines, ~1,690 tokens |
 | Description cost | ~63 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-12 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `0a9f10615662` |
 | Bundled | `agents` |
@@ -256,27 +259,89 @@ Visual + DOM diff between two recorded sessions at matching trajectory step ids;
 | Category source | keywords |
 | Content hash | `24c9bfd3102c` |
 
-### `control-in-app-browser`
+### `built-in-browser`
 
-Control the in-app Browser for opening, navigating, inspecting visible or interactive page state, clicking, typing, screenshots, and local web testing. It can have existing signed-in sessions. For semantic operations on linked resources, prefer a purpose-built connector, API, or CLI when available.
+Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or \"your own browser\"), whose tools are named mcp__Claude_Browser__* when the session runs in the desktop app and mcp__remote-devices__Claude_Browser__* when a cloud session is linked to the person's computer; before those tools are turned on there may be a single enable__mcp__remote-devices__Claude_Browser tool instead. It covers the pane's persistent sign-ins, tabs and preview_start, reading pages as text, site approvals, what the pane cannot open, and what to do when it cannot be reached. It is not for Claude in Chrome (mcp__claude-in-chrome__* tools), which has its own skill, and it does not decide which browser to use.
 
 | Field | Value |
 |---|---|
-| Pack | browser |
-| Origin | plugin `browser` from `openai-bundled` |
+| Pack | standalone |
+| Origin | standalone |
 | Status | installed |
-| Tools it reaches | codex |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-bundled/browser/26.803.41515/skills/control-in-app-browser` |
-| Size | 2 files, 13 KB |
-| SKILL.md | 171 lines, ~3,305 tokens |
-| Description cost | ~75 tokens always in context |
+| Tools it reaches | claude-code |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.claude/skills/.trash/1791287193319-2736-m0uMNL/built-in-browser` |
+| Size | 2 files, 8 KB |
+| SKILL.md | 49 lines, ~1,633 tokens |
+| Description cost | ~205 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-08-05 |
+| Last modified | 2026-09-26 |
 | Category source | keywords |
-| Content hash | `07ad234d316b` |
-| Bundled | `agents` |
+| Content hash | `82cf0526b176` |
+
+### `built-in-browser`
+
+Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or \"your own browser\"), whose tools are named mcp__Claude_Browser__* when the session runs in the desktop app and mcp__remote-devices__Claude_Browser__* when a cloud session is linked to the person's computer; before those tools are turned on there may be a single enable__mcp__remote-devices__Claude_Browser tool instead. It covers the pane's persistent sign-ins, tabs and preview_start, reading pages as text, site approvals, what the pane cannot open, and what to do when it cannot be reached. It is not for Claude in Chrome (mcp__claude-in-chrome__* tools), which has its own skill, and it does not decide which browser to use.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/built-in-browser` |
+| Size | 2 files, 8 KB |
+| SKILL.md | 49 lines, ~1,747 tokens |
+| Description cost | ~205 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-10 |
+| Category source | keywords |
+| Content hash | `c4e359ba8cfd` |
+
+### `chrome-browser`
+
+Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, checking the person's open tabs and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.claude/skills/.trash/1791287193319-2736-CS6nYA/chrome-browser` |
+| Size | 2 files, 7 KB |
+| SKILL.md | 65 lines, ~1,471 tokens |
+| Description cost | ~188 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-26 |
+| Category source | keywords |
+| Content hash | `eb21888039a8` |
+
+### `chrome-browser`
+
+Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, listing the tabs Claude can use and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/chrome-browser` |
+| Size | 2 files, 7 KB |
+| SKILL.md | 65 lines, ~1,467 tokens |
+| Description cost | ~188 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-10 |
+| Category source | keywords |
+| Content hash | `eb4865120288` |
 
 ### `github-workflow-automation`
 

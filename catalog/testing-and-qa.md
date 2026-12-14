@@ -1,6 +1,6 @@
 # Testing & QA
 
-41 skills — 34 installed, 7 available in a marketplace but not installed.
+42 skills — 35 installed, 7 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -43,6 +43,7 @@
 | `test` | Run /test to write a test suite for code you just built or changed, after implementing a feature, route, or fix. Targets uncommitted changes automatically, reads test preferences.json for y… | standalone | codex | 5 files, 37 KB |
 | `test-driven-development` | Use when implementing any feature or bugfix, before writing implementation code | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 2 files, 17 KB |
 | `test-driven-development` | Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when… | agent-skills | claude-code | 1 files, 16 KB |
+| `test-driven-development` | Use when implementing any feature or bugfix, before writing implementation code | superpowers | claude-code | 2 files, 17 KB |
 | `test-driven-development` | Use when implementing any feature or bugfix, before writing implementation code | superpowers | claude-code | 2 files, 18 KB |
 | `test-gaps` | Detect missing test coverage and generate test suggestions *(marketplace only)* | plugins | claude-code | 1 files, 1 KB |
 | `webapp-testing` | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewin… *(marketplace only)* | skills | claude-code | 6 files, 22 KB |
@@ -505,13 +506,13 @@ Complete browser automation with Playwright. Auto-detects dev servers, writes cl
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/skills/synced/b350f25a-7498-43f0-a5af-ab6ca9c46c27_6b2a8e80-8682-48d0-b2ac-3af75a486e22/playwright-skill` |
+| Canonical path | `~/.claude/skills/.trash/1796871911328-17032-11564e8692a12c370bbeb97df6d80824-w8zzAj/playwright-skill` |
 | Size | 5 files, 48 KB |
 | SKILL.md | 454 lines, ~3,483 tokens |
 | Description cost | ~95 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-17 |
+| Last modified | 2026-10-29 |
 | Category source | keywords |
 | Content hash | `345ad1c1180f` |
 | Bundled | `lib` |
@@ -803,7 +804,7 @@ Use when implementing any feature or bugfix, before writing implementation code
 | Origin | standalone |
 | Status | installed |
 | Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 11 (9 symlinked) |
+| Installed copies | 10 (9 symlinked) |
 | Canonical path | `~/.agents/skills/test-driven-development` |
 | Size | 2 files, 17 KB |
 | SKILL.md | 321 lines, ~2,254 tokens |
@@ -834,6 +835,27 @@ Drives development with tests using the red-green-refactor loop. Use when implem
 | Last modified | 2026-09-19 |
 | Category source | keywords |
 | Content hash | `247b9f490c94` |
+
+### `test-driven-development`
+
+Use when implementing any feature or bugfix, before writing implementation code
+
+| Field | Value |
+|---|---|
+| Pack | superpowers |
+| Origin | plugin `superpowers` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/test-driven-development` |
+| Size | 2 files, 17 KB |
+| SKILL.md | 331 lines, ~2,395 tokens |
+| Description cost | ~20 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-13 |
+| Category source | keywords |
+| Content hash | `9d66acb56985` |
 
 ### `test-driven-development`
 
@@ -894,7 +916,7 @@ Toolkit for interacting with and testing local web applications using Playwright
 | Description cost | ~51 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-11 |
+| Last modified | 2026-12-04 |
 | Category source | keywords |
 | Content hash | `a71271f620ff` |
 | Bundled | `examples`, `scripts` |
