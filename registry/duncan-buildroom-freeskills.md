@@ -9,7 +9,7 @@ Free Claude Code Club skills for builders
 | Repo | https://github.com/duncan-buildroom/freeskills |
 | Skills published | 55 |
 | Installed here | 0 |
-| Stars / forks | 92 / 21 |
+| Stars / forks | 110 / 25 |
 | License | — |
 | Last push | 2026-10-14 |
 | Scanned at commit | `18e71cf80fa8` |

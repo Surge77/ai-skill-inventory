@@ -1,24 +1,29 @@
 # DevOps & Infra
 
-44 skills — 43 installed, 1 available in a marketplace but not installed.
+51 skills — 50 installed, 1 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
 | Skill | What it does | Pack | Tools | Size |
 |---|---|---|---|---|
-| `access-protected-vercel-deployment` | Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection. Use when curl, agent-browser, Playwright, or another automated request reaches a Vercel… | vercel | claude-code | 1 files, 8 KB |
+| `access-protected-vercel-deployment` | Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection. Use when curl, agent-browser, Playwright, or another automated request reaches a Vercel… | vercel | claude-code | 2 files, 8 KB |
 | `agency-best-devops` | Preferred daily-use DevOps specialist from the Agency set. Use for CI, deployment scripts, environment setup, process automation, release pipelines, and operational hardening. | agency-roles | codex | 1 files, 1 KB |
 | `agency-engineering-devops-automator` | Agency agent wrapper for DevOps Automator. Expert DevOps engineer specializing in infrastructure automation, CI/CD pipeline development, and cloud operations | agency-roles | codex | 1 files, 13 KB |
 | `agency-engineering-incident-response-commander` | Agency agent wrapper for Incident Response Commander. Expert incident commander specializing in production incident management, structured response coordination, post-mortem facilitation, S… | agency-roles | codex | 1 files, 21 KB |
 | `agency-engineering-sre` | Agency agent wrapper for SRE (Site Reliability Engineer). Expert site reliability engineer specializing in SLOs, error budgets, observability, chaos engineering, and toil reduction for prod… | agency-roles | codex | 1 files, 4 KB |
 | `agency-support-infrastructure-maintainer` | Agency agent wrapper for Infrastructure Maintainer. Expert infrastructure specialist focused on system reliability, performance optimization, and technical operations management. Maintains… | agency-roles | codex | 1 files, 22 KB |
-| `book-sft-pipeline` | This skill should be used when the user asks to "fine-tune on books", "create SFT dataset", "train style model", "extract ePub text", or mentions style transfer, LoRA training, book segment… | agents-std-store | cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 11 files, 659 KB |
+| `book-sft-pipeline` | This skill should be used for book-to-SFT pipelines: ePub extraction, literary segmentation, author-voice dataset construction, style-transfer training, LoRA workflows, and model evaluation… | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 13 files, 668 KB |
+| `ci-cd-and-automation` | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish depl… | agent-skills | claude-code | 1 files, 11 KB |
+| `cloudflare` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need wi… | agents-std-store | claude-code, shared-store | 289 files, 938 KB |
+| `cloudflare-email-service` | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. | agents-std-store | claude-code, shared-store | 6 files, 32 KB |
+| `cloudflare-one` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors. | agents-std-store | claude-code, shared-store | 1 files, 22 KB |
 | `context-mode` | Use context-mode tools (ctx_execute, ctx_execute_file) instead of Bash/cat when processing large outputs. Triggers: "analyze logs", "summarize output", "process data", "parse JSON", "filter… | context-mode | claude-code | 5 files, 52 KB |
 | `cost-export` | Export cost-tracking telemetry in Prometheus textfile or webhook JSON formats — for external observability (Grafana, Datadog, custom dashboards) *(marketplace only)* | plugins | claude-code | 1 files, 3 KB |
-| `datadog-cli` | Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog observability. | agents-std-store | cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 6 files, 19 KB |
+| `datadog-cli` | Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog observability. | agents-std-store | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae | 6 files, 19 KB |
 | `deployment-patterns` | Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications. | ecc | claude-code | 1 files, 11 KB |
-| `deployments-cicd` | Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, rolling back, inspecting deployments, building with --prebuilt, or configuring CI workflow files for Vercel. | vercel | claude-code | 1 files, 12 KB |
+| `deployments-cicd` | Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, rolling back, inspecting deployments, building with --prebuilt, or configuring CI workflow files for Vercel. | vercel | claude-code | 6 files, 20 KB |
 | `deployments-cicd` | Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, rolling back, inspecting deployments, building with --prebuilt, or configuring CI workflow files for Vercel. | vercel | codex | 2 files, 11 KB |
+| `docker-compose-production` | Use when deploying Docker Compose applications to production including security hardening, resource management, health checks, logging, monitoring, and high-availability patterns. | standalone | codex | 1 files, 28 KB |
 | `docker-patterns` | Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration. | ecc | claude-code | 1 files, 8 KB |
 | `email` | Email sending integration guidance — Resend (native Vercel Marketplace) with React Email templates. Covers API setup, transactional emails, domain verification, and template patterns. Use w… | vercel | codex | 2 files, 11 KB |
 | `geistdocs` | Expert guidance for Geistdocs, Vercel's documentation template built with Next.js and Fumadocs — MDX authoring, configuration, AI chat, i18n, feedback, deployment. Use when creating documen… | vercel | codex | 2 files, 9 KB |
@@ -30,26 +35,28 @@
 | `network-bgp-diagnostics` | Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence collection. | ecc | claude-code | 1 files, 6 KB |
 | `network-config-validation` | Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-style securit… | ecc | claude-code | 1 files, 8 KB |
 | `network-interface-health` | Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts. | ecc | claude-code | 1 files, 6 KB |
+| `nextjs-on-cloudflare` | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and… | agents-std-store | claude-code, shared-store | 1 files, 3 KB |
 | `observability` | Vercel Observability expert guidance — Drains (logs, traces, speed insights, web analytics), Web Analytics, Speed Insights, runtime logs, custom events, OpenTelemetry integration, and monit… | vercel | codex | 2 files, 27 KB |
 | `sign-in-with-vercel` | Sign in with Vercel guidance — OAuth 2.0/OIDC identity provider for user authentication via Vercel accounts. Use when implementing user login with Vercel as the identity provider. | vercel | codex | 2 files, 3 KB |
-| `vercel-agent` | Vercel Agent guidance — AI-powered code review, incident investigation, and SDK installation. Automates PR analysis and anomaly debugging. Use when configuring or understanding Vercel's AI… | vercel | claude-code | 1 files, 3 KB |
 | `vercel-agent` | Vercel Agent guidance — AI-powered code review, incident investigation, and SDK installation. Automates PR analysis and anomaly debugging. Use when configuring or understanding Vercel's AI… | vercel | codex | 2 files, 3 KB |
-| `vercel-cli` | Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, managing domains, or interacting with the Vercel platform f… | vercel | claude-code | 37 files, 78 KB |
-| `vercel-cli` | Deploy, manage, and develop projects on Vercel from the command line | vercel | claude-code | 18 files, 37 KB |
+| `vercel-cli` | Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, debugging a deployed app on Vercel (errors, 5xx responses,… | vercel | claude-code | 60 files, 241 KB |
+| `vercel-cli` | Deploy, manage, inspect, and troubleshoot Vercel projects from the command line. Use for Vercel deployments, Vercel Toolbar comments, build failures, projects and teams, environment variabl… | vercel | claude-code | 29 files, 118 KB |
 | `vercel-cli` | Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, managing domains, or interacting with the Vercel platform f… | vercel | codex | 18 files, 37 KB |
-| `vercel-firewall` | Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (custom rules, IP blocking, managed rulesets, rate limiting), Attack Mode, system bypass, bot management, and the… | vercel | claude-code | 1 files, 20 KB |
+| `vercel-firewall` | Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (custom rules, IP blocking, managed rulesets, rate limiting), Attack Mode, system bypass, bot management, and the… | vercel | claude-code | 2 files, 28 KB |
 | `vercel-firewall` | Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (custom rules, IP blocking, managed rulesets, rate limiting), Attack Mode, system bypass, bot management, and the… | vercel | codex | 2 files, 20 KB |
+| `vercel-flags` | Feature flags, A/B tests, and gradual rollouts with Vercel Flags, in any app or framework. Use whenever the user is planning, adding, changing, or cleaning up a feature flag, toggle, kill s… | vercel | claude-code | 7 files, 61 KB |
+| `vercel-flags` | Feature flags, A/B tests, and gradual rollouts with Vercel Flags, in any app or framework. Use whenever the user is planning, adding, changing, or cleaning up a feature flag, toggle, kill s… | vercel | claude-code | 3 files, 28 KB |
 | `vercel-flags` | Vercel Flags guidance — feature flags platform with unified dashboard, Flags Explorer, gradual rollouts, A/B testing, and provider adapters. Use when implementing feature flags, experimenta… | vercel | codex | 2 files, 11 KB |
-| `vercel-functions` | Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid Compute, streaming, Cron Jobs, and runtime configuration. Use when configuring, debugging, or optimizing serve… | vercel | claude-code | 1 files, 22 KB |
-| `vercel-functions` | Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid Compute, streaming, Cron Jobs, and runtime configuration. Use when configuring, debugging, or optimizing serve… | vercel | claude-code | 1 files, 22 KB |
+| `vercel-functions` | Vercel Functions expert guidance — Node.js/Bun/Python runtimes, Fluid Compute, long-duration (30 min) functions, large functions (5 GB bundles), Docker/OCI container images, plan limits, st… | vercel | claude-code | 2 files, 53 KB |
 | `vercel-functions` | Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid Compute, streaming, Cron Jobs, and runtime configuration. Use when configuring, debugging, or optimizing serve… | vercel | codex | 2 files, 15 KB |
-| `vercel-sandbox` | Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI… | vercel | claude-code | 3 files, 24 KB |
-| `vercel-sandbox` | Run agent-browser + Chrome inside Vercel Sandbox microVMs for browser automation from any Vercel-deployed app. Use when the user needs browser automation in a Vercel app (Next.js, SvelteKit… | vercel | claude-code | 1 files, 10 KB |
+| `vercel-sandbox` | Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI… | vercel | claude-code | 4 files, 97 KB |
 | `vercel-sandbox` | Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI… | vercel | codex | 2 files, 11 KB |
-| `vercel-services` | Configure and troubleshoot Vercel Services for multiple frontends and backends in one project. Use when composing a polyglot or multi-service application on one Vercel deployment; defining… | vercel | claude-code | 1 files, 11 KB |
+| `vercel-schedules` | Vercel Schedules guidance — run a private function, route, or Vercel Queues topic on a cron cadence or once at a set time. Covers static schedules in vercel.json, dynamic per-user schedules… | vercel | claude-code | 2 files, 16 KB |
+| `vercel-services` | Configure and troubleshoot Vercel Services for multiple frontends and backends in one project. Use when composing a polyglot or multi-service application on one Vercel deployment; defining… | vercel | claude-code | 3 files, 15 KB |
 | `vercel-services` | Vercel Services — deploy multiple services within a single Vercel project. Use for monorepo layouts or when combining a backend (Python, Go) with a frontend (Next.js, Vite) in one deploymen… | vercel | codex | 6 files, 8 KB |
-| `vercel-storage` | Vercel storage expert guidance — Blob, Edge Config, and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage with Vercel applications. | vercel | claude-code | 1 files, 20 KB |
+| `vercel-storage` | Vercel storage expert guidance — Blob, Global Config (formerly Edge Config), and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage wi… | vercel | claude-code | 2 files, 27 KB |
 | `vercel-storage` | Vercel storage expert guidance — Blob, Edge Config, and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage with Vercel applications. | vercel | codex | 2 files, 16 KB |
+| `wrangler` | Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, deployment, and Cloudflare resource management. | agents-std-store | claude-code, shared-store | 1 files, 7 KB |
 
 ## Detail
 
@@ -64,15 +71,15 @@ Access and test Vercel deployments protected by Vercel Authentication, SSO, or D
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/access-protected-vercel-deployment` |
-| Size | 1 files, 8 KB |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/access-protected-vercel-deployment` |
+| Size | 2 files, 8 KB |
 | SKILL.md | 170 lines, ~1,953 tokens |
 | Description cost | ~105 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `ce3317bd14a6` |
+| Content hash | `f30084759221` |
 
 ### `agency-best-devops`
 
@@ -181,25 +188,111 @@ Agency agent wrapper for Infrastructure Maintainer. Expert infrastructure specia
 
 ### `book-sft-pipeline`
 
-This skill should be used when the user asks to "fine-tune on books", "create SFT dataset", "train style model", "extract ePub text", or mentions style transfer, LoRA training, book segmentation, or author voice replication.
+This skill should be used for book-to-SFT pipelines: ePub extraction, literary segmentation, author-voice dataset construction, style-transfer training, LoRA workflows, and model evaluation for voice replication.
 
 | Field | Value |
 |---|---|
 | Pack | agents-std-store |
 | Origin | standalone |
 | Status | installed |
-| Tools it reaches | cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 9 (0 symlinked) |
+| Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
+| Installed copies | 10 (0 symlinked) |
 | Canonical path | `~/.agents/skills/context-engineering-collection/examples/book-sft-pipeline` |
-| Size | 11 files, 659 KB |
-| SKILL.md | 381 lines, ~3,658 tokens |
-| Description cost | ~56 tokens always in context |
+| Size | 13 files, 668 KB |
+| SKILL.md | 381 lines, ~3,656 tokens |
+| Description cost | ~53 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-02-11 |
+| Last modified | 2026-09-16 |
 | Category source | keywords |
-| Content hash | `b1aadbdc49fc` |
+| Content hash | `4fc0230d0f06` |
 | Bundled | `examples`, `references`, `scripts`, `gertrude-stein`, `pangram` |
+
+### `ci-cd-and-automation`
+
+Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.
+
+| Field | Value |
+|---|---|
+| Pack | agent-skills |
+| Origin | plugin `agent-skills` from `addy-agent-skills` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/addy-agent-skills/agent-skills/0.6.10/skills/ci-cd-and-automation` |
+| Size | 1 files, 11 KB |
+| SKILL.md | 391 lines, ~2,833 tokens |
+| Description cost | ~52 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-19 |
+| Category source | keywords |
+| Content hash | `7652720b57dd` |
+
+### `cloudflare`
+
+Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare product; then find the relevant skill or documentation.
+
+| Field | Value |
+|---|---|
+| Pack | agents-std-store |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code, shared-store |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.agents/skills/cloudflare` |
+| Size | 289 files, 938 KB |
+| SKILL.md | 138 lines, ~5,843 tokens |
+| Description cost | ~68 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `1a0ca7e04633` |
+| Bundled | `references`, `ai-gateway`, `ai-search`, `analytics-engine`, `api`, `api-shield`, `argo-smart-routing`, `artifacts` |
+
+### `cloudflare-email-service`
+
+Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.
+
+| Field | Value |
+|---|---|
+| Pack | agents-std-store |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code, shared-store |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.agents/skills/cloudflare-email-service` |
+| Size | 6 files, 32 KB |
+| SKILL.md | 74 lines, ~1,665 tokens |
+| Description cost | ~29 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `2be380453401` |
+| Bundled | `references` |
+
+### `cloudflare-one`
+
+Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors.
+
+| Field | Value |
+|---|---|
+| Pack | agents-std-store |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code, shared-store |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.agents/skills/cloudflare-one` |
+| Size | 1 files, 22 KB |
+| SKILL.md | 179 lines, ~5,759 tokens |
+| Description cost | ~41 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `cb4a9360b779` |
 
 ### `context-mode`
 
@@ -253,8 +346,8 @@ Datadog CLI for searching logs, querying metrics, tracing requests, and managing
 | Pack | agents-std-store |
 | Origin | standalone |
 | Status | installed |
-| Tools it reaches | cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
-| Installed copies | 9 (8 symlinked) |
+| Tools it reaches | claude-code, cline, continue, cursor, factory, kilocode, qwen-code, roo-code, shared-store, trae |
+| Installed copies | 10 (8 symlinked) |
 | Canonical path | `~/.agents/skills/datadog-cli` |
 | Size | 6 files, 19 KB |
 | SKILL.md | 128 lines, ~910 tokens |
@@ -297,16 +390,17 @@ Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, roll
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/deployments-cicd` |
-| Size | 1 files, 12 KB |
-| SKILL.md | 355 lines, ~3,032 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/deployments-cicd` |
+| Size | 6 files, 20 KB |
+| SKILL.md | 322 lines, ~3,062 tokens |
 | Description cost | ~46 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-07-24 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `12e99e4cccf2` |
+| Content hash | `5b1c44dd9db7` |
+| Bundled | `references` |
 
 ### `deployments-cicd`
 
@@ -319,16 +413,37 @@ Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, roll
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/deployments-cicd` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/deployments-cicd` |
 | Size | 2 files, 11 KB |
 | SKILL.md | 331 lines, ~2,874 tokens |
 | Description cost | ~46 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `224d0d6db3a5` |
 | Bundled | `agents` |
+
+### `docker-compose-production`
+
+Use when deploying Docker Compose applications to production including security hardening, resource management, health checks, logging, monitoring, and high-availability patterns.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/skills/docker-compose-production` |
+| Size | 1 files, 28 KB |
+| SKILL.md | 1153 lines, ~7,114 tokens |
+| Description cost | ~45 tokens always in context |
+| Allowed tools | [Bash, Read] |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `2745a6ef31e8` |
 
 ### `docker-patterns`
 
@@ -362,13 +477,13 @@ Email sending integration guidance — Resend (native Vercel Marketplace) with R
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/email` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/email` |
 | Size | 2 files, 11 KB |
 | SKILL.md | 392 lines, ~2,692 tokens |
 | Description cost | ~62 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `05ed024dbcb9` |
 | Bundled | `agents` |
@@ -384,13 +499,13 @@ Expert guidance for Geistdocs, Vercel's documentation template built with Next.j
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/geistdocs` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/geistdocs` |
 | Size | 2 files, 9 KB |
 | SKILL.md | 276 lines, ~2,135 tokens |
 | Description cost | ~71 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `c45a1805b88a` |
 | Bundled | `agents` |
@@ -564,6 +679,27 @@ Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negot
 | Category source | keywords |
 | Content hash | `c7e607fe206d` |
 
+### `nextjs-on-cloudflare`
+
+Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext for Workers. For setup, migration, or deployment, install vinext's upstream skills with `npx skills add cloudflare/vinext` if missing, then read and follow the applicable skill and docs.
+
+| Field | Value |
+|---|---|
+| Pack | agents-std-store |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code, shared-store |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.agents/skills/nextjs-on-cloudflare` |
+| Size | 1 files, 3 KB |
+| SKILL.md | 34 lines, ~684 tokens |
+| Description cost | ~102 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `10614288639d` |
+
 ### `observability`
 
 Vercel Observability expert guidance — Drains (logs, traces, speed insights, web analytics), Web Analytics, Speed Insights, runtime logs, custom events, OpenTelemetry integration, and monitoring dashboards. Use when instrumenting, debugging, or optimizing application performance and user experience on Vercel.
@@ -575,13 +711,13 @@ Vercel Observability expert guidance — Drains (logs, traces, speed insights, w
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/observability` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/observability` |
 | Size | 2 files, 27 KB |
 | SKILL.md | 774 lines, ~6,821 tokens |
 | Description cost | ~78 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `4a3ddef501eb` |
 | Bundled | `agents` |
@@ -597,37 +733,16 @@ Sign in with Vercel guidance — OAuth 2.0/OIDC identity provider for user authe
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/sign-in-with-vercel` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/sign-in-with-vercel` |
 | Size | 2 files, 3 KB |
 | SKILL.md | 65 lines, ~596 tokens |
 | Description cost | ~46 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `1597620c3cd9` |
 | Bundled | `agents` |
-
-### `vercel-agent`
-
-Vercel Agent guidance — AI-powered code review, incident investigation, and SDK installation. Automates PR analysis and anomaly debugging. Use when configuring or understanding Vercel's AI development tools.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-agent` |
-| Size | 1 files, 3 KB |
-| SKILL.md | 89 lines, ~753 tokens |
-| Description cost | ~53 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-07-24 |
-| Category source | keywords |
-| Content hash | `12daa780df15` |
 
 ### `vercel-agent`
 
@@ -640,20 +755,20 @@ Vercel Agent guidance — AI-powered code review, incident investigation, and SD
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-agent` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-agent` |
 | Size | 2 files, 3 KB |
 | SKILL.md | 68 lines, ~605 tokens |
 | Description cost | ~53 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `583150f13ace` |
 | Bundled | `agents` |
 
 ### `vercel-cli`
 
-Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, managing domains, or interacting with the Vercel platform from the command line.
+Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, debugging a deployed app on Vercel (errors, 5xx responses, timeouts, slow routes, or a single failing request), managing domains, managing feature flags with vercel flags, reviewing security checks or Security Review vulnerabilities with vercel security, or interacting with the Vercel platform from the command line. Use the vercel-tracing skill instead for `vercel traces` span search, trace inspection, and sampling rules, or for OpenTelemetry setup.
 
 | Field | Value |
 |---|---|
@@ -661,21 +776,21 @@ Vercel CLI expert guidance. Use when deploying, managing environment variables, 
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-cli` |
-| Size | 37 files, 78 KB |
-| SKILL.md | 150 lines, ~1,519 tokens |
-| Description cost | ~53 tokens always in context |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-cli` |
+| Size | 60 files, 241 KB |
+| SKILL.md | 182 lines, ~2,725 tokens |
+| Description cost | ~146 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-07-24 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `fd3e71cba275` |
+| Content hash | `7e5c28abd095` |
 | Bundled | `command`, `references`, `upstream` |
 
 ### `vercel-cli`
 
-Deploy, manage, and develop projects on Vercel from the command line
+Deploy, manage, inspect, and troubleshoot Vercel projects from the command line. Use for Vercel deployments, Vercel Toolbar comments, build failures, projects and teams, environment variables, domains and DNS, logs, metrics, Speed Insights, Core Web Vitals, request traces, usage, activity, alerts, firewall rules, cache, cron jobs, deploy hooks, Edge Config, feature flags (`vercel flags`), integrations, connectors, Blob storage, Container Registry (VCR), microfrontends, rolling releases, custom environments, Sandbox, agent/MCP setup, preview access, local development, or `vercel api` fallback.
 
 | Field | Value |
 |---|---|
@@ -683,16 +798,16 @@ Deploy, manage, and develop projects on Vercel from the command line
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-cli/upstream` |
-| Size | 18 files, 37 KB |
-| SKILL.md | 67 lines, ~936 tokens |
-| Description cost | ~17 tokens always in context |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-cli/upstream` |
+| Size | 29 files, 118 KB |
+| SKILL.md | 91 lines, ~2,102 tokens |
+| Description cost | ~150 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-07-24 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `da21814dcac4` |
+| Content hash | `bbee639ed494` |
 | Bundled | `command`, `references` |
 
 ### `vercel-cli`
@@ -706,13 +821,13 @@ Vercel CLI expert guidance. Use when deploying, managing environment variables, 
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-cli` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-cli` |
 | Size | 18 files, 37 KB |
 | SKILL.md | 127 lines, ~1,342 tokens |
 | Description cost | ~53 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `8f4594786b09` |
 | Bundled | `agents`, `references` |
@@ -727,16 +842,16 @@ Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (c
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-firewall` |
-| Size | 1 files, 20 KB |
-| SKILL.md | 372 lines, ~5,244 tokens |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-firewall` |
+| Size | 2 files, 28 KB |
+| SKILL.md | 434 lines, ~7,271 tokens |
 | Description cost | ~78 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-07-24 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `dae84ea8a652` |
+| Content hash | `96ee362c30fa` |
 
 ### `vercel-firewall`
 
@@ -749,16 +864,60 @@ Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (c
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-firewall` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-firewall` |
 | Size | 2 files, 20 KB |
 | SKILL.md | 344 lines, ~5,101 tokens |
 | Description cost | ~78 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `697b00ef9c71` |
 | Bundled | `agents` |
+
+### `vercel-flags`
+
+Feature flags, A/B tests, and gradual rollouts with Vercel Flags, in any app or framework. Use whenever the user is planning, adding, changing, or cleaning up a feature flag, toggle, kill switch, experiment, percentage rollout, or targeting rule, or wants to gate or hide a feature for some users, even before a library or provider is chosen. Covers choosing an integration (Flags SDK, `@vercel/flags-core`, OpenFeature), the Vercel dashboard, the `vercel flags` CLI (create, inspect, set, split, rollout, rules, segments, evaluations, archive, connections), Project Connections, OIDC vs SDK keys, `FLAGS_SECRET`, and Flags Explorer overrides. For `flag()` declarations, adapters, precompute, and the Flags Explorer endpoint in Next.js or SvelteKit code, load the `flags-sdk` skill.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-flags` |
+| Size | 7 files, 61 KB |
+| SKILL.md | 198 lines, ~3,730 tokens |
+| Description cost | ~196 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `90f6912b0ae6` |
+| Bundled | `references`, `upstream` |
+
+### `vercel-flags`
+
+Feature flags, A/B tests, and gradual rollouts with Vercel Flags, in any app or framework. Use whenever the user is planning, adding, changing, or cleaning up a feature flag, toggle, kill switch, experiment, percentage rollout, or targeting rule, or wants to gate or hide a feature for some users, even before a library or provider is chosen. Covers choosing an integration (Flags SDK, `@vercel/flags-core`, OpenFeature), the Vercel dashboard, the `vercel flags` CLI (create, inspect, set, split, rollout, rules, segments, evaluations, archive, connections), Project Connections, OIDC vs SDK keys, `FLAGS_SECRET`, and Flags Explorer overrides. For `flag()` declarations, adapters, precompute, and the Flags Explorer endpoint in Next.js or SvelteKit code, load the `flags-sdk` skill.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-flags/upstream` |
+| Size | 3 files, 28 KB |
+| SKILL.md | 121 lines, ~3,172 tokens |
+| Description cost | ~196 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `30731feca3b6` |
+| Bundled | `references` |
 
 ### `vercel-flags`
 
@@ -771,20 +930,20 @@ Vercel Flags guidance — feature flags platform with unified dashboard, Flags E
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-flags` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-flags` |
 | Size | 2 files, 11 KB |
 | SKILL.md | 261 lines, ~2,654 tokens |
 | Description cost | ~54 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `76f74321abe2` |
 | Bundled | `agents` |
 
 ### `vercel-functions`
 
-Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid Compute, streaming, Cron Jobs, and runtime configuration. Use when configuring, debugging, or optimizing server-side code running on Vercel.
+Vercel Functions expert guidance — Node.js/Bun/Python runtimes, Fluid Compute, long-duration (30 min) functions, large functions (5 GB bundles), Docker/OCI container images, plan limits, streaming, WebSockets, and legacy Cron Jobs (new scheduled work belongs to vercel-schedules). Use when configuring, debugging, or optimizing server-side code running on Vercel.
 
 | Field | Value |
 |---|---|
@@ -793,36 +952,15 @@ Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-functions` |
-| Size | 1 files, 22 KB |
-| SKILL.md | 550 lines, ~5,699 tokens |
-| Description cost | ~56 tokens always in context |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-functions` |
+| Size | 2 files, 53 KB |
+| SKILL.md | 1004 lines, ~13,495 tokens |
+| Description cost | ~92 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-07-24 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `9447920e7fba` |
-
-### `vercel-functions`
-
-Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid Compute, streaming, Cron Jobs, and runtime configuration. Use when configuring, debugging, or optimizing server-side code running on Vercel.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/vercel-functions` |
-| Size | 1 files, 22 KB |
-| SKILL.md | 550 lines, ~5,694 tokens |
-| Description cost | ~56 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-09-02 |
-| Category source | keywords |
-| Content hash | `e4cbbfb7d890` |
+| Content hash | `aab4be4b005b` |
 
 ### `vercel-functions`
 
@@ -835,20 +973,20 @@ Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-functions` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-functions` |
 | Size | 2 files, 15 KB |
 | SKILL.md | 424 lines, ~3,698 tokens |
 | Description cost | ~56 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `18233ad63f3f` |
 | Bundled | `agents` |
 
 ### `vercel-sandbox`
 
-Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI-generated code in isolation.
+Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI-generated code in isolation, or when streaming a sandbox desktop for graphical applications and computer-use agents.
 
 | Field | Value |
 |---|---|
@@ -856,38 +994,17 @@ Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-sandbox` |
-| Size | 3 files, 24 KB |
-| SKILL.md | 370 lines, ~3,035 tokens |
-| Description cost | ~55 tokens always in context |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-sandbox` |
+| Size | 4 files, 97 KB |
+| SKILL.md | 1501 lines, ~12,372 tokens |
+| Description cost | ~77 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-07-24 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `00c468b6253e` |
+| Content hash | `803f2bb04b12` |
 | Bundled | `upstream` |
-
-### `vercel-sandbox`
-
-Run agent-browser + Chrome inside Vercel Sandbox microVMs for browser automation from any Vercel-deployed app. Use when the user needs browser automation in a Vercel app (Next.js, SvelteKit, Nuxt, Remix, Astro, etc.), wants to run headless Chrome without binary size limits, needs persistent browser sessions across commands, or wants ephemeral isolated browser environments. Triggers include "Vercel Sandbox browser", "microVM Chrome", "agent-browser in sandbox", "browser automation on Vercel", or any task requiring Chrome in a Vercel Sandbox.
-
-| Field | Value |
-|---|---|
-| Pack | vercel |
-| Origin | plugin `vercel` from `claude-plugins-official` |
-| Status | installed |
-| Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-sandbox/upstream` |
-| Size | 1 files, 10 KB |
-| SKILL.md | 281 lines, ~2,488 tokens |
-| Description cost | ~137 tokens always in context |
-| Allowed tools | — |
-| Model | — |
-| Last modified | 2026-07-24 |
-| Category source | keywords |
-| Content hash | `27b86e0b3820` |
 
 ### `vercel-sandbox`
 
@@ -900,16 +1017,37 @@ Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-sandbox` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-sandbox` |
 | Size | 2 files, 11 KB |
 | SKILL.md | 344 lines, ~2,816 tokens |
 | Description cost | ~55 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `32b01173affe` |
 | Bundled | `agents` |
+
+### `vercel-schedules`
+
+Vercel Schedules guidance — run a private function, route, or Vercel Queues topic on a cron cadence or once at a set time. Covers static schedules in vercel.json, dynamic per-user schedules with @vercel/schedules, handleSchedule, the vercel schedules CLI, environments, jitter, and migrating from Cron Jobs. Use when adding scheduled or recurring work, one-time reminders, or replacing `crons`.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-schedules` |
+| Size | 2 files, 16 KB |
+| SKILL.md | 350 lines, ~3,998 tokens |
+| Description cost | ~99 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `53a68db08f90` |
 
 ### `vercel-services`
 
@@ -922,15 +1060,16 @@ Configure and troubleshoot Vercel Services for multiple frontends and backends i
 | Status | installed |
 | Tools it reaches | claude-code |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.48.0/skills/vercel-services` |
-| Size | 1 files, 11 KB |
-| SKILL.md | 243 lines, ~2,779 tokens |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-services` |
+| Size | 3 files, 15 KB |
+| SKILL.md | 253 lines, ~3,050 tokens |
 | Description cost | ~79 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-02 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `57b4861d8478` |
+| Content hash | `050e3148a881` |
+| Bundled | `references` |
 
 ### `vercel-services`
 
@@ -943,20 +1082,20 @@ Vercel Services — deploy multiple services within a single Vercel project. Use
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-services` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-services` |
 | Size | 6 files, 8 KB |
 | SKILL.md | 171 lines, ~1,909 tokens |
 | Description cost | ~49 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `c50ee6db4982` |
 | Bundled | `agents`, `references`, `fastapi-vite`, `backend`, `frontend` |
 
 ### `vercel-storage`
 
-Vercel storage expert guidance — Blob, Edge Config, and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage with Vercel applications.
+Vercel storage expert guidance — Blob, Global Config (formerly Edge Config), and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage with Vercel applications.
 
 | Field | Value |
 |---|---|
@@ -964,16 +1103,16 @@ Vercel storage expert guidance — Blob, Edge Config, and Marketplace storage (N
 | Origin | plugin `vercel` from `claude-plugins-official` |
 | Status | installed |
 | Tools it reaches | claude-code |
-| Installed copies | 2 (0 symlinked) |
-| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1/skills/vercel-storage` |
-| Size | 1 files, 20 KB |
-| SKILL.md | 527 lines, ~5,093 tokens |
-| Description cost | ~48 tokens always in context |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/vercel-storage` |
+| Size | 2 files, 27 KB |
+| SKILL.md | 597 lines, ~6,773 tokens |
+| Description cost | ~54 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-07-24 |
+| Last modified | 2026-11-24 |
 | Category source | keywords |
-| Content hash | `885d05536cfd` |
+| Content hash | `4954e9756d74` |
 
 ### `vercel-storage`
 
@@ -986,13 +1125,34 @@ Vercel storage expert guidance — Blob, Edge Config, and Marketplace storage (N
 | Status | installed |
 | Tools it reaches | codex |
 | Installed copies | 1 (0 symlinked) |
-| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/1e285826/skills/vercel-storage` |
+| Canonical path | `~/.codex/plugins/cache/openai-curated/vercel/31d70cc1/skills/vercel-storage` |
 | Size | 2 files, 16 KB |
 | SKILL.md | 442 lines, ~3,944 tokens |
 | Description cost | ~48 tokens always in context |
 | Allowed tools | — |
 | Model | — |
-| Last modified | 2026-09-05 |
+| Last modified | 2026-12-13 |
 | Category source | keywords |
 | Content hash | `2badbacb44e5` |
 | Bundled | `agents` |
+
+### `wrangler`
+
+Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, deployment, and Cloudflare resource management.
+
+| Field | Value |
+|---|---|
+| Pack | agents-std-store |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code, shared-store |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.agents/skills/wrangler` |
+| Size | 1 files, 7 KB |
+| SKILL.md | 53 lines, ~1,710 tokens |
+| Description cost | ~36 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `20ec7e112097` |

@@ -1,6 +1,6 @@
 # Security
 
-32 skills — 24 installed, 8 available in a marketplace but not installed.
+39 skills — 29 installed, 10 available in a marketplace but not installed.
 
 [← back to the atlas](../README.md)
 
@@ -13,7 +13,10 @@
 | `agency-paid-media-auditor` | Agency agent wrapper for Paid Media Auditor. Comprehensive paid media auditor who systematically evaluates Google Ads, Microsoft Ads, and Meta accounts across 200+ checkpoints spanning acco… | agency-roles | codex | 1 files, 6 KB |
 | `agent-security-manager` | Agent skill for security-manager - invoke with $agent-security-manager *(marketplace only)* | agent-pack | claude-code | 1 files, 20 KB |
 | `agent-v3-security-architect` | Agent skill for v3-security-architect - invoke with $agent-v3-security-architect *(marketplace only)* | agent-pack | claude-code | 1 files, 6 KB |
+| `attack-surface-analysis` | Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) that ends in reports and patch files, wit… *(marketplace only)* | plugins | claude-code | 5 files, 86 KB |
+| `audit` | Run /audit on a greenfield project, an existing codebase with missing docs, or one area (/audit src/auth) to bootstrap the project's AI context, the AGENTS.md files every later skill reads.… | standalone | codex | 12 files, 54 KB |
 | `automation-audit-ops` | Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken, redundant,… | ecc | claude-code | 1 files, 4 KB |
+| `client-side-security` | Protect what runs in your users' browsers on Vercel with a Content-Security-Policy header and Page Integrity script monitoring. Use when adding or debugging a CSP, choosing where to set it… | vercel | claude-code | 2 files, 6 KB |
 | `customs-trade-compliance` | Codified expertise for customs documentation, tariff classification, duty optimization, restricted party screening, and regulatory compliance across multiple jurisdictions. Informed by trad… | ecc | claude-code | 1 files, 29 KB |
 | `defi-amm-security` | Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, donation or inflation attacks, oracle manipulation, slippage, admin controls… | ecc | claude-code | 1 files, 5 KB |
 | `django-security` | Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations. | ecc | claude-code | 1 files, 16 KB |
@@ -26,6 +29,9 @@
 | `perl-security` | Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, web security (XSS/SQLi/CSRF), and perlcritic security policies. | ecc | claude-code | 1 files, 14 KB |
 | `production-audit` | Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and "what breaks in prod?" questions without sending repo data to an external audit servic… | ecc | claude-code | 1 files, 8 KB |
 | `quarkus-security` | Quarkus Security best practices for authentication, authorization, JWT/OIDC, RBAC, input validation, CSRF, secrets management, and dependency security. | ecc | claude-code | 1 files, 12 KB |
+| `redis-security` | Redis security guidance covering authentication (requirepass and ACL users), TLS, ACL-based least-privilege access control, restricting network exposure via bind and protected-mode, firewal… | standalone | codex | 4 files, 7 KB |
+| `security-and-hardening` | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when check… | agent-skills | claude-code | 1 files, 27 KB |
+| `security-audit` | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security au… | standalone | claude-code | 75 files, 1.6 MB |
 | `security-audit` | Comprehensive security scanning and vulnerability detection. Includes input validation, path traversal prevention, CVE detection, and secure coding pattern enforcement. Use when: authentica… *(marketplace only)* | .agents | claude-code | 3 files, 4 KB |
 | `security-audit` | Security scanning and vulnerability detection. Use when: authentication, authorization, payment processing, user data. Skip when: read-only operations, internal tooling. *(marketplace only)* | v3 | claude-code | 1 files, 1 KB |
 | `security-bounty-hunter` | Hunt for exploitable, bounty-worthy security issues in repositories. Focuses on remotely reachable vulnerabilities that qualify for real reports instead of noisy local-only findings. | ecc | claude-code | 1 files, 4 KB |
@@ -36,6 +42,7 @@
 | `seo-audit` | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO,… | marketing-skills | claude-code | 4 files, 47 KB |
 | `seo-audit` | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO,… | marketing-skills | claude-code | 2 files, 17 KB |
 | `springboot-security` | Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services. | ecc | claude-code | 1 files, 8 KB |
+| `threat-model` | Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plugin wrote against how the system is deployed. *(marketplace only)* | plugins | claude-code | 1 files, 19 KB |
 | `V3 Security Overhaul` | Complete security architecture overhaul for claude-flow v3. Addresses critical CVEs (CVE-1, CVE-2, CVE-3) and implements secure-by-default patterns. Use for security-first v3 implementation. *(marketplace only)* | .agents | claude-code | 1 files, 2 KB |
 | `V3 Security Overhaul` | Complete security architecture overhaul for claude-flow v3. Addresses critical CVEs (CVE-1, CVE-2, CVE-3) and implements secure-by-default patterns. Use for security-first v3 implementation. *(marketplace only)* | .claude | claude-code | 1 files, 2 KB |
 
@@ -188,6 +195,49 @@ Agent skill for v3-security-architect - invoke with $agent-v3-security-architect
 | Category source | keywords |
 | Content hash | `67afd0813f24` |
 
+### `attack-surface-analysis`
+
+Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) that ends in reports and patch files, with every finding challenged by an independent agent. Use only when the user asks for such an analysis or audit: an attack surface analysis or reduction, an audit of what is reachable before login (pre-authentication) or 0-click, a protocol state machine audit, or a configuration interaction audit. Use it too when the user asks to apply a patch that such an analysis wrote. Do not use it to answer a question about the code, such as what an attacker can reach. It is not a vulnerability scan: to scan code or find vulnerabilities, use the claude-security:claude-security skill.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/attack-surface-analysis` |
+| Size | 5 files, 86 KB |
+| SKILL.md | 154 lines, ~5,586 tokens |
+| Description cost | ~192 tokens always in context |
+| Allowed tools | - Read - AskUserQuestion |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `f3d6df05e6ac` |
+
+### `audit`
+
+Run /audit on a greenfield project, an existing codebase with missing docs, or one area (/audit src/auth) to bootstrap the project's AI context, the AGENTS.md files every later skill reads. Writes tool agnostic AGENTS.md plus thin CLAUDE.md pointers, adding only what is missing; never overwrites curated content.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/skills/audit` |
+| Size | 12 files, 54 KB |
+| SKILL.md | 109 lines, ~3,242 tokens |
+| Description cost | ~79 tokens always in context |
+| Allowed tools | Bash, Read, Grep, Glob, Write, Edit, Agent, AskUserQuestion |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `5327a2355a97` |
+| Bundled | `agents`, `modes`, `patterns` |
+
 ### `automation-audit-ops`
 
 Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken, redundant, or missing before fixing anything.
@@ -208,6 +258,27 @@ Evidence-first automation inventory and overlap audit workflow for ECC. Use when
 | Last modified | 2026-05-17 |
 | Category source | keywords |
 | Content hash | `491534da53ab` |
+
+### `client-side-security`
+
+Protect what runs in your users' browsers on Vercel with a Content-Security-Policy header and Page Integrity script monitoring. Use when adding or debugging a CSP, choosing where to set it (Next.js proxy.ts or next.config.js, vercel.json, Project Routes), allowing Vercel Toolbar under CSP, monitoring third-party scripts or tag managers, or meeting PCI DSS script requirements. For WAF rules and rate limits use `vercel-firewall`; for bots use `botid`.
+
+| Field | Value |
+|---|---|
+| Pack | vercel |
+| Origin | plugin `vercel` from `claude-plugins-official` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/claude-plugins-official/vercel/0.56.0/skills/client-side-security` |
+| Size | 2 files, 6 KB |
+| SKILL.md | 134 lines, ~1,628 tokens |
+| Description cost | ~114 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-11-24 |
+| Category source | keywords |
+| Content hash | `4f87c1c2a0b1` |
 
 ### `customs-trade-compliance`
 
@@ -462,6 +533,71 @@ Quarkus Security best practices for authentication, authorization, JWT/OIDC, RBA
 | Category source | keywords |
 | Content hash | `21d710feb1c8` |
 
+### `redis-security`
+
+Redis security guidance covering authentication (requirepass and ACL users), TLS, ACL-based least-privilege access control, restricting network exposure via bind and protected-mode, firewall rules, and disabling dangerous commands. Use when deploying Redis to production, defining ACL users for an application, configuring TLS connections, locking down a Redis instance behind a firewall, or auditing a Redis deployment for security hardening.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | codex |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.codex/skills/redis-security` |
+| Size | 4 files, 7 KB |
+| SKILL.md | 107 lines, ~921 tokens |
+| Description cost | ~111 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-16 |
+| Category source | keywords |
+| Content hash | `269d176c9a7e` |
+| Bundled | `references` |
+
+### `security-and-hardening`
+
+Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.
+
+| Field | Value |
+|---|---|
+| Pack | agent-skills |
+| Origin | plugin `agent-skills` from `addy-agent-skills` |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 2 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/cache/addy-agent-skills/agent-skills/0.6.10/skills/security-and-hardening` |
+| Size | 1 files, 27 KB |
+| SKILL.md | 525 lines, ~6,999 tokens |
+| Description cost | ~146 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-09-19 |
+| Category source | keywords |
+| Content hash | `4c3f7e063f87` |
+
+### `security-audit`
+
+Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.
+
+| Field | Value |
+|---|---|
+| Pack | standalone |
+| Origin | standalone |
+| Status | installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/skills/security-audit` |
+| Size | 75 files, 1.6 MB |
+| SKILL.md | 280 lines, ~9,317 tokens |
+| Description cost | ~115 tokens always in context |
+| Allowed tools | — |
+| Model | — |
+| Last modified | 2026-12-13 |
+| Category source | keywords |
+| Content hash | `ea8cdff237a0` |
+| Bundled | `delegate`, `deps`, `diff-review`, `unit-review`, `examples` |
+
 ### `security-audit`
 
 Comprehensive security scanning and vulnerability detection. Includes input validation, path traversal prevention, CVE detection, and secure coding pattern enforcement. Use when: authentication implementation, authorization logic, payment processing, user data handling, API endpoint creation, file upload handling, database queries, external API integration. Skip when: read-only operations on public data, internal development tooling, static documentation, styling changes.
@@ -675,6 +811,27 @@ Spring Security best practices for authn/authz, validation, CSRF, secrets, heade
 | Last modified | 2026-05-17 |
 | Category source | keywords |
 | Content hash | `726f20ec347d` |
+
+### `threat-model`
+
+Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plugin wrote against how the system is deployed.
+
+| Field | Value |
+|---|---|
+| Pack | plugins |
+| Origin | marketplace `claude-plugins-official` |
+| Status | available, not installed |
+| Tools it reaches | claude-code |
+| Installed copies | 1 (0 symlinked) |
+| Canonical path | `~/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/threat-model` |
+| Size | 1 files, 19 KB |
+| SKILL.md | 205 lines, ~4,924 tokens |
+| Description cost | ~41 tokens always in context |
+| Allowed tools | - AskUserQuestion |
+| Model | — |
+| Last modified | 2026-12-14 |
+| Category source | keywords |
+| Content hash | `3441a5bd3c84` |
 
 ### `V3 Security Overhaul`
 

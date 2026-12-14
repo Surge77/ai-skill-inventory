@@ -9,10 +9,10 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Repo | https://github.com/cloudflare/security-audit-skill |
 | Skills published | 2 |
 | Installed here | 0 |
-| Stars / forks | 86,417 / 6,272 |
+| Stars / forks | 87,465 / 6,443 |
 | License | MIT |
-| Last push | 2026-12-09 |
-| Scanned at commit | `b76cf16b6b6b` |
+| Last push | 2026-12-14 |
+| Scanned at commit | `101fdc420091` |
 | Status | **Not installed** |
 | Starred | 2026-12-13 |
 
